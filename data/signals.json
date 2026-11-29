@@ -1327,7 +1327,7 @@
   ],
   "scores": [
    79.5,
-   80.0
+   80.7
   ],
   "lane": "технологии"
  },
@@ -1487,7 +1487,7 @@
   ],
   "scores": [
    73.1,
-   76.9
+   81.5
   ],
   "lane": "технологии"
  },
@@ -1717,7 +1717,7 @@
    "2026-W48"
   ],
   "scores": [
-   81.4
+   85.0
   ],
   "lane": "рынки"
  },
@@ -1861,7 +1861,7 @@
    "2026-W48"
   ],
   "scores": [
-   35.2
+   32.9
   ],
   "lane": "наука"
  },
@@ -1873,7 +1873,7 @@
    "2026-W48"
   ],
   "scores": [
-   30.8
+   30.2
   ],
   "lane": "наука"
  },
@@ -1885,7 +1885,7 @@
    "2026-W48"
   ],
   "scores": [
-   79.1
+   72.8
   ],
   "lane": "технологии"
  },
@@ -1957,7 +1957,7 @@
    "2026-W48"
   ],
   "scores": [
-   85.0
+   83.2
   ],
   "lane": "рынки"
  },
@@ -1982,6 +1982,78 @@
   ],
   "scores": [
    79.5
+  ],
+  "lane": "рынки"
+ },
+ "trends:прекращение огня": {
+  "label": "прекращение огня",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-29",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:sunderland vs spurs": {
+  "label": "sunderland vs spurs",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-29",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:palace vs hull": {
+  "label": "palace vs hull",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-29",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   84.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:3224600": {
+  "label": "Am I Nima",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-29",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "polymarket:1393324": {
+  "label": "Predict.fun FDV above $1B one day after launch?",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-29",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   81.2
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:kinetiq": {
+  "label": "Kinetiq (KNTQ)",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-29",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   77.7
   ],
   "lane": "рынки"
  }
