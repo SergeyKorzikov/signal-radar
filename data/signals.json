@@ -1327,7 +1327,7 @@
   ],
   "scores": [
    79.5,
-   80.7
+   81.6
   ],
   "lane": "технологии"
  },
@@ -1487,7 +1487,7 @@
   ],
   "scores": [
    73.1,
-   81.5
+   82.4
   ],
   "lane": "технологии"
  },
@@ -1609,7 +1609,7 @@
    "2026-W48"
   ],
   "scores": [
-   74.4
+   73.4
   ],
   "lane": "технологии"
  },
@@ -1921,7 +1921,7 @@
    "2026-W48"
   ],
   "scores": [
-   85.0
+   84.7
   ],
   "lane": "игры"
  },
@@ -1957,7 +1957,7 @@
    "2026-W48"
   ],
   "scores": [
-   83.2
+   81.4
   ],
   "lane": "рынки"
  },
@@ -1981,7 +1981,7 @@
    "2026-W48"
   ],
   "scores": [
-   79.5
+   85.0
   ],
   "lane": "рынки"
  },
@@ -2054,6 +2054,102 @@
   ],
   "scores": [
    77.7
+  ],
+  "lane": "рынки"
+ },
+ "nimbus": {
+  "label": "nimbus",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-30",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   47.9
+  ],
+  "lane": "наука"
+ },
+ "trends:flash flooding": {
+  "label": "flash flooding",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-30",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:kar": {
+  "label": "kar",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-30",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:q2 gdp growth": {
+  "label": "q2 gdp growth",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-30",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:4264000": {
+  "label": "Orion Blue",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-30",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://yaxworks.itch.io/game-about-botting-in-an-mmorpg": {
+  "label": "Game About Botting in an MMORPG",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-30",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "coingecko:extended-2": {
+  "label": "Extended (XTEN)",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-30",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   83.2
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:559652": {
+  "label": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
+  "first_week": "2026-W48",
+  "first_seen": "2026-11-30",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   68.6
   ],
   "lane": "рынки"
  }
