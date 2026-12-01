@@ -1,10 +1,10 @@
 {
  "week": "2026-W48",
- "start": "2026-11-21T00:00:00+00:00",
- "end": "2026-11-28T00:00:00+00:00",
- "generated_at": "2026-11-30T16:25+00:00",
+ "start": "2026-11-22T00:00:00+00:00",
+ "end": "2026-11-29T00:00:00+00:00",
+ "generated_at": "2026-12-01T23:38+00:00",
  "analyst": "local",
- "summary": "Сигналы недели отражают смешанный тренд: от технологических инструментов (Nimbus, Inkling Mini, десктоп-пакеты) до мемов и криптовалют, что указывает на активность в сфере ИИ, пользовательского опыта и крипто-трендов. Общая картина — рост интереса к эффективным и доступным ИИ-инструментам, а также к криптовалютам и спекулятивным трендам (PumpChan, Xten, WLFI). В первую очередь стоит следить за динамикой поисковых трендов в крипто и нарастанием интереса к экспериментальным ИИ-решениям и мем-средам, которые могут сигнализировать о смене поведения пользователей.",
+ "summary": "Сигналы недели отражают рост интереса к инструментам автоматизации, криптовалютам и AI-мемам, а также вирусным интернет-явлениям, связанным с политикой, спортом и игровыми культурами. Общая тенденция — активное формирование и распространение пользовательских инструментов (десктоп-гиперпрограммное обеспечение, лаунчеры), мемов (O Algo Keys, Интер–Дженоа, ИБОВЕСПА) и криптовалютных трендов (AsenseAI, Derive, WLFI). В первую очередь стоит следить за динамикой поисковых трендов и ростом активности в сообществах — это указывает на рост интереса к новым технологиям и культурным феноменам.",
  "lanes": [
   "наука",
   "технологии",
@@ -14,252 +14,50 @@
  ],
  "stats": {
   "docs": {
-   "arxiv": 4975,
-   "biorxiv": 1374,
-   "github": 3373,
+   "biorxiv": 1510,
+   "github": 3436,
    "huggingface": 600,
-   "hn": 1537
+   "hn": 1585
   },
-  "candidates": 601,
+  "candidates": 566,
   "history_weeks": 8,
   "items": {
    "wikipedia": 400,
-   "trends": 57,
+   "trends": 60,
    "kym": 16,
    "urban": 10,
    "roblox": 143,
    "steam": 100,
    "itch": 36,
-   "polymarket": 53,
+   "polymarket": 56,
    "coingecko": 15,
    "modrinth": 100,
-   "_themes": 229
+   "_themes": 211
   }
  },
  "main": [
   {
-   "term": "nimbus",
-   "label": "nimbus",
-   "now": 4,
+   "term": "gta vi",
+   "label": "gta vi",
+   "now": 45,
    "by_source": {
-    "arxiv": 2,
-    "github": 2
-   },
-   "by_kind": {
-    "research": 2,
-    "builder": 2,
-    "talk": 0
-   },
-   "expected": 0.48,
-   "growth": 1.76,
-   "acceleration": 0.667,
-   "n_kinds": 2,
-   "builder_weight": 6.64,
-   "stars_per_day": 30.9,
-   "novelty": 1.0,
-   "focus": 0.5,
-   "specificity": 1.0,
-   "weeks_seen": 1,
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    4.11
-   ],
-   "series_by_kind": {
-    "research": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2
-    ],
-    "builder": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2
-    ],
-    "talk": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "series_weeks": [
-    "2026-W40",
-    "2026-W41",
-    "2026-W42",
-    "2026-W43",
-    "2026-W44",
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "now"
-   ],
-   "parts": {
-    "growth": 0.73,
-    "acceleration": 0.649,
-    "diversity": 0.5,
-    "builders": 0.284,
-    "media_gap": 0.5,
-    "toy_test": 0.2,
-    "novelty": 1.0,
-    "focus": 0.5
-   },
-   "score": 47.9,
-   "examples": [
-    {
-     "source": "github",
-     "title": "powel1992/nimbus-capture: Nimbus Capture: screen capture and annotation tool for Windows 10/11, with scrolling screenshots, full-page capture, markup editing and PDF export for documentation and support workflows.",
-     "url": "https://github.com/powel1992/nimbus-capture",
-     "snippet": "on capture capture-card capture-frames capture-one-2026 capture-one-full capture-one-mac capture-the-flag capture-traffic capture-video captured-images nimbus-note nimbus-note-2025 nimbus-note-2026 nimbus-note-free nimbus-note-full nimbus-note-lite nimbus-note-mac nimbus-note-pro nimbus-note-x64",
-     "meta": {
-      "stars": 136,
-      "stars_per_day": 28.3
-     }
-    },
-    {
-     "source": "github",
-     "title": "xuejiy666-ai/nimbus: Android 加固样本的静态脱壳工具：识别加固、提取 dex 并写盘（支持 epic / dpt-shell / 百度等）",
-     "url": "https://github.com/xuejiy666-ai/nimbus",
-     "snippet": "cmake dex native reverse-engineering unpack",
-     "meta": {
-      "stars": 14,
-      "stars_per_day": 2.6
-     }
-    },
-    {
-     "source": "arxiv",
-     "title": "The Marauder's Map: Bézier Manifolds Reveal Hidden Surfaces for Model Merging and Ensembling",
-     "url": "https://arxiv.org/abs/2611.33353v1",
-     "snippet": "Neural circuits are famously more robust than deep networks. This is often explained through degeneracy, where structurally distinct configurations support the same function. However, real biological systems exhibit a more flexible form of degeneracy in which specialized circuits continually adapt towards new competenc",
-     "meta": {}
-    },
-    {
-     "source": "arxiv",
-     "title": "A common control and data layer for automated electron microscopy",
-     "url": "https://arxiv.org/abs/2611.36623v1",
-     "snippet": "",
-     "meta": {}
-    }
-   ],
-   "fit": 0.0,
-   "fit_domain": "",
-   "domains": [
-    "Rust",
-    "C",
-    "cs.LG"
-   ],
-   "earn": 7.0,
-   "learn": 9.0,
-   "lane": "наука",
-   "toy": {
-    "comments": 1,
-    "skeptic": 0,
-    "enthusiast": 0,
-    "examples": []
-   },
-   "toy_score": 0.2,
-   "media_gap": 0.5,
-   "llm_title": "Nimbus — инструмент захвата экрана и анализа",
-   "llm_what": "инструмент для захвата и аннотации экрана или анализатор для обнаружения защищённого кода",
-   "llm_kind": "технология, метод или инструмент",
-   "occupancy": {
-    "roblox": {
-     "count": 1,
-     "top_players": 0,
-     "players": 0
-    },
-    "modrinth": {
-     "count": 11
-    },
-    "steam": {
-     "count": 10
-    },
-    "github": {
-     "count": 7640
-    },
-    "domain": {
-     "domain": "nimbus.com",
-     "free": false
-    }
-   },
-   "occupancy_text": "Roblox: 1 игр, лучший онлайн 0 · моды Minecraft: 11 · Steam: 10 игр · GitHub: 7640 репозиториев · домен nimbus.com занят",
-   "analysis": {
-    "what": "Nimbus — инструмент для захвата экрана и анализа, включая аннотирование изображений и разбор защищённых Android-приложений. Также используется в научных исследованиях для обработки данных в электронной микроскопии.",
-    "why_now": "4 упоминания за неделю при ожидаемых 0.48, рост в 3.4 раза",
-    "earn_why": "Инструмент может быть использован в разработке и анализе приложений, где требуется быстрый захват экрана и разбор кода",
-    "learn_why": "Навыки анализа экрана и разбора защищённых приложений востребованы в разработке и безопасности",
-    "kill_criteria": "Появление 2+ крупных альтернатив с более простым интерфейсом и лучшей производительностью",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "продукт на основе технологии",
-      "idea": "Разработать инструмент для автоматизированного захвата экрана и аннотирования в условиях работы с приложениями",
-      "first_step": "Создать минимально жизнеспособный прототип на основе open-source кода из GitHub"
-     },
-     {
-      "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Предоставить консультации по использованию Nimbus в анализе экрана и разборе защищённых приложений",
-      "first_step": "Собрать 3 примера использования в реальных проектах (например, в разработке Android-приложений)"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Предложить цену за лицензирование инструмента для анализа экрана в корпоративных проектах",
-      "first_step": "Провести анализ спроса в 2-х компаниях, работающих с мобильными приложениями"
-     }
-    ],
-    "cheap_bet": "Создать минимально жизнеспособный прототип на основе open-source кода из GitHub",
-    "title_ru": "Nimbus — инструмент захвата экрана и анализа",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "inkling mini",
-   "label": "inkling mini",
-   "now": 28,
-   "by_source": {
-    "github": 23,
-    "huggingface": 32,
-    "hn": 5
+    "github": 41,
+    "hn": 4
    },
    "by_kind": {
     "research": 0,
-    "builder": 23,
-    "talk": 5
+    "builder": 41,
+    "talk": 4
    },
-   "expected": 1.73,
-   "growth": 3.137,
-   "acceleration": 1.484,
+   "expected": 2.31,
+   "growth": 3.664,
+   "acceleration": 1.96,
    "n_kinds": 2,
-   "builder_weight": 64.24,
-   "stars_per_day": 181.6,
+   "builder_weight": 140.67,
+   "stars_per_day": 1412.6,
    "novelty": 0.88,
    "focus": 1.0,
-   "specificity": 0.94,
+   "specificity": 0.66,
    "weeks_seen": 2,
    "series": [
     0.0,
@@ -269,8 +67,8 @@
     0.0,
     0.0,
     0.0,
-    11.89,
-    23.66
+    34.61,
+    82.9
    ],
    "series_by_kind": {
     "research": [
@@ -283,256 +81,6 @@
      0,
      0,
      0
-    ],
-    "builder": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     39,
-     55
-    ],
-    "talk": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     4,
-     5
-    ]
-   },
-   "series_weeks": [
-    "2026-W40",
-    "2026-W41",
-    "2026-W42",
-    "2026-W43",
-    "2026-W44",
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "now"
-   ],
-   "parts": {
-    "growth": 0.932,
-    "acceleration": 0.966,
-    "diversity": 0.5,
-    "builders": 0.811,
-    "media_gap": 1.0,
-    "toy_test": 0.2,
-    "novelty": 0.88,
-    "focus": 1.0
-   },
-   "score": 82.4,
-   "aliases": [
-    "inkling"
-   ],
-   "examples": [
-    {
-     "source": "github",
-     "title": "tensorfish/squid5090: Highly Optimized Inference Engine for Inkling Mini 2 on NVIDIA 5090",
-     "url": "https://github.com/tensorfish/squid5090",
-     "snippet": "",
-     "meta": {
-      "stars": 276,
-      "stars_per_day": 37.5
-     }
-    },
-    {
-     "source": "github",
-     "title": "Blackfrost-AI/Ablagent: Evidence-first, architecture-aware DWM research runtime and DWMIP protocol — extending abliteration/refusal-direction research. Synthetic reference runtime + real CPU executor for small dense HF c",
-     "url": "https://github.com/Blackfrost-AI/Ablagent",
-     "snippet": "",
-     "meta": {
-      "stars": 221,
-      "stars_per_day": 33.9
-     }
-    },
-    {
-     "source": "huggingface",
-     "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-     "snippet": "age text to text conversational moe eval results 8 bit modelopt",
-     "meta": {
-      "likes": 6861
-     }
-    },
-    {
-     "source": "hn",
-     "title": "Inkling-2-Mini in 5.4 GB Memory",
-     "url": "https://news.ycombinator.com/item?id=50591853",
-     "snippet": "",
-     "meta": {
-      "points": 599
-     }
-    },
-    {
-     "source": "github",
-     "title": "alesha-pro/maya-inkling-mini: Inkling 2 Mini on one RTX 3090: up to 131 tok/s plain, 231 with DSpark, GSQ-RCO + runtime --ablate, 344K context, images & tools (Maya v1.1.84)",
-     "url": "https://github.com/alesha-pro/maya-inkling-mini",
-     "snippet": "",
-     "meta": {
-      "stars": 205,
-      "stars_per_day": 22.3
-     }
-    },
-    {
-     "source": "huggingface",
-     "title": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
-     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-     "snippet": "",
-     "meta": {
-      "likes": 1781
-     }
-    },
-    {
-     "source": "huggingface",
-     "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (text-generation)",
-     "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-     "snippet": "",
-     "meta": {
-      "likes": 448
-     }
-    },
-    {
-     "source": "hn",
-     "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-     "url": "https://news.ycombinator.com/item?id=50670443",
-     "snippet": "",
-     "meta": {
-      "points": 64
-     }
-    },
-    {
-     "source": "hn",
-     "title": "Show HN: Rust agent with an Inkling 2 Mini inference engine for Apple Silicon",
-     "url": "https://news.ycombinator.com/item?id=50646482",
-     "snippet": "",
-     "meta": {
-      "points": 14
-     }
-    }
-   ],
-   "fit": 0.2,
-   "fit_domain": "ai",
-   "domains": [
-    "image-text-to-text",
-    "Python",
-    "text-generation"
-   ],
-   "earn": 7.0,
-   "learn": 8.0,
-   "lane": "технологии",
-   "toy": {
-    "comments": 3,
-    "skeptic": 0,
-    "enthusiast": 0,
-    "examples": []
-   },
-   "toy_score": 0.2,
-   "media": 0,
-   "media_gap": 1.0,
-   "llm_title": "Inkling Mini — модель для текста и изображений",
-   "llm_what": "маленький модельный чип для текст-контента и обработки изображений",
-   "llm_kind": "технология, метод или инструмент",
-   "occupancy": {
-    "modrinth": {
-     "count": 0
-    },
-    "steam": {
-     "count": 0
-    },
-    "github": {
-     "count": 13
-    },
-    "domain": {
-     "domain": "inklingmini.com",
-     "free": false
-    }
-   },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 13 репозиториев · домен inklingmini.com занят",
-   "analysis": {
-    "what": "Inkling Mini — это небольшая модель для генерации текста и изображений, оптимизированная для быстрого выполнения на средних GPU. Она используется в исследованиях и экспериментах по эффективному использованию ресурсов.",
-    "why_now": "Упоминаний за неделю — 28, в 8.8 раз больше, чем ожидается (1.73)",
-    "earn_why": "Модель может быть использована в небольших проектах, где важна скорость и низкая нагрузка на ресурсы",
-    "learn_why": "Разработчики могут быстро освоить её для экспериментов с генерацией контента",
-    "kill_criteria": "Появление серьёзных ошибок в генерации или отказ в работе на стандартных GPU",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "продукт на основе технологии",
-      "idea": "Создать легкий инструмент для генерации изображений и текста на основе Inkling Mini",
-      "first_step": "Создать минимальный рабочий пример (MVP) с использованием модели на Hugging Face"
-     },
-     {
-      "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Подготовить обзор эффективности и ограничений Inkling Mini для разработчиков",
-      "first_step": "Собрать данные из GitHub и Hugging Face по производительности и ресурсам"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, использующий модель для генерации текста и изображений",
-      "first_step": "Проверить, возможно ли интегрировать модель в существующий мод через API"
-     }
-    ],
-    "cheap_bet": "Создать минимальный рабочий пример (MVP) с использованием модели на Hugging Face",
-    "title_ru": "Inkling Mini — модель для текста и изображений",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "gta vi",
-   "label": "gta vi",
-   "now": 51,
-   "by_source": {
-    "arxiv": 1,
-    "github": 47,
-    "hn": 3
-   },
-   "by_kind": {
-    "research": 1,
-    "builder": 47,
-    "talk": 3
-   },
-   "expected": 2.2,
-   "growth": 3.935,
-   "acceleration": 1.732,
-   "n_kinds": 2,
-   "builder_weight": 179.11,
-   "stars_per_day": 4821.0,
-   "novelty": 0.88,
-   "focus": 0.98,
-   "specificity": 0.64,
-   "weeks_seen": 2,
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    16.21,
-    49.37
-   ],
-   "series_by_kind": {
-    "research": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1
     ],
     "builder": [
      0,
@@ -543,7 +91,7 @@
      0,
      0,
      15,
-     47
+     41
     ],
     "talk": [
      0,
@@ -554,7 +102,7 @@
      0,
      0,
      3,
-     3
+     4
     ]
    },
    "series_weeks": [
@@ -569,45 +117,54 @@
     "now"
    ],
    "parts": {
-    "growth": 0.973,
-    "acceleration": 0.993,
+    "growth": 0.938,
+    "acceleration": 0.99,
     "diversity": 0.5,
-    "builders": 0.966,
-    "media_gap": 0.611,
+    "builders": 0.948,
+    "media_gap": 0.574,
     "toy_test": 0.35,
     "novelty": 0.88,
-    "focus": 0.98
+    "focus": 1.0
    },
-   "score": 81.6,
+   "score": 80.5,
    "examples": [
-    {
-     "source": "github",
-     "title": "Marvisak/VIctory: An attempt at running GTA VI on PC",
-     "url": "https://github.com/Marvisak/VIctory",
-     "snippet": "",
-     "meta": {
-      "stars": 14548,
-      "stars_per_day": 2158.9
-     }
-    },
-    {
-     "source": "github",
-     "title": "4lwayz/portwatch-vi: Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-     "url": "https://github.com/4lwayz/portwatch-vi",
-     "snippet": "",
-     "meta": {
-      "stars": 7848,
-      "stars_per_day": 904.5
-     }
-    },
     {
      "source": "github",
      "title": "ProjectLeonida/mandy: A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "url": "https://github.com/ProjectLeonida/mandy",
      "snippet": "",
      "meta": {
-      "stars": 3678,
-      "stars_per_day": 553.1
+      "stars": 4387,
+      "stars_per_day": 551.7
+     }
+    },
+    {
+     "source": "github",
+     "title": "DoubleGhosty/cool_fox: cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+     "url": "https://github.com/DoubleGhosty/cool_fox",
+     "snippet": "",
+     "meta": {
+      "stars": 1236,
+      "stars_per_day": 221.5
+     }
+    },
+    {
+     "source": "github",
+     "title": "tshadofr/Leila: GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
+     "url": "https://github.com/tshadofr/Leila",
+     "snippet": "ulation gta-vi gta6 launcher rust tauri xbox",
+     "meta": {
+      "stars": 287,
+      "stars_per_day": 89.9
+     }
+    },
+    {
+     "source": "hn",
+     "title": "GTA VI writer behind female protagonist deletes X account after online hate",
+     "url": "https://news.ycombinator.com/item?id=50678898",
+     "snippet": "",
+     "meta": {
+      "points": 61
      }
     },
     {
@@ -627,36 +184,20 @@
      "meta": {
       "points": 7
      }
-    },
-    {
-     "source": "hn",
-     "title": "Gta VI on VIctory – Low-VRAM Laptop Fork (RTX 2050 4 GB / 16 GB RAM)",
-     "url": "https://news.ycombinator.com/item?id=50663550",
-     "snippet": "",
-     "meta": {
-      "points": 6
-     }
-    },
-    {
-     "source": "arxiv",
-     "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
-     "url": "https://arxiv.org/abs/2611.36517v1",
-     "snippet": "",
-     "meta": {}
     }
    ],
-   "fit": 0.47,
+   "fit": 0.43,
    "fit_domain": "games",
    "domains": [
     "Rust",
     "Python",
-    "HTML"
+    "C++"
    ],
-   "earn": 3.0,
-   "learn": 8.0,
+   "earn": 8.0,
+   "learn": 6.0,
    "lane": "технологии",
    "toy": {
-    "comments": 108,
+    "comments": 110,
     "skeptic": 0,
     "enthusiast": 2,
     "examples": [
@@ -673,12 +214,17 @@
     ]
    },
    "toy_score": 0.35,
-   "media": 389,
-   "media_gap": 0.611,
-   "llm_title": "Порты и эмуляция GTA VI",
-   "llm_what": "неофициальные порты и эмуляция игры GTA VI на ПК",
+   "media": 400,
+   "media_gap": 0.574,
+   "llm_title": "Порты и лаунчеры для GTA VI",
+   "llm_what": "неофициальные порты и лаунчеры для GTA VI на ПК",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
+    "roblox": {
+     "count": 20,
+     "top_players": 10625,
+     "players": 18284
+    },
     "modrinth": {
      "count": 3
     },
@@ -686,66 +232,66 @@
      "count": 0
     },
     "github": {
-     "count": 8099
+     "count": 8159
     },
     "domain": {
      "domain": "gtavi.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 3 · Steam: 0 игр · GitHub: 8099 репозиториев · домен gtavi.com занят",
+   "occupancy_text": "Roblox: 20 игр, лучший онлайн 10625 · моды Minecraft: 3 · Steam: 0 игр · GitHub: 8159 репозиториев · домен gtavi.com занят",
    "analysis": {
-    "what": "Методы эмуляции и портов игры GTA VI для PC, включая попытки компиляции и переноса на ПК через моды и интерфейсы.",
-    "why_now": "Упоминаний в неделю — 51, в 15.3 раза больше, чем ожидалось (2.2)",
-    "earn_why": "Нет прямого дохода от эмуляции, но можно заработать на аналитике и инструментах",
-    "learn_why": "Технические навыки в эмуляции, компиляции, портах — важны для понимания работы игр",
-    "kill_criteria": "Отсутствие активных обновлений в GitHub в течение 3 недель и отсутствие комментариев в Hacker News",
+    "what": "Инструменты и порты для запуска GTA VI на ПК, в основном в виде кода на GitHub, включая лаунчеры и интерфейсы переноса с Xbox на ПК.",
+    "why_now": "Упоминаний в неделю — 45, в 12.7 раз больше, чем ожидаемых (2.31)",
+    "earn_why": "Можно быстро создать функциональный инструмент, который будет востребован в сообществе",
+    "learn_why": "Для понимания работы портов и лаунчеров важно знать архитектуру переноса игр",
+    "kill_criteria": "Появление официального подтверждения, что GTA VI запускается на ПК без портов",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
-      "channel": "продукт на основе технологии",
-      "idea": "Создать инструмент для отслеживания прогресса эмуляции GTA VI на PC",
-      "first_step": "Создать GitHub-репозиторий с обновлением состояния портов и компиляций каждый день"
-     },
-     {
-      "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Подготовить аналитику по статусу эмуляции и техническим требованиям",
-      "first_step": "Проверить 50+ репозиториев на GitHub, выделить ключевые проблемы и успехи"
+      "channel": "игра в Roblox",
+      "idea": "Создать мини-игру, имитирующую запуск GTA VI в Roblox-среде с использованием лаунчеров",
+      "first_step": "Найти готовый лаунчер на GitHub и протестировать его в виртуальной среде"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, имитирующий интерфейс или механику GTA VI",
-      "first_step": "Создать минимальный прототип в Minecraft с базовыми элементами"
+      "idea": "Создать мод для Minecraft, который демонстрирует работу портов GTA VI",
+      "first_step": "Изучить код проектов на GitHub, например, DoubleGhosty/cool_fox"
+     },
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Разработать инструмент для проверки совместимости ПК с GTA VI через анализ портов",
+      "first_step": "Собрать данные из репозиториев GitHub и создать скрипт для анализа FPS и требований"
      }
     ],
-    "cheap_bet": "Создать GitHub-репозиторий с обновлением состояния портов и компиляций каждый день",
-    "title_ru": "Порты и эмуляция GTA VI",
+    "cheap_bet": "Найти готовый лаунчер на GitHub и протестировать его в виртуальной среде",
+    "title_ru": "Порты и лаунчеры для GTA VI",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "daily desktop",
-   "label": "daily desktop",
-   "now": 46,
+   "term": "desktop hyper",
+   "label": "desktop hyper",
+   "now": 22,
    "by_source": {
-    "github": 46
+    "github": 22
    },
    "by_kind": {
     "research": 0,
-    "builder": 46,
+    "builder": 22,
     "talk": 0
    },
-   "expected": 0.48,
-   "growth": 4.992,
-   "acceleration": 1.368,
+   "expected": 0.5,
+   "growth": 3.938,
+   "acceleration": 1.35,
    "n_kinds": 1,
-   "builder_weight": 92.44,
-   "stars_per_day": 79.8,
+   "builder_weight": 112.83,
+   "stars_per_day": 1397.4,
    "novelty": 1.0,
    "focus": 1.0,
-   "specificity": 0.37,
+   "specificity": 0.79,
    "weeks_seen": 1,
    "series": [
     0.0,
@@ -756,7 +302,7 @@
     0.0,
     0.0,
     0.0,
-    47.32
+    44.48
    ],
    "series_by_kind": {
     "research": [
@@ -779,7 +325,7 @@
      0,
      0,
      0,
-     46
+     22
     ],
     "talk": [
      0,
@@ -805,73 +351,76 @@
     "now"
    ],
    "parts": {
-    "growth": 0.993,
-    "acceleration": 0.946,
+    "growth": 0.969,
+    "acceleration": 0.896,
     "diversity": 0.0,
     "builders": 0.885,
-    "media_gap": 0.5,
+    "media_gap": 1.0,
     "toy_test": 0.2,
     "novelty": 1.0,
     "focus": 1.0
    },
-   "score": 73.4,
+   "score": 78.3,
    "aliases": [
-    "windows install walkthrough",
-    "windows install",
-    "install walkthrough",
-    "configuration notes",
-    "windows setup",
-    "walkthrough"
+    "desktop serum",
+    "desktop files",
+    "desktop etcher",
+    "desktop app",
+    "desktop apps",
+    "desktop search",
+    "desktop ai"
    ],
    "examples": [
     {
      "source": "github",
-     "title": "Boldvispirit/Flow-Launcher-Full-Setup: Flow Launcher — Flow Launcher — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
-     "url": "https://github.com/Boldvispirit/Flow-Launcher-Full-Setup",
-     "snippet": "on desktop-software flow-desktop flow-launcher flow-windows windows-app",
+     "title": "script-lab-true-35/bruno-desktop-pro: Bruno Desktop Pro for Windows 10/11. Builds and sends HTTP, GraphQL and REST API requests, organizes them into collections, and runs automated tests to check responses before shippin",
+     "url": "https://github.com/script-lab-true-35/bruno-desktop-pro",
+     "snippet": "runo-desktop bruno-desktop-download bruno-desktop-free bruno-desktop-installer bruno-desktop-pro bruno-desktop-pro-download bruno-desktop-pro-free bruno-desktop-pro-installer bruno-desktop-pro-setup bruno-desktop-pro-windows bruno-desktop-setup bruno-desktop-windows desktop desktop-ai desktop-app desktop-apps desktop-f",
      "meta": {
-      "stars": 17,
-      "stars_per_day": 3.2
+      "stars": 253,
+      "stars_per_day": 78.1
      }
     },
     {
      "source": "github",
-     "title": "EnchanterRepresent/WS2_32-Dll-Missing-Fix-Install: WS2_32 DLL Fix — WS2_32 DLL Fix — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
-     "url": "https://github.com/EnchanterRepresent/WS2_32-Dll-Missing-Fix-Install",
-     "snippet": "ubleshooting windows-11 ws2-32-dll-fix ws2-desktop ws2-windows",
+     "title": "thakurjames/parallels-desktop-19-pro: Parallels Desktop 19 Pro for Windows 10/11. Runs full macOS and Linux virtual machines alongside your desktop, letting you launch apps from both systems at once and share files, clip",
+     "url": "https://github.com/thakurjames/parallels-desktop-19-pro",
+     "snippet": "sktop-ai desktop-app desktop-apps desktop-files desktop-hyper desktop-serum parallels parallels-desktop-19 parallels-desktop-19-download parallels-desktop-19-free parallels-desktop-19-installer parallels-desktop-19-pro parallels-desktop-19-pro-download parallels-desktop-19-pro-free parallels-desktop-19-pro-installer pa",
      "meta": {
-      "stars": 11,
-      "stars_per_day": 1.9
+      "stars": 254,
+      "stars_per_day": 76.0
      }
     },
     {
      "source": "github",
-     "title": "TraderLightning/Invision-Studio-Notes: InVision Studio — InVision Studio — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
-     "url": "https://github.com/TraderLightning/Invision-Studio-Notes",
-     "snippet": "desktop-software invision-desktop invision-studio invision-windows windows-app",
+     "title": "WindByteApp/veed-desktop-pro: Veed Desktop Pro for Windows 10/11. Edits video clips, adds subtitles and captions, records screen and webcam, and exports finished recordings for social media or client review.",
+     "url": "https://github.com/WindByteApp/veed-desktop-pro",
+     "snippet": "sktop-ai desktop-app desktop-apps desktop-files desktop-hyper desktop-serum desktop-tools veed-desktop veed-desktop-download veed-desktop-free veed-desktop-installer veed-desktop-pro veed-desktop-pro-download veed-desktop-pro-free veed-desktop-pro-installer veed-desktop-pro-setup veed-desktop-pro-windows veed-desktop-s",
      "meta": {
-      "stars": 13,
-      "stars_per_day": 1.9
+      "stars": 248,
+      "stars_per_day": 75.7
      }
     }
    ],
-   "fit": 0.03,
-   "fit_domain": "ai",
-   "domains": [],
-   "earn": 8.0,
-   "learn": 7.0,
+   "fit": 0.14,
+   "fit_domain": "neuroscience",
+   "domains": [
+    "Rust"
+   ],
+   "earn": 6.0,
+   "learn": 8.0,
    "lane": "технологии",
    "toy": {
-    "comments": 2,
+    "comments": 0,
     "skeptic": 0,
     "enthusiast": 0,
     "examples": []
    },
    "toy_score": 0.2,
-   "media": null,
-   "media_gap": 0.5,
-   "llm_title": "Дневной рабочий стол (Daily Desktop)",
-   "llm_what": "пользовательский интерфейс рабочего стола с инструментами для работы",
+   "media": 0,
+   "media_gap": 1.0,
+   "llm_title": "Десктоп-гиперпрограммное обеспечение",
+   "llm_what": "программное обеспечение для работы с ПК, включая поддержку macOS и Linux",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "roblox": {
@@ -883,70 +432,70 @@
      "count": 0
     },
     "steam": {
-     "count": 3
+     "count": 0
     },
     "github": {
-     "count": 2120
+     "count": 10
     },
     "domain": {
-     "domain": "dailydesktop.com",
-     "free": false
+     "domain": "desktophyper.com",
+     "free": true
     }
    },
-   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 3 игр · GitHub: 2120 репозиториев · домен dailydesktop.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 10 репозиториев · домен desktophyper.com свободен",
    "analysis": {
-    "what": "Дневной рабочий стол (Daily Desktop) — это инструмент или конфигурация, позволяющая настроить рабочий стол в Windows, включая установку и настройку программ, таких как Flow Launcher, InVision Studio и другие. В контексте — это набор инструкций и скриптов для автоматизации настройки ПК.",
-    "why_now": "Упоминаний в GitHub за неделю — 46, что в 31,8 раза выше ожидаемого (0,48).",
-    "earn_why": "Можно быстро создать и продать шаблоны настройки как готовые решения для пользователей.",
-    "learn_why": "Знание настройки рабочего стола в Windows позволяет быстро адаптироваться к новым инструментам и автоматизации.",
-    "kill_criteria": "Появление более 100 отрицательных отзывов в GitHub или отсутствие роста упоминаний в течение 3 недель.",
+    "what": "Десктоп-гиперпрограммное обеспечение — это инструменты для Windows, позволяющие запускать и управлять виртуальными системами (например, macOS или Linux), а также обрабатывать API-запросы, редактировать видео и другие задачи. Примеры — это проекты на GitHub, где разработчики создают приложения с названиями вроде «Desktop Pro».",
+    "why_now": "Упоминаний в GitHub за неделю — 22, при ожидаемых 0.5, рост в 15.3 раза",
+    "earn_why": "Технология может быть использована в бизнесе для автоматизации, но требует глубоких знаний",
+    "learn_why": "Для понимания работы виртуализации и API-интеграции нужны технические навыки",
+    "kill_criteria": "Нет роста упоминаний в GitHub в течение 3 дней подряд, или отсутствие активных разработок в репозиториях",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать инструмент для автоматической настройки рабочего стола в Windows по шаблону Daily Desktop",
-      "first_step": "Создать репозиторий на GitHub с примерами настройки (например, Flow Launcher, InVision Studio)."
+      "idea": "Создать приложение для запуска виртуальных систем на Windows с поддержкой API-запросов и редактирования видео",
+      "first_step": "Создать репозиторий на GitHub с примером работы с виртуальными системами и API"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Написать обзор настройки рабочего стола в Windows с акцентом на популярные инструменты",
-      "first_step": "Собрать 5–10 примеров из GitHub и проанализировать общие паттерны настройки."
+      "idea": "Описать, как настроить и использовать инструменты для виртуализации и автоматизации API-запросов",
+      "first_step": "Найти 3-5 актуальных проектов на GitHub и проанализировать их архитектуру"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, который имитирует рабочий стол с инструментами настройки",
-      "first_step": "Найти базовый мод и добавить в него элементы, связанные с настройкой ПК (например, кнопки, скрипты)."
+      "idea": "Создать мод для Minecraft, который позволяет запускать виртуальные окружения через виртуализацию",
+      "first_step": "Проверить, возможно ли интегрировать виртуализацию в Minecraft через сторонние библиотеки"
      }
     ],
-    "cheap_bet": "Создать репозиторий на GitHub с примерами настройки (например, Flow Launcher, InVision Studio).",
-    "title_ru": "Дневной рабочий стол (Daily Desktop)",
+    "cheap_bet": "Создать репозиторий на GitHub с примером работы с виртуальными системами и API",
+    "title_ru": "Десктоп-гиперпрограммное обеспечение",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "desktop package",
-   "label": "desktop package",
-   "now": 201,
+   "term": "daily desktop",
+   "label": "daily desktop",
+   "now": 34,
    "by_source": {
-    "github": 201
+    "github": 34
    },
    "by_kind": {
     "research": 0,
-    "builder": 201,
+    "builder": 34,
     "talk": 0
    },
-   "expected": 1.19,
-   "growth": 6.526,
-   "acceleration": 1.722,
+   "expected": 0.5,
+   "growth": 4.544,
+   "acceleration": 1.479,
    "n_kinds": 1,
-   "builder_weight": 450.97,
-   "stars_per_day": 620.5,
-   "novelty": 0.75,
-   "focus": 0.99,
-   "specificity": 0.7,
-   "weeks_seen": 3,
+   "builder_weight": 64.85,
+   "stars_per_day": 51.0,
+   "novelty": 1.0,
+   "focus": 1.0,
+   "specificity": 0.41,
+   "weeks_seen": 1,
    "series": [
     0.0,
     0.0,
@@ -954,9 +503,9 @@
     0.0,
     0.0,
     0.0,
-    5.81,
-    2.16,
-    206.75
+    0.0,
+    0.0,
+    68.74
    ],
    "series_by_kind": {
     "research": [
@@ -977,9 +526,9 @@
      0,
      0,
      0,
-     5,
-     2,
-     201
+     0,
+     0,
+     34
     ],
     "talk": [
      0,
@@ -1006,58 +555,257 @@
    ],
    "parts": {
     "growth": 1.0,
-    "acceleration": 0.986,
+    "acceleration": 0.927,
     "diversity": 0.0,
-    "builders": 1.0,
-    "media_gap": 0.5,
+    "builders": 0.74,
+    "media_gap": 1.0,
     "toy_test": 0.2,
-    "novelty": 0.75,
-    "focus": 0.99
+    "novelty": 1.0,
+    "focus": 1.0
    },
-   "score": 72.8,
+   "score": 77.6,
    "aliases": [
-    "desktop utility",
-    "windows tools"
+    "windows install walkthrough",
+    "windows install",
+    "desktop software",
+    "install walkthrough",
+    "configuration notes",
+    "walkthrough"
    ],
    "examples": [
     {
      "source": "github",
-     "title": "cmsmashers/roland-cloud-vst-factory: Roland Cloud VST Factory: Pro Windows Workflow, Visual Media Toolkit",
-     "url": "https://github.com/cmsmashers/roland-cloud-vst-factory",
-     "snippet": "truments hardware-synths how-to-install-roland juno-models roland-cloud roland-desktop-2026 roland-desktop-package roland-setup-failed-fix roland-windows zenology-vst",
+     "title": "Boldvispirit/Flow-Launcher-Full-Setup: Flow Launcher — Flow Launcher — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
+     "url": "https://github.com/Boldvispirit/Flow-Launcher-Full-Setup",
+     "snippet": "on desktop-software flow-desktop flow-launcher flow-windows windows-app",
      "meta": {
-      "stars": 211,
-      "stars_per_day": 57.7
+      "stars": 17,
+      "stars_per_day": 2.6
      }
     },
     {
      "source": "github",
-     "title": "aldobr6-ship-it/izotope-rx-11-advanced: iZotope RX Advanced: Spectral Dialogue Repair and Batch Workflow Toolkit",
-     "url": "https://github.com/aldobr6-ship-it/izotope-rx-11-advanced",
-     "snippet": "esktop dialogue-cleanup how-to-install-rx izotope-rx11 podcast-repair-suite post-audio-2026 rx-desktop-package rx-windows spectral-edit-tools",
+     "title": "TraderLightning/Invision-Studio-Notes: InVision Studio — InVision Studio — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
+     "url": "https://github.com/TraderLightning/Invision-Studio-Notes",
+     "snippet": "desktop-software invision-desktop invision-studio invision-windows windows-app",
      "meta": {
-      "stars": 208,
-      "stars_per_day": 55.8
+      "stars": 13,
+      "stars_per_day": 1.6
      }
     },
     {
      "source": "github",
-     "title": "Colorslisurvive/CapCut-Open: CapCut Open — desktop video editing for short clips and social formats on Windows 10 and 11. Tips for timelines, captions, and export; refers to the open desktop package with advanced effects",
-     "url": "https://github.com/Colorslisurvive/CapCut-Open",
-     "snippet": "sktop-package desktop-utility how-to-install-capcut-open how-to-setup-capcut-open short-form-video social-media-editing windows-10 windows-11 windows-tools",
+     "title": "EnchanterRepresent/WS2_32-Dll-Missing-Fix-Install: WS2_32 DLL Fix — WS2_32 DLL Fix — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
+     "url": "https://github.com/EnchanterRepresent/WS2_32-Dll-Missing-Fix-Install",
+     "snippet": "ubleshooting windows-11 ws2-32-dll-fix ws2-desktop ws2-windows",
      "meta": {
-      "stars": 79,
-      "stars_per_day": 8.7
+      "stars": 11,
+      "stars_per_day": 1.6
      }
     }
    ],
-   "fit": 0.1,
-   "fit_domain": "games",
-   "domains": [
-    "HTML"
+   "fit": 0.03,
+   "fit_domain": "ai",
+   "domains": [],
+   "earn": 7.0,
+   "learn": 8.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 2,
+    "skeptic": 0,
+    "enthusiast": 0,
+    "examples": []
+   },
+   "toy_score": 0.2,
+   "media": 0,
+   "media_gap": 1.0,
+   "llm_title": "Дневной рабочий стол (Daily Desktop)",
+   "llm_what": "пользовательский интерфейс рабочего стола с инструментами для работы",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 2116
+    },
+    "domain": {
+     "domain": "dailydesktop.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 2116 репозиториев · домен dailydesktop.com занят",
+   "analysis": {
+    "what": "Дневной рабочий стол (Daily Desktop) — это инструмент для автоматизации настройки и запуска программ на Windows, который позволяет пользователю быстро настроить рабочий стол с помощью скриптов или конфигураций. В контексте — это набор инструкций и скриптов, которые упрощают установку и настройку ПО на Windows.",
+    "why_now": "Упоминаний в GitHub за неделю — 34, при ожидаемых 0.5, рост в 23.3 раза",
+    "earn_why": "Технология может быть использована для создания продуктов, которые автоматизируют настройку ПО, что востребовано в IT-среде",
+    "learn_why": "Понимание автоматизации настройки ПО позволяет быстро адаптироваться к новым инструментам и системам",
+    "kill_criteria": "Появление 10+ отрицательных отзывов в GitHub о сложности или нестабильности работы скриптов",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Создать инструмент для автоматизации настройки рабочего стола в Windows с помощью скриптов",
+      "first_step": "Создать репозиторий на GitHub с примером настройки рабочего стола и добавить в него базовый скрипт"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Написать обзор инструментов автоматизации рабочего стола в Windows для начинающих пользователей",
+      "first_step": "Собрать 3-5 примеров из GitHub и проанализировать их структуру и сценарии использования"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать мод для Minecraft, который имитирует дневной рабочий стол (например, как панель управления)",
+      "first_step": "Создать простой визуальный мод в Minecraft, который отображает список установленных приложений"
+     }
+    ],
+    "cheap_bet": "Создать репозиторий на GitHub с примером настройки рабочего стола и добавить в него базовый скрипт",
+    "title_ru": "Дневной рабочий стол (Daily Desktop)",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "coregold usdt vcc",
+   "label": "coregold usdt vcc",
+   "now": 92,
+   "by_source": {
+    "github": 92
+   },
+   "by_kind": {
+    "research": 0,
+    "builder": 92,
+    "talk": 0
+   },
+   "expected": 4.38,
+   "growth": 4.112,
+   "acceleration": 2.043,
+   "n_kinds": 1,
+   "builder_weight": 326.93,
+   "stars_per_day": 1094.5,
+   "novelty": 0.75,
+   "focus": 1.0,
+   "specificity": 1.0,
+   "weeks_seen": 3,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4.37,
+    69.22,
+    186.01
    ],
-   "earn": 8.0,
-   "learn": 7.0,
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     30,
+     92
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W40",
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "now"
+   ],
+   "parts": {
+    "growth": 0.979,
+    "acceleration": 1.0,
+    "diversity": 0.0,
+    "builders": 0.99,
+    "media_gap": 0.5,
+    "toy_test": 0.2,
+    "novelty": 0.75,
+    "focus": 1.0
+   },
+   "score": 72.6,
+   "aliases": [
+    "usdt vcc",
+    "coregold usdt",
+    "billing guide",
+    "googlepay",
+    "applepay",
+    "usdt",
+    "coregold",
+    "apple pay"
+   ],
+   "examples": [
+    {
+     "source": "github",
+     "title": "mdm309348-dotcom/coregold-usdt-vcc-anthropic-ipo-claude-billing-deep-guide: Claude 母公司 Anthropic 刚刚在纳斯达克创下史上最大 IPO 纪录，企业级订阅与开发调用全线升温——聊聊普通开发者和出海团队如何用 CoreGold 美区虚拟卡 搞定 Claude 官网付费与防锁卡风控。",
+     "url": "https://github.com/mdm309348-dotcom/coregold-usdt-vcc-anthropic-ipo-claude-billing-deep-guide",
+     "snippet": "pay claude coregold",
+     "meta": {
+      "stars": 102,
+      "stars_per_day": 13.3
+     }
+    },
+    {
+     "source": "github",
+     "title": "laloli2145-star/coregold-usdt-vcc-system-resilience-agent-security-isolation-guide: Reflecting on recent global tech outages and CrowdStrike's push into AI agent security, this guide explains how isolating virtual cards ",
+     "url": "https://github.com/laloli2145-star/coregold-usdt-vcc-system-resilience-agent-security-isolation-guide",
+     "snippet": "",
+     "meta": {
+      "stars": 113,
+      "stars_per_day": 13.1
+     }
+    },
+    {
+     "source": "github",
+     "title": "alanautofin-a11y/coregold-usdt-vcc-apple-ecosystem-apple-pay-setup-guide: 不管是买海外 AI 工具的 iOS 客户端会员、App Store 付费软件，还是在 Safari 里一键面容结账，很多人卡在没有美区本地卡——聊聊把 CoreGold 虚拟卡装进 Apple Wallet 的实操细节。",
+     "url": "https://github.com/alanautofin-a11y/coregold-usdt-vcc-apple-ecosystem-apple-pay-setup-guide",
+     "snippet": "icon applepay coregold usdt-checkout visa",
+     "meta": {
+      "stars": 113,
+      "stars_per_day": 13.1
+     }
+    }
+   ],
+   "fit": 0.2,
+   "fit_domain": "ai",
+   "domains": [],
+   "earn": 7.0,
+   "learn": 9.0,
    "lane": "технологии",
    "toy": {
     "comments": 0,
@@ -1068,8 +816,8 @@
    "toy_score": 0.2,
    "media": null,
    "media_gap": 0.5,
-   "llm_title": "Десктоп-пакет для музыкантов",
-   "llm_what": "пакет программ для работы с музыкой на ПК",
+   "llm_title": "CoreGold USDT VCC",
+   "llm_what": "система обмена USDT через виртуальную криптовалютную сеть с участием CoreGold",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "modrinth": {
@@ -1079,56 +827,56 @@
      "count": 0
     },
     "github": {
-     "count": 293
+     "count": 158
     },
     "domain": {
-     "domain": "desktoppackage.com",
-     "free": false
+     "domain": "coregoldusdtvcc.com",
+     "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 293 репозиториев · домен desktoppackage.com занят",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 158 репозиториев · домен coregoldusdtvcc.com свободен",
    "analysis": {
-    "what": "Инструмент для Windows, который помогает музыкантам и видеоредакторам устанавливать и работать с программами на ПК — например, для настройки VST-плагинов, обработки аудио или редактирования видео. Такие пакеты включают инструкции по установке и настройке.",
-    "why_now": "Упоминаний в GitHub выросли с 1.19 до 201 за неделю — рост в 92.2 раза. В день появляется 620.5 звёзд.",
-    "earn_why": "Можно быстро создать и продать пакеты, если они решают конкретные задачи (например, установка VST-плагинов).",
-    "learn_why": "Знание работы с VST, настройкой ПК и интеграцией программ — ключ к пониманию, как строить такие пакеты.",
-    "kill_criteria": "Появление 10+ отрицательных отзывов в GitHub о нестабильности или сложности установки, или отсутствие активного обновления в течение 2 недель",
+    "what": "CoreGold USDT VCC — это инструмент для оплаты в USDT, позволяющий использовать криптовалюту в системах, где требуется поддержка виртуальных карт или платежей через Apple Pay и другие сервисы. Он активно обсуждается в сообществе разработчиков как способ обойти ограничения на использование локальных карт в международных приложениях.",
+    "why_now": "Упоминаний в GitHub выросли с 4.38 до 92 за неделю — рост в 17.3 раза",
+    "earn_why": "Технология может быть использована для быстрой интеграции в платформы, где есть спрос на криптовалютные платежи",
+    "learn_why": "Разработчики и эксперты в области крипто-платежей и Apple Pay могут быстро получить преимущество в решении реальных задач",
+    "kill_criteria": "Появление официального уведомления от Apple или крупной платформы о запрете или ограничении использования USDT в платежах",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать десктоп-пакет для музыкантов, включающий установку и настройку VST-плагинов (например, Roland Cloud)",
-      "first_step": "Создать репозиторий на GitHub с инструкциями по установке и настройке, добавить 10 примеров рабочих конфигураций"
+      "idea": "Создать интеграцию CoreGold USDT VCC в приложения для покупки AI-сервисов в Apple App Store",
+      "first_step": "Проверить, есть ли в App Store API-поддержка для USDT-платежей и подключить CoreGold как оплату в тестовом режиме"
      },
      {
-      "channel": "продукт на основе технологии",
-      "idea": "Разработать пакет для обработки аудио (например, iZotope RX) с автоматизированным рабочим потоком",
-      "first_step": "Найти 3 популярных рабочих процессов в репозиториях и оформить их как готовые скрипты для установки"
+      "channel": "мод или ассет",
+      "idea": "Разработать мод для Minecraft, который позволяет игрокам использовать USDT через CoreGold как валюту",
+      "first_step": "Создать минимальный функционал в Minecraft-моде, подключив CoreGold как источник платежей через API"
      },
      {
-      "channel": "продукт на основе технологии",
-      "idea": "Создать пакет для редактирования видео в CapCut Open — с поддержкой Windows 10/11 и инструкциями по настройке",
-      "first_step": "Создать минимальный репозиторий с примерами таймлайнов и добавлением меток для быстрой настройки"
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Написать обзор для разработчиков, как настроить CoreGold для работы с платформами Apple Pay и AI-сервисами",
+      "first_step": "Собрать примеры из GitHub-репозиториев и оформить в структурированную статью с пошаговыми инструкциями"
      }
     ],
-    "cheap_bet": "Создать репозиторий на GitHub с инструкциями по установке и настройке, добавить 10 примеров рабочих конфигураций",
-    "title_ru": "Десктоп-пакет для музыкантов",
+    "cheap_bet": "Проверить, есть ли в App Store API-поддержка для USDT-платежей и подключить CoreGold как оплату в тестовом режиме",
+    "title_ru": "CoreGold USDT VCC",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:flash flooding",
-   "label": "flash flooding",
+   "term": "trends:राज्य सभा",
+   "label": "राज्य सभा",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
-   "value": 200000,
+   "value": 10000,
    "expected": 50.0,
-   "growth": 10.38,
+   "growth": 6.07,
    "novelty": 1.0,
-   "metric_label": "200 тыс. поисковых запросов за сутки (оценка Google) · новое в списке",
+   "metric_label": "10 тыс. поисковых запросов за сутки (оценка Google) · новое в списке",
    "by_source": {
     "trends": 1
    },
@@ -1136,7 +884,7 @@
    "spark": [
     0,
     0,
-    200000
+    10000
    ],
    "parts": {
     "growth": 1.0,
@@ -1146,22 +894,22 @@
    "examples": [
     {
      "source": "trends",
-     "title": "flash flooding",
-     "url": "https://trends.google.com/trends/explore?q=flash%20flooding",
-     "snippet": "Bass encourages L.A. residents to work from home Tuesday amid potentially 'life threatening' storm",
+     "title": "राज्य सभा",
+     "url": "https://trends.google.com/trends/explore?q=राज्य%20सभा",
+     "snippet": "परिसीमन से जुड़े बिल पास होने के बाद एनडीए की महिला सांसदों ने पीएम मोदी का जताया आभार",
      "meta": {
-      "value": "200 тыс. поисковых запросов за сутки (оценка Google)"
+      "value": "10 тыс. поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
    "aliases": [],
-   "fit": 0.9,
-   "fit_domain": "ai",
+   "fit": 0.0,
+   "fit_domain": "",
    "earn": 6.0,
-   "learn": 8.0,
+   "learn": 3.0,
    "stars_per_day": 0,
-   "llm_title": "Мем о наводнениях",
-   "llm_what": "вирусный мем о наводнениях и их последствиях в Лос-Анджелесе",
+   "llm_title": "Мем о женщинах в Райт Сабхе",
+   "llm_what": "мем о женщинах-созидателях в Рाज्य Сभе после принятия законов",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
     "modrinth": {
@@ -1171,41 +919,37 @@
      "count": 0
     },
     "github": {
-     "count": 451
-    },
-    "domain": {
-     "domain": "flashflooding.com",
-     "free": false
+     "count": 0
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 451 репозиториев · домен flashflooding.com занят",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев",
    "analysis": {
-    "what": "Мем о наводнениях — интернет-явление, связанное с реальными наводнениями, где люди создают и распространяют ироничные или абсурдные истории, имитирующие реакцию на стихийные бедствия.",
-    "why_now": "200 тыс. поисковых запросов за сутки (оценка Google)",
-    "earn_why": "Мемы могут быть быстро адаптированы в контенте, но требуют контекста и несут риски из-за непредсказуемости",
-    "learn_why": "Понимание структуры мемов и реакции на стихийные бедствия важно для создания контента",
-    "kill_criteria": "Падение поисковых запросов ниже 50 тыс. за сутки в течение 3 дней подряд",
-    "stage": "разгон",
+    "what": "Мем о женщинах в Райт Сабхе — интернет-явление, когда женщины-созидатели в парламенте (Райт Сабхе) в ответ на действия ПМ Моди выражают благодарность, что превратилось в вирусный образ с элементами иронии и сарказма.",
+    "why_now": "10 тыс. поисковых запросов в день (оценка Google Trends) — рост с нуля, новое в списке.",
+    "earn_why": "Мем может быть использован в коммерческих проектах (мерч, реклама), но без прямого дохода в начале",
+    "learn_why": "Социальные и политические контексты в мемах — важны для понимания, но не требуют глубоких знаний",
+    "kill_criteria": "Падение поисковых запросов до 1000 в день и исчезновение в Google Trends",
+    "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать игру, где игроки строят города, которые разрушаются при наводнениях, с ироничными сценариями",
-      "first_step": "Найти 3 примера мемов о наводнениях в соцсетях и проанализировать их структуру"
+      "idea": "Создать мини-игру, где игроки выбирают, как женщины-созидатели в Райт Сабхе реагируют на действия ПМ Моди",
+      "first_step": "Найти 3 примера сценариев из мемов и оформить их в виде сценария для игры"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где вода вливается в здания и вызывает абсурдные последствия",
-      "first_step": "Проверить, есть ли уже моды с подобными сценариями в Minecraft, и найти 2-3 готовых примера"
+      "idea": "Создать мод для Minecraft, где в парламенте появляются женщины-созидатели с ироничными реакциями",
+      "first_step": "Создать 1-2 сценария с реакциями и визуализировать их в формате текста и изображений"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с интерактивной картой, где пользователи могут ввести город и увидеть, как бы там выглядело наводнение по мему",
-      "first_step": "Создать базовую HTML-страницу с картой и примером текста из мемов"
+      "idea": "Создать простой веб-сайт с коллекцией мемов о женщинах в Райт Сабхе и их реакциях",
+      "first_step": "Собрать 5 актуальных мемов из Google Trends и оформить в виде карточки с описанием"
      }
     ],
-    "cheap_bet": "Найти 3 примера мемов о наводнениях в соцсетях и проанализировать их структуру",
-    "title_ru": "Мем о наводнениях",
+    "cheap_bet": "Найти 3 примера сценариев из мемов и оформить их в виде сценария для игры",
+    "title_ru": "Мем о женщинах в Райт Сабхе",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1249,8 +993,8 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 4.0,
-   "learn": 6.0,
+   "earn": 6.0,
+   "learn": 4.0,
    "stars_per_day": 0,
    "llm_title": "Мемы O Algo Keys",
    "llm_what": "серией мемов с персонажем Meximutt, который говорит «keys» («kill yourself»)",
@@ -1274,8 +1018,8 @@
    "analysis": {
     "what": "Мем о персонаже O Algo Keys, который говорит слово «keys» (в прямом смысле — «уничтожай себя»), впервые появился в ноябре 202. Персонаж Meximutt, известный как O Algo или Mateo, стал символом AI-созданных мемов.",
     "why_now": "16 новая запись в базе мемов",
-    "earn_why": "Мемы могут быть использованы в коммерческих проектах, но без прямого продажного потенциала",
-    "learn_why": "Понимание мемов AI-генерации важно для анализа культурных трендов",
+    "earn_why": "Мемы могут быть использованы в коммерческих проектах, но требуют активного контента",
+    "learn_why": "Понимание мемов и AI-генерации важно для создания контента, но не требует глубоких знаний",
     "kill_criteria": "Появление менее 1000 просмотров в 30 дней или отсутствие новых контентов в течение 2 недель",
     "stage": "зарождение",
     "window": "недели",
@@ -1288,12 +1032,12 @@
      {
       "channel": "мод или ассет",
       "idea": "Создать мод для Minecraft с персонажем Meximutt, который говорит «keys» при взаимодействии",
-      "first_step": "Создать 3D-модель персонажа и добавить в Minecraft через моды"
+      "first_step": "Создать 3D-модель персонажа и добавить скрипт с голосом"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать сайт oalgokeys.com с коллекцией мемов и интерактивными историями персонажа",
-      "first_step": "Зарегистрировать домен oalgokeys.com и разместить базу мемов"
+      "idea": "Создать сайт oalgokeys.com с коллекцией мемов и интерактивными историями",
+      "first_step": "Зарегистрировать домен и разместить базу мемов с описанием и изображениями"
      }
     ],
     "cheap_bet": "Найти или создать шаблон для персонажа в Roblox, включая анимацию и диалог",
@@ -1303,24 +1047,24 @@
    }
   },
   {
-   "term": "trends:kar",
-   "label": "kar",
+   "term": "trends:интер – дженоа",
+   "label": "интер – дженоа",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
-   "value": 10000,
+   "value": 5000,
    "expected": 50.0,
-   "growth": 6.07,
+   "growth": 5.09,
    "novelty": 1.0,
-   "metric_label": "10 тыс. поисковых запросов за сутки (оценка Google) · новое в списке",
+   "metric_label": "5000 поисковых запросов за сутки (оценка Google) · новое в списке",
    "by_source": {
     "trends": 1
    },
-   "score": 84.5,
+   "score": 84.6,
    "spark": [
     0,
     0,
-    10000
+    5000
    ],
    "parts": {
     "growth": 1.0,
@@ -1330,11 +1074,11 @@
    "examples": [
     {
      "source": "trends",
-     "title": "kar",
-     "url": "https://trends.google.com/trends/explore?q=kar",
-     "snippet": "Bir ilçede eğitime kar engeli",
+     "title": "интер – дженоа",
+     "url": "https://trends.google.com/trends/explore?q=интер%20–%20дженоа",
+     "snippet": "«Интер» с минимальным счетом обыграл «Дженоа» и вышел в ¼ финала Кубка Италии",
      "meta": {
-      "value": "10 тыс. поисковых запросов за сутки (оценка Google)"
+      "value": "5000 поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
@@ -1342,65 +1086,65 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 4.0,
-   "learn": 2.0,
+   "learn": 5.0,
    "stars_per_day": 0,
-   "llm_title": "Мем «Кар»",
-   "llm_what": "мем или сленг, обозначающий ",
+   "llm_title": "Интер – Дженоа",
+   "llm_what": "мем о матче между Интером и Дженоа с минимальным счётом",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
     "modrinth": {
-     "count": 313
+     "count": 0
     },
     "steam": {
-     "count": 10
+     "count": 0
     },
     "github": {
-     "count": 314275
+     "count": 0
     }
    },
-   "occupancy_text": "моды Minecraft: 313 · Steam: 10 игр · GitHub: 314275 репозиториев",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев",
    "analysis": {
-    "what": "Мем «Кар» — интернет-явление, связанное с образом человека, который мешает обучению, часто в контексте школьной системы. В тренде — сценарии, где «кар» становится символом препятствия.",
-    "why_now": "10 тыс. поисковых запросов в сутки (оценка Google)",
-    "earn_why": "Мемы с низкой вовлечённостью и неясной коммерческой ценностью",
-    "learn_why": "Мемы быстро меняются, экспертиза устаревает за несколько недель",
-    "kill_criteria": "Снижение поисковых запросов до 500 в сутки или исчезновение в Google Trends",
-    "stage": "разгон",
+    "what": "Мем о футбольном матче, где команда «Интер» обыграла «Дженоа» и вышла в ¼ финала Кубка Италии. В меме «Интер – Дженоа» используется как ироничное или саркастическое выражение, подчёркивающее победу «Интера».",
+    "why_now": "5000 поисковых запросов за сутки (оценка Google)",
+    "earn_why": "Мемы могут быть использованы в контенте, но требуют активного участия и не приносят прямого дохода без продвижения",
+    "learn_why": "Понимание культурных мемов важно для контент-маркетинга, но не требует глубоких знаний",
+    "kill_criteria": "Снижение поисковых запросов до 100 в сутки или исчезновение из Google Trends",
+    "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки должны устранять «кар» в школе, чтобы пройти уровень",
-      "first_step": "Найти 3 примера сценариев из мемов и переписать их в формате сюжета"
+      "idea": "Создать мини-игру, где игроки выбирают команды и «игрывают» в матч «Интер – Дженоа» с сценарием победы или поражения",
+      "first_step": "Найти 3 примера сценариев из мемов и оформить их в виде сюжета для игры"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать 3D-мод в Minecraft, где «кар» — это препятствие, которое нужно убрать",
-      "first_step": "Создать базовую модель «кар» в Minecraft и разместить её в публичном репозитории"
+      "idea": "Создать мод для Minecraft, где в мире есть стадион и флаги команд «Интер» и «Дженоа»",
+      "first_step": "Найти 2 изображения с мемами и сделать их 3D-моделями в Minecraft"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с интерактивным поиском мемов «Кар» по регионам",
-      "first_step": "Собрать 10 примеров мемов из Google Trends и оформить в виде карточки"
+      "idea": "Создать простой сайт с интерактивной картой, где пользователи могут выбрать дату матча и увидеть, как проходил матч в мемах",
+      "first_step": "Собрать 5 ключевых дат и сценариев из поисковых запросов"
      }
     ],
-    "cheap_bet": "Найти 3 примера сценариев из мемов и переписать их в формате сюжета",
-    "title_ru": "Мем «Кар»",
+    "cheap_bet": "Найти 3 примера сценариев из мемов и оформить их в виде сюжета для игры",
+    "title_ru": "Интер – Дженоа",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:q2 gdp growth",
-   "label": "q2 gdp growth",
+   "term": "trends:ibovespa hoje",
+   "label": "ibovespa hoje",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
-   "value": 10000,
+   "value": 5000,
    "expected": 50.0,
-   "growth": 6.07,
+   "growth": 5.09,
    "novelty": 1.0,
-   "metric_label": "10 тыс. поисковых запросов за сутки (оценка Google) · новое в списке",
+   "metric_label": "5000 поисковых запросов за сутки (оценка Google) · новое в списке",
    "by_source": {
     "trends": 1
    },
@@ -1408,21 +1152,21 @@
    "spark": [
     0,
     0,
-    10000
+    5000
    ],
    "parts": {
     "growth": 1.0,
-    "rank": 0.96,
+    "rank": 0.97,
     "novelty": 1.0
    },
    "examples": [
     {
      "source": "trends",
-     "title": "q2 gdp growth",
-     "url": "https://trends.google.com/trends/explore?q=q2%20gdp%20growth",
-     "snippet": "QUARTERLY ESTIMATES OF GROSS DOMESTIC PRODUCT FOR THE SECOND QUARTER (JULY-SEPTEMBER) OF 2026-27",
+     "title": "ibovespa hoje",
+     "url": "https://trends.google.com/trends/explore?q=ibovespa%20hoje",
+     "snippet": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco",
      "meta": {
-      "value": "10 тыс. поисковых запросов за сутки (оценка Google)"
+      "value": "5000 поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
@@ -1430,11 +1174,11 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 2.0,
-   "learn": 3.0,
+   "learn": 5.0,
    "stars_per_day": 0,
-   "llm_title": "Рост ВВП второго квартала",
-   "llm_what": "показатель роста ВВП за второй квартал",
-   "llm_kind": "рыночная возможность",
+   "llm_title": "ИБОВЕСПА сегодня",
+   "llm_what": "дневной показатель индекса биржи IBOVESPA",
+   "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
     "modrinth": {
      "count": 0
@@ -1446,38 +1190,38 @@
      "count": 0
     },
     "domain": {
-     "domain": "q2gdpgrowth.com",
-     "free": true
+     "domain": "ibovespahoje.com",
+     "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен q2gdpgrowth.com свободен",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен ibovespahoje.com занят",
    "analysis": {
-    "what": "Интерес к прогнозам роста ВВП второго квартала (Q2) в 2026–27 годах. Люди ищут оценки экономического роста на период с июля по сентябрь.",
-    "why_now": "10 тыс. поисковых запросов в сутки — новый уровень в списке Google Trends.",
-    "earn_why": "Нет прямого дохода от поиска — это аналитическая информация",
-    "learn_why": "Понимание экономических прогнозов полезно для анализа, но не требует глубоких знаний",
-    "kill_criteria": "Снижение поисковых запросов до 5 тыс. в сутки или исчезновение из Google Trends",
+    "what": "Мем «ИБОВЕСПА сегодня» — интернет-явление, связанное с бразильским индексом фондового рынка IBOVESPA. Появился в контексте новостей о росте или падении индекса, где вирусный текст «Ibovespa hoje» используется как шутливое или ироничное упоминание.",
+    "why_now": "5000 поисковых запросов в сутки (оценка Google)",
+    "earn_why": "Мем не имеет прямой коммерческой ценности, но может быть использован в ироничных контекстах",
+    "learn_why": "Понимание мемов фондовых индексов полезно для анализа социальных трендов в финансах",
+    "kill_criteria": "Падение поисковых запросов ниже 1000 в сутки или исчезновение в Google Trends",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать игру, где игроки строят экономические модели и прогнозируют рост ВВП",
-      "first_step": "Найти 3 примера экономических сценариев из открытых источников"
-     },
-     {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с прогнозами и графиками роста ВВП Q2",
-      "first_step": "Зарегистрировать домен q2gdpgrowth.com и разместить базу данных из открытых источников"
+      "idea": "Создать мини-игру, где игроки прогнозируют движение IBOVESPA, а результаты отображаются в виде «Ibovespa hoje»",
+      "first_step": "Найти 1–2 примера вирусных постов в соцсетях с упоминанием «Ibovespa hoje»"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где игроки могут моделировать рост ВВП",
-      "first_step": "Найти 2 экономических сценария для визуализации в Minecraft"
+      "idea": "Создать мод в Minecraft, где в игре появляется текст «Ibovespa hoje» при падении или росте цен",
+      "first_step": "Проверить, есть ли в Minecraft-сообществе моды, связанные с фондами или фондами в мемах"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать простой веб-сайт с отображением текущего значения IBOVESPA и шутливым текстом «Ibovespa hoje»",
+      "first_step": "Проверить, занят ли домен ibovespahoje.com"
      }
     ],
-    "cheap_bet": "Найти 3 примера экономических сценариев из открытых источников",
-    "title_ru": "Рост ВВП второго квартала",
+    "cheap_bet": "Найти 1–2 примера вирусных постов в соцсетях с упоминанием «Ibovespa hoje»",
+    "title_ru": "ИБОВЕСПА сегодня",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1488,11 +1232,11 @@
    "lane": "игры",
    "kind": "объект",
    "now": 1,
-   "value": 170315,
-   "expected": 140.0,
-   "growth": 8.67,
+   "value": 116848,
+   "expected": 111.0,
+   "growth": 8.46,
    "novelty": 1.0,
-   "metric_label": "170 тыс. игроков онлайн · новое в списке",
+   "metric_label": "117 тыс. игроков онлайн · новое в списке",
    "by_source": {
     "roblox": 1
    },
@@ -1500,7 +1244,7 @@
    "spark": [
     0,
     0,
-    170315
+    116848
    ],
    "parts": {
     "growth": 1.0,
@@ -1514,15 +1258,15 @@
      "url": "https://www.roblox.com/games/79546208627805",
      "snippet": "Survival",
      "meta": {
-      "value": "170 тыс. игроков онлайн"
+      "value": "117 тыс. игроков онлайн"
      }
     }
    ],
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 8.0,
-   "learn": 6.0,
+   "earn": 7.0,
+   "learn": 5.0,
    "stars_per_day": 0,
    "llm_title": "99 Ночей в лесу",
    "llm_what": "survival-игра в лесу с элементами мистики и выживания",
@@ -1532,51 +1276,51 @@
      "count": 3
     },
     "steam": {
-     "count": 1
+     "count": 0
     },
     "github": {
-     "count": 490
+     "count": 491
     },
     "domain": {
      "domain": "99nightsinthe.com",
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 3 · Steam: 1 игр · GitHub: 490 репозиториев · домен 99nightsinthe.com свободен",
+   "occupancy_text": "моды Minecraft: 3 · Steam: 0 игр · GitHub: 491 репозиториев · домен 99nightsinthe.com свободен",
    "analysis": {
-    "what": "Игра в Roblox под названием «99 Ночей в лесу» — выживание в лесной среде с элементами мистики и динамичного взаимодействия.",
-    "why_now": "170 тыс. игроков онлайн — новый в списке, указывает на резкий рост интереса.",
-    "earn_why": "Можно быстро создать и запустить игру с вовлечёнными игроками, использовать платформу Roblox для монетизации через виртуальные товары",
-    "learn_why": "Понимание механик выживания и мистики позволяет быстро адаптировать идеи к другим проектам",
-    "kill_criteria": "Снижение до 10 тыс. игроков онлайн в течение 3 дней или отсутствие обновлений в течение 7 дней",
+    "what": "Игра в Roblox под названием «99 Ночей в лесу» — выживание в экосистеме леса с элементами мистики и динамичного взаимодействия. В неё уже входят 117 тысяч игроков онлайн.",
+    "why_now": "117 тыс. игроков онлайн — новый в списке, что указывает на резкий рост интереса.",
+    "earn_why": "Можно быстро создать копию игры и продавать ассеты или моды в Roblox-экосистеме",
+    "learn_why": "Знание механик выживания и мистики позволяет быстро адаптироваться к новым играм",
+    "kill_criteria": "Снижение онлайн-игроков до 10 тыс. и отсутствие новых пользователей в течение 7 дней",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать или модифицировать игру в Roblox под названием «99 Ночей в лесу» в жанре выживания",
-      "first_step": "Проверить доступность и настроить базовую сцену с деревьями, огнём и ночным светом"
+      "idea": "Создать собственную версию игры «99 Ночей в лесу» в Roblox с аналогичной механикой выживания",
+      "first_step": "Запустить тестовую версию в Roblox с базовыми элементами (лес, ресурсы, борьба с врагами)"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, вдохновлённый механикой игры «99 Ночей в лесу»",
-      "first_step": "Создать концепт сценария и тестовый мод с элементами выживания и тайны"
+      "idea": "Разработать мод для Minecraft, вдохновлённый механикой «99 Ночей в лесу»",
+      "first_step": "Создать концепт-мод с элементами выживания и мистики, проверить на форумах Minecraft"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать веб-сайт с описанием игры, гайдами и сообществом игроков",
+      "idea": "Создать сайт с описанием игры и гидом для новичков",
       "first_step": "Зарегистрировать домен 99nightsinthe.com и разместить базовую страницу с описанием"
      }
     ],
-    "cheap_bet": "Проверить доступность и настроить базовую сцену с деревьями, огнём и ночным светом",
+    "cheap_bet": "Запустить тестовую версию в Roblox с базовыми элементами (лес, ресурсы, борьба с врагами)",
     "title_ru": "99 Ночей в лесу",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "steam:4264000",
-   "label": "Orion Blue",
+   "term": "steam:2849750",
+   "label": "KILLDOZER SIMULATOR",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
@@ -1602,8 +1346,8 @@
    "examples": [
     {
      "source": "steam",
-     "title": "Orion Blue",
-     "url": "https://store.steampowered.com/app/4264000",
+     "title": "KILLDOZER SIMULATOR",
+     "url": "https://store.steampowered.com/app/2849750",
      "snippet": "",
      "meta": {
       "value": "100 место в популярных новинках"
@@ -1613,62 +1357,67 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 6.0,
-   "learn": 4.0,
+   "earn": 2.0,
+   "learn": 3.0,
    "stars_per_day": 0,
-   "llm_title": "Игра Orion Blue",
-   "llm_what": "новая игра в жанре стратегии и приключений",
+   "llm_title": "Киллдоцер: симулятор",
+   "llm_what": "симулятор управления грузовиком-экскаватором",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
     "steam": {
-     "count": 1
+     "count": 0
     },
     "github": {
-     "count": 5
+     "count": 0
     },
     "domain": {
-     "domain": "orionblue.com",
-     "free": false
+     "domain": "killdozersimulator.com",
+     "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 1 игр · GitHub: 5 репозиториев · домен orionblue.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен killdozersimulator.com свободен",
    "analysis": {
-    "what": "Игра Orion Blue — новая игра, которая попала в топ-100 популярных новинок на Steam. В списке она находится на 100-м месте, что указывает на относительную новизну и низкий уровень распространённости.",
-    "why_now": "Появилась в новинках на Steam — это первый сигнал о появлении в списке.",
-    "earn_why": "Можно быстро создать копию и запустить на других платформах, если будет интерес к стилю",
-    "learn_why": "Стиль и механики игры могут быть изучены быстро, но глубокое понимание — требует времени",
-    "kill_criteria": "Игра исчезает из топ-100 новинок на Steam и не появляется в других платформах в течение 2 недель",
+    "what": "Игра-симулятор, где игроки управляют грузовиком-экскаватором, появилась на Steam. Входит в список новинок на 100-м месте.",
+    "why_now": "Появилось новое в списке на Steam — 100-е место в популярных новинках.",
+    "earn_why": "Мало игроков, нет прямого дохода от продажи, только в новинках",
+    "learn_why": "Нет необходимости в глубоких знаниях — можно быстро начать с базовой механики",
+    "kill_criteria": "Удаление из списка новинок Steam или отсутствие активных пользователей в течение 2 недель",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Запустить аналогичную игру в Roblox с тем же стилем и названием",
-      "first_step": "Проверить, есть ли в Roblox аналогичные игры или тематические моды"
+      "idea": "Создать игру-симулятор в Roblox, где игроки управляют экскаватором",
+      "first_step": "Проверить, есть ли готовые шаблоны или моды для экскаваторов в Roblox"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, вдохновлённый стилем игры Orion Blue",
-      "first_step": "Найти в Minecraft моды с схожей атмосферой и начать разработку"
+      "idea": "Создать мод для Minecraft, где включён экскаватор",
+      "first_step": "Найти или создать модель экскаватора в формате .json или .obj"
      },
      {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать сайт с описанием игры и её механиками",
-      "first_step": "Занять домен orionblue.com и разместить базовую страницу"
+      "channel": "игра в Roblox",
+      "idea": "Разработать мини-игру с элементами симуляции, где игроки строят объекты",
+      "first_step": "Создать базовую сцену с движущимся экскаватором и простым интерфейсом"
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox аналогичные игры или тематические моды",
-    "title_ru": "Игра Orion Blue",
+    "cheap_bet": "Проверить, есть ли готовые шаблоны или моды для экскаваторов в Roblox",
+    "title_ru": "Киллдоцер: симулятор",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "itch:https://yaxworks.itch.io/game-about-botting-in-an-mmorpg",
-   "label": "Game About Botting in an MMORPG",
+   "term": "itch:https://coolom-games.itch.io/dating-killmulator-2",
+   "label": "Dating Killmulator 2",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
@@ -1694,9 +1443,9 @@
    "examples": [
     {
      "source": "itch",
-     "title": "Game About Botting in an MMORPG",
-     "url": "https://yaxworks.itch.io/game-about-botting-in-an-mmorpg",
-     "snippet": "Idle Incremental Single Player Game.",
+     "title": "Dating Killmulator 2",
+     "url": "https://coolom-games.itch.io/dating-killmulator-2",
+     "snippet": "A comedic dating sim about surviving the complexities of modern love (and serial killers).",
      "meta": {
       "value": "36 место в «новых и популярных»"
      }
@@ -1704,63 +1453,63 @@
    ],
    "aliases": [],
    "fit": 1.0,
-   "fit_domain": "games",
-   "earn": 4.0,
-   "learn": 5.0,
+   "fit_domain": "ai",
+   "earn": 6.0,
+   "learn": 3.0,
    "stars_per_day": 0,
-   "llm_title": "Игра о ботах в MMORPG",
-   "llm_what": "игра о ботах в MMORPG с механикой накопления ресурсов",
+   "llm_title": "Dating Killmulator 2",
+   "llm_what": "комедийная игра о любви и выживании среди убийц",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
     "modrinth": {
      "count": 0
     },
     "steam": {
-     "count": 2
+     "count": 0
     },
     "github": {
      "count": 0
     },
     "domain": {
-     "domain": "gameaboutbottingin.com",
-     "free": true
+     "domain": "datingkillmulator2.com",
+     "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 2 игр · GitHub: 0 репозиториев · домен gameaboutbottingin.com свободен",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен datingkillmulator2.com занят",
    "analysis": {
-    "what": "Игра, где игроки управляют ботами в MMORPG-среде, в стиле инкрементальной игры. Игра в стиле «пассивного роста» с элементами стратегии.",
-    "why_now": "Новое в списке «новых и популярных» на itch.io — 36 место.",
-    "earn_why": "Мало прямого дохода, но есть потенциал через продажу модов или веб-инструментов",
-    "learn_why": "Понимание механик бот-игр важно для разработки, но не требует глубоких знаний",
-    "kill_criteria": "Отсутствие новых пользователей в течение 2 недель или отсутствие комментариев в течение 1 недели",
+    "what": "Игра-мем в жанре датинг-симулятора с элементами комедии и ужасов, где игрок выживает в сложностях современной любви и последовательных убийств. Игра появилась на платформе itch.io.",
+    "why_now": "36-е место в списке «новых и популярных» на itch.io — показатель роста визуального внимания.",
+    "earn_why": "Мемы с элементами ужасов и комедии могут быстро привлекать внимание, но требуют высокой вовлечённости и контента",
+    "learn_why": "Типичный мем-жанр требует понимания культурных трендов и сценариев, но не требует глубоких знаний",
+    "kill_criteria": "Упадёт в топе ниже 100-го места в списке новинок на itch.io или исчезнет с платформы",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать игру о ботах в MMORPG с пассивным ростом ресурсов",
-      "first_step": "Создать прототип на itch.io с описанием механики ботов и роста ресурсов"
+      "idea": "Создать аналогичную игру в Roblox с элементами датинга и ужасов",
+      "first_step": "Проверить, есть ли в Roblox подобные проекты и их уровень вовлечённости"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, где игроки управляют ботами в мире",
-      "first_step": "Найти базовые механики ботов и прототипировать их в Minecraft-моде"
+      "idea": "Разработать мод для Minecraft, в котором включить элементы датинг-симулятора и убийств",
+      "first_step": "Найти базовые моды с тематикой любви и ужасов"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать сайт с описанием и гайдами по бот-играм в MMORPG",
-      "first_step": "Зарегистрировать домен gameaboutbottingin.com и разместить базовый контент"
+      "idea": "Создать веб-сайт с интерактивной игрой по типу Dating Killmulator 2",
+      "first_step": "Запустить простую версию сайта с визуальным интерфейсом и тестовым сценарием"
      }
     ],
-    "cheap_bet": "Создать прототип на itch.io с описанием механики ботов и роста ресурсов",
-    "title_ru": "Игра о ботах в MMORPG",
+    "cheap_bet": "Проверить, есть ли в Roblox подобные проекты и их уровень вовлечённости",
+    "title_ru": "Dating Killmulator 2",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "steam:5165390",
-   "label": "HOOD",
+   "term": "steam:5279840",
+   "label": "SCRAPSCRAP",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
@@ -1786,8 +1535,8 @@
    "examples": [
     {
      "source": "steam",
-     "title": "HOOD",
-     "url": "https://store.steampowered.com/app/5165390",
+     "title": "SCRAPSCRAP",
+     "url": "https://store.steampowered.com/app/5279840",
      "snippet": "",
      "meta": {
       "value": "99 место в популярных новинках"
@@ -1797,67 +1546,62 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 7.0,
-   "learn": 8.0,
+   "earn": 4.0,
+   "learn": 3.0,
    "stars_per_day": 0,
-   "llm_title": "Игра HOOD",
-   "llm_what": "новая игра в жанре приключений и стратегии с элементами динамичного мира",
+   "llm_title": "SCRAPSCRAP",
+   "llm_what": "новая игра с механикой сбора и переработки ресурсов",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
-    "roblox": {
-     "count": 17,
-     "top_players": 2349,
-     "players": 5687
-    },
     "modrinth": {
-     "count": 24
+     "count": 0
     },
     "steam": {
-     "count": 10
+     "count": 0
     },
     "github": {
-     "count": 17543
+     "count": 15
     },
     "domain": {
-     "domain": "hood.com",
+     "domain": "scrapscrap.com",
      "free": false
     }
    },
-   "occupancy_text": "Roblox: 17 игр, лучший онлайн 2349 · моды Minecraft: 24 · Steam: 10 игр · GitHub: 17543 репозиториев · домен hood.com занят",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 15 репозиториев · домен scrapscrap.com занят",
    "analysis": {
-    "what": "Игра HOOD — новая онлайн-игра, которая появилась в списке популярных новинок на Steam и имеет домен hood.com. В списке она находится на 99-м месте, что указывает на относительную низкую популярность.",
-    "why_now": "Появилась в списке новинок на Steam — 1 раз зафиксировано.",
-    "earn_why": "Можно быстро создать копию или мод, если механика проста и востребована",
-    "learn_why": "Понимание механик и структуры игры важно для быстрого создания подобных проектов",
-    "kill_criteria": "Удаление из списка новинок Steam или отсутствие активных пользователей в течение 2 недель",
+    "what": "Игра или мод под названием SCRAPSCRAP, появившийся на Steam и в GitHub. Входит в список популярных новинок на 99-м месте.",
+    "why_now": "Появился в новинках на Steam — 1 запись",
+    "earn_why": "Моды и игры в Minecraft могут быть быстро распространены, но без прямого дохода",
+    "learn_why": "Жанр сбора ресурсов и переработки — базовый, но не требует глубоких знаний",
+    "kill_criteria": "Удаление из списка новинок Steam или отсутствие активности в GitHub за 2 недели",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать аналогичную игру в Roblox, используя механику HOOD",
-      "first_step": "Проверить, есть ли в Roblox аналогичные игровые механики или тематики"
+      "idea": "Создать аналог SCRAPSCRAP в Roblox с механикой сбора и переработки ресурсов",
+      "first_step": "Проверить, есть ли в Roblox аналоги по жанру сбора ресурсов"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, вдохновлённый механикой HOOD",
-      "first_step": "Изучить правила и механики игры HOOD, чтобы понять, что можно перенести в мод"
+      "idea": "Создать мод для Minecraft, основанный на концепции SCRAPSCRAP",
+      "first_step": "Найти базовые ресурсы и механики в Minecraft, соответствующие концепции"
      },
      {
-      "channel": "игра в Roblox",
-      "idea": "Создать мини-игру в Roblox, где игроки могут управлять «hood»-объектами",
-      "first_step": "Найти в Steam описание игры HOOD и выделить ключевые механики"
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать веб-сайт с интерактивной игрой по теме переработки",
+      "first_step": "Запустить статичный сайт на домене scrapscrap.com и добавить простую игру"
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox аналогичные игровые механики или тематики",
-    "title_ru": "Игра HOOD",
+    "cheap_bet": "Проверить, есть ли в Roblox аналоги по жанру сбора ресурсов",
+    "title_ru": "SCRAPSCRAP",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "coingecko:pumpchan",
-   "label": "PumpChan (PUMPCHAN)",
+   "term": "coingecko:asenseai",
+   "label": "AsenseAI (ASENSE)",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
@@ -1883,8 +1627,8 @@
    "examples": [
     {
      "source": "coingecko",
-     "title": "PumpChan (PUMPCHAN)",
-     "url": "https://www.coingecko.com/en/coins/pumpchan",
+     "title": "AsenseAI (ASENSE)",
+     "url": "https://www.coingecko.com/en/coins/asenseai",
      "snippet": "",
      "meta": {
       "value": "15 место в поисковых трендах CoinGecko"
@@ -1894,46 +1638,46 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 7.0,
-   "learn": 5.0,
+   "earn": 6.0,
+   "learn": 4.0,
    "stars_per_day": 0,
-   "llm_title": "PumpChan (PUMPCHAN)",
-   "llm_what": "криптовалютный токен с высоким ростом в цене",
+   "llm_title": "AsenseAI (ASENSE)",
+   "llm_what": "криптовалюта на основе ИИ, растущая в трендах",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "PumpChan — это название криптовалюты, которое входит в топ-15 поисковых трендов на CoinGecko, что указывает на рост интереса к ней.",
-    "why_now": "входит в топ-15 поисковых трендов на CoinGecko",
-    "earn_why": "возможно получить доход от торговли, если цена растет",
-    "learn_why": "нужно понимать рыночные тренды и поведение пользователей в криптовалютной среде",
-    "kill_criteria": "отсутствие роста цены или падение в топе поисковых трендов на CoinGecko",
-    "stage": "разгон",
+    "what": "Поисковый тренд о криптовалютной компании AsenseAI (ASENSE) появился на платформе CoinGecko, где она заняла 15-е место в списке поисковых запросов.",
+    "why_now": "В тренде — 15-е место в поисковых запросах на CoinGecko",
+    "earn_why": "Можно быстро использовать данные для ставок на рост криптовалюты",
+    "learn_why": "Необходимо понимать динамику криптовалютных трендов и поисковую активность",
+    "kill_criteria": "Падение позиции до 100-го места в поисковых трендах CoinGecko или исчезновение из списка",
+    "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "сделать ставку на рост цены PumpChan в криптовалютной торговле",
-      "first_step": "проверить текущую цену и объем торгов на CoinGecko"
+      "idea": "Поставить рыночную ставку на рост капитала AsenseAI в криптовалютной экосистеме",
+      "first_step": "Проверить исторические данные о цене и объеме торгов на CoinGecko"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "выявить и анализировать тренды, связанные с PumpChan, для прогноза движения цены",
-      "first_step": "собрать данные по поисковым запросам и объемам торгов"
+      "idea": "Сделать прогноз по росту капитала AsenseAI на основе поисковых трендов",
+      "first_step": "Собрать данные о поисковых запросах за последние 7 дней"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "создать позицию в криптовалютной стратегии, ориентированную на рост PumpChan",
-      "first_step": "оценить риски и потенциальные волатильности"
+      "idea": "Разработать стратегию вхождения в рынок с участием AsenseAI",
+      "first_step": "Проанализировать топ-10 поисковых запросов в CoinGecko"
      }
     ],
-    "cheap_bet": "проверить текущую цену и объем торгов на CoinGecko",
-    "title_ru": "PumpChan (PUMPCHAN)",
+    "cheap_bet": "Проверить исторические данные о цене и объеме торгов на CoinGecko",
+    "title_ru": "AsenseAI (ASENSE)",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "coingecko:extended-2",
-   "label": "Extended (XTEN)",
+   "term": "coingecko:derive",
+   "label": "Derive (DRV)",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
@@ -1959,8 +1703,8 @@
    "examples": [
     {
      "source": "coingecko",
-     "title": "Extended (XTEN)",
-     "url": "https://www.coingecko.com/en/coins/extended-2",
+     "title": "Derive (DRV)",
+     "url": "https://www.coingecko.com/en/coins/derive",
      "snippet": "",
      "meta": {
       "value": "14 место в поисковых трендах CoinGecko"
@@ -1973,36 +1717,112 @@
    "earn": 7.0,
    "learn": 5.0,
    "stars_per_day": 0,
-   "llm_title": "Криптовалюта Xten",
-   "llm_what": "коин или криптовалюта с кодом Xten",
+   "llm_title": "Криптовалюта Derive (DRV)",
+   "llm_what": "криптовалюта с растущим интересом на рынках",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Криптовалюта Xten входит в топ-15 поисковых трендов на CoinGecko, что указывает на рост интереса к ней.",
-    "why_now": "14 место в поисковых трендах CoinGecko",
-    "earn_why": "Можно быстро получить доход, если угадать рост цены и купить в начале",
-    "learn_why": "Для понимания рыночной динамики и поведения инвесторов важно знать, как работают криптовалютные тренды",
-    "kill_criteria": "Упадет на 10-й позиции в поисковых трендах CoinGecko или исчезнет из списка",
+    "what": "Криптовалюта Derive (DRV) входит в топ-14 поисковых результатов на CoinGecko, что указывает на рост интереса к ней среди пользователей.",
+    "why_now": "14 место в поисковых трендах CoinGecko — новое в списке",
+    "earn_why": "Можно быстро получить доход, если вовлечься в торговлю на рост",
+    "learn_why": "Для понимания рыночной динамики важно знать, как работают криптовалютные тренды",
+    "kill_criteria": "Упадет на 50% в поисковых трендах CoinGecko или исчезнет из списка",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Поставить ставку на рост цены Xten в криптовалютной бирже",
+      "idea": "Поставить ставку на рост цены Derive (DRV) в криптовалютной бирже",
       "first_step": "Проверить исторические данные и объемы торгов на CoinGecko"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать позицию в крипто-инвестиционном портфеле с весом 1–3% на Xten",
-      "first_step": "Оценить риски и сравнить с другими криптовалютами в топе"
+      "idea": "Создать позицию в портфеле с учетом роста интереса к DRV",
+      "first_step": "Оценить риски и коэффициенты волатильности"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Разработать рекламу для привлечения инвесторов, ориентированную на Xten",
-      "first_step": "Собрать данные о поисковых запросах и поведении пользователей"
+      "idea": "Разработать рекламу или контент, привлекающий внимание к DRV как к перспективной криптовалюте",
+      "first_step": "Проанализировать топ-10 поисковых запросов, связанных с DRV"
      }
     ],
     "cheap_bet": "Проверить исторические данные и объемы торгов на CoinGecko",
-    "title_ru": "Криптовалюта Xten",
+    "title_ru": "Криптовалюта Derive (DRV)",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "polymarket:679065",
+   "label": "Will Emmanuel Macron win the 2027 French presidential election?",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 526233.94,
+   "expected": 32684.2,
+   "growth": 2.59,
+   "novelty": 1.0,
+   "metric_label": "526 тыс. долларов оборота за сутки · новое в списке",
+   "by_source": {
+    "polymarket": 1
+   },
+   "score": 78.5,
+   "spark": [
+    0,
+    0,
+    526233.94
+   ],
+   "parts": {
+    "growth": 0.86,
+    "rank": 0.93,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "polymarket",
+     "title": "Will Emmanuel Macron win the 2027 French presidential election?",
+     "url": "https://polymarket.com/market/will-emmanuel-macron-win-the-2027-french-presidential-election",
+     "snippet": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via",
+     "meta": {
+      "value": "526 тыс. долларов оборота за сутки"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.9,
+   "fit_domain": "trading",
+   "earn": 7.0,
+   "learn": 8.0,
+   "stars_per_day": 0,
+   "llm_title": "Ставки на Макрона в 2027 году",
+   "llm_what": "ставка на победу Макрона на президентских выборах в 2027 году",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Люди ставят деньги на то, выиграет ли Эммануэль Макрон на президентских выборах Франции в 2027 году. Это рынок прогнозов, где участники вкладывают деньги в прогнозы о будущем исходе выборов.",
+    "why_now": "Оборот достиг 526 тыс. долларов в сутки — рост с нуля, что указывает на резкое включение рынка.",
+    "earn_why": "Можно быстро получить доход, если угадать исход, но зависит от вероятности и риска",
+    "learn_why": "Знание рынков прогнозов помогает понимать поведение голосования и общественного мнения",
+    "kill_criteria": "Снижение оборота до 0 или отсутствие новых ставок в течение 2 недель",
+    "stage": "разгон",
+    "window": "месяцы",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "Создать ставку на победу Макрона в 2027 году через Polymarket",
+      "first_step": "Открыть аккаунт на Polymarket и ввести вопрос о выборах"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Анализировать динамику ставок для выявления скрытых трендов в общественном мнении",
+      "first_step": "Проверить исторические данные по ставкам на Макрона в предыдущих выборах"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Создать агрегатор ставок для анализа позиций кандидатов",
+      "first_step": "Собрать данные по ставкам на Макрона и других кандидатов"
+     }
+    ],
+    "cheap_bet": "Открыть аккаунт на Polymarket и ввести вопрос о выборах",
+    "title_ru": "Ставки на Макрона в 2027 году",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -2013,23 +1833,23 @@
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
-   "value": 13,
+   "value": 10,
    "expected": 0.5,
-   "growth": 3.22,
+   "growth": 2.87,
    "novelty": 1.0,
-   "metric_label": "13 место в поисковых трендах CoinGecko · новое в списке",
+   "metric_label": "10 место в поисковых трендах CoinGecko · новое в списке",
    "by_source": {
     "coingecko": 1
    },
-   "score": 81.4,
+   "score": 74.5,
    "spark": [
     0,
     0,
-    13
+    10
    ],
    "parts": {
-    "growth": 1.0,
-    "rank": 0.86,
+    "growth": 0.96,
+    "rank": 0.64,
     "novelty": 1.0
    },
    "examples": [
@@ -2039,418 +1859,93 @@
      "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
      "snippet": "",
      "meta": {
-      "value": "13 место в поисковых трендах CoinGecko"
+      "value": "10 место в поисковых трендах CoinGecko"
      }
     }
    ],
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 4.0,
-   "learn": 5.0,
+   "earn": 6.0,
+   "learn": 7.0,
    "stars_per_day": 0,
-   "llm_title": "WLFI — криптовалюта",
-   "llm_what": "криптовалюта с ростом интереса в поисковых трендах",
+   "llm_title": "Криптовалюта WLFI",
+   "llm_what": "коин с ростом интереса в поисковых трендах",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "WLFI — новая криптовалюта, которая входит в топ-13 поисковых трендов на CoinGecko.",
-    "why_now": "входит в топ-13 поисковых трендов на CoinGecko",
-    "earn_why": "мало информации, но есть потенциал для быстрого входа в рост",
-    "learn_why": "нужно понимать структуру рынка криптовалют и динамику поисковых трендов",
-    "kill_criteria": "отсутствие роста цен в течение 14 дней или исчезновение из топ-13 поисковых трендов",
+    "what": "Криптовалюта WLFI входит в топ-10 поисковых трендов на CoinGecko, что указывает на рост интереса к ней среди пользователей.",
+    "why_now": "Появилось на 10-м месте в поисковых трендах CoinGecko — это первый вхождение в список.",
+    "earn_why": "Можно быстро получить доход, если вовлечься в торговлю или ставки, но только при наличии рыночной активности",
+    "learn_why": "Для понимания рыночных движений важно знать, как работают поисковые тренды и поведение инвесторов",
+    "kill_criteria": "Удаление из топ-10 поисковых трендов CoinGecko или падение интереса без новых поисковых запросов",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "поставить рыночную ставку на рост цен WLFI в ближайшие 30 дней",
-      "first_step": "проверить исторические данные и объемы торгов на CoinGecko"
+      "idea": "Поставить ставку на WLFI в криптовалютной бирже",
+      "first_step": "Проверить текущую цену и объем торгов на CoinGecko"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "создать позицию в крипто-портфолио с весом 1–3% на WLFI",
-      "first_step": "оценить риски и корреляцию с другими криптовалютами"
+      "idea": "Создать аналитический отчет о росте интереса к WLFI",
+      "first_step": "Собрать данные о поисковых запросах и топ-10 криптовалют на CoinGecko"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "разработать рекламу или контент, подчеркивающий потенциал WLFI как новой криптовалюты",
-      "first_step": "провести анализ поисковых запросов и ключевых слов"
+      "idea": "Разработать стратегию для инвестирования в WLFI",
+      "first_step": "Проанализировать исторические данные и тренды поисковых запросов"
      }
     ],
-    "cheap_bet": "проверить исторические данные и объемы торгов на CoinGecko",
-    "title_ru": "WLFI — криптовалюта",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "polymarket:559652",
-   "label": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
-   "lane": "рынки",
-   "kind": "объект",
-   "now": 1,
-   "value": 285156.706156,
-   "expected": 33354.0,
-   "growth": 1.81,
-   "novelty": 1.0,
-   "metric_label": "285 тыс. долларов оборота за сутки · новое в списке",
-   "by_source": {
-    "polymarket": 1
-   },
-   "score": 68.6,
-   "spark": [
-    0,
-    0,
-    285156.706156
-   ],
-   "parts": {
-    "growth": 0.6,
-    "rank": 0.88,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "polymarket",
-     "title": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
-     "url": "https://polymarket.com/market/will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
-     "snippet": "This market will resolve to “Yes” if the named individual wins and accepts the 2028 nomination of the Democratic Party for U.S. president. Otherwise, this market will resolve to “No”.\n\nThe resolution source for this market will be a consensus of official Democratic Party sources.\n\nAny replacement of",
-     "meta": {
-      "value": "285 тыс. долларов оборота за сутки"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.9,
-   "fit_domain": "trading",
-   "earn": 7.0,
-   "learn": 6.0,
-   "stars_per_day": 0,
-   "llm_title": "Ставки на Ньюсома в 2028 году",
-   "llm_what": "ставка на получение кандидатуры в президентские выборы",
-   "llm_kind": "рыночная возможность",
-   "analysis": {
-    "what": "Люди ставят деньги на то, выиграет ли Гэвин Ньюсом в 2028 году на выборах президента США от демократов. Ставки фиксируются на платформе Polymarket.",
-    "why_now": "Оборот за сутки — 285 тыс. долларов, новое в списке.",
-    "earn_why": "Можно быстро получить доход, если угадать исход, но требует активного мониторинга и риска.",
-    "learn_why": "Знание структуры рынков и поведения ставок полезно для анализа политических трендов.",
-    "kill_criteria": "Оборот снизится до 10 тыс. долларов за сутки и не будет расти в течение 7 дней",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "рыночная ставка",
-      "idea": "Создать ставку на победу Ньюсома в 2028 году",
-      "first_step": "Открыть ставку на Polymarket и ввести сумму в 100–500 долларов"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Анализировать тренды ставок для прогноза настроения избирателей",
-      "first_step": "Проверить динамику ставок за последние 3 дня"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Создать отчёт о ставках для инвесторов или аналитиков",
-      "first_step": "Собрать данные по 3-м активным рынках с наибольшим оборотом"
-     }
-    ],
-    "cheap_bet": "Открыть ставку на Polymarket и ввести сумму в 100–500 долларов",
-    "title_ru": "Ставки на Ньюсома в 2028 году",
+    "cheap_bet": "Проверить текущую цену и объем торгов на CoinGecko",
+    "title_ru": "Криптовалюта WLFI",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   }
  ],
  "outside": [],
- "wave": [
-  {
-   "term": "action model",
-   "label": "action models",
-   "now": 111,
-   "by_source": {
-    "arxiv": 106,
-    "github": 5
-   },
-   "by_kind": {
-    "research": 106,
-    "builder": 5,
-    "talk": 0
-   },
-   "expected": 62.07,
-   "growth": 0.829,
-   "acceleration": 0.459,
-   "n_kinds": 2,
-   "builder_weight": 12.49,
-   "stars_per_day": 23.9,
-   "novelty": 0.0,
-   "focus": 0.58,
-   "specificity": 0.16,
-   "weeks_seen": 9,
-   "series": [
-    93.14,
-    68.91,
-    75.68,
-    53.45,
-    46.13,
-    41.39,
-    37.19,
-    83.23,
-    114.17
-   ],
-   "series_by_kind": {
-    "research": [
-     108,
-     70,
-     78,
-     51,
-     40,
-     40,
-     31,
-     76,
-     106
-    ],
-    "builder": [
-     9,
-     5,
-     3,
-     2,
-     4,
-     2,
-     1,
-     1,
-     5
-    ],
-    "talk": [
-     1,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "series_weeks": [
-    "2026-W40",
-    "2026-W41",
-    "2026-W42",
-    "2026-W43",
-    "2026-W44",
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "now"
-   ]
-  },
-  {
-   "term": "vision language action",
-   "label": "vision language action",
-   "now": 126,
-   "by_source": {
-    "arxiv": 123,
-    "github": 3
-   },
-   "by_kind": {
-    "research": 123,
-    "builder": 3,
-    "talk": 0
-   },
-   "expected": 77.32,
-   "growth": 0.697,
-   "acceleration": 0.342,
-   "n_kinds": 2,
-   "builder_weight": 9.74,
-   "stars_per_day": 33.7,
-   "novelty": 0.0,
-   "focus": 0.33,
-   "specificity": 0.21,
-   "weeks_seen": 9,
-   "series": [
-    106.67,
-    87.29,
-    88.76,
-    66.56,
-    62.9,
-    61.1,
-    55.78,
-    96.2,
-    129.6
-   ],
-   "series_by_kind": {
-    "research": [
-     133,
-     92,
-     92,
-     66,
-     58,
-     60,
-     45,
-     86,
-     123
-    ],
-    "builder": [
-     1,
-     3,
-     3,
-     0,
-     2,
-     2,
-     4,
-     3,
-     3
-    ],
-    "talk": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "series_weeks": [
-    "2026-W40",
-    "2026-W41",
-    "2026-W42",
-    "2026-W43",
-    "2026-W44",
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "now"
-   ]
-  },
-  {
-   "term": "language action",
-   "label": "language action",
-   "now": 128,
-   "by_source": {
-    "arxiv": 125,
-    "github": 3
-   },
-   "by_kind": {
-    "research": 125,
-    "builder": 3,
-    "talk": 0
-   },
-   "expected": 79.94,
-   "growth": 0.672,
-   "acceleration": 0.349,
-   "n_kinds": 2,
-   "builder_weight": 9.74,
-   "stars_per_day": 33.7,
-   "novelty": 0.0,
-   "focus": 0.32,
-   "specificity": 0.18,
-   "weeks_seen": 9,
-   "series": [
-    108.26,
-    91.89,
-    94.37,
-    71.6,
-    62.9,
-    62.09,
-    56.94,
-    98.36,
-    131.66
-   ],
-   "series_by_kind": {
-    "research": [
-     135,
-     96,
-     98,
-     71,
-     58,
-     60,
-     46,
-     88,
-     125
-    ],
-    "builder": [
-     1,
-     4,
-     3,
-     0,
-     2,
-     3,
-     4,
-     3,
-     3
-    ],
-    "talk": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "series_weeks": [
-    "2026-W40",
-    "2026-W41",
-    "2026-W42",
-    "2026-W43",
-    "2026-W44",
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "now"
-   ]
-  }
- ],
+ "wave": [],
  "rejected": [
-  {
-   "term": "riemann hypothesis",
-   "lane": "технологии",
-   "reason": "новые данные или научный проект, известно давно: гипотеза о распределении простых чисел и её формализации в математике"
-  },
   {
    "term": "win32 api",
    "lane": "технологии",
    "reason": "технология, метод или инструмент, известно давно: интерфейс программирования приложений для Windows"
   },
   {
-   "term": "studio mixing",
+   "term": "exports finished",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: процесс обработки звука в студии для создания музыки"
+   "reason": "шаблонная фраза или обычное слово, известно давно: успешное завершение экспорта файлов или данных"
   },
   {
-   "term": "izotope",
+   "term": "electronic music",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: программное обеспечение для обработки звука и мастеринга"
-  },
-  {
-   "term": "photo editing",
-   "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: обработка фотографий с помощью программ и алгоритмов"
+   "reason": "устоявшаяся область, известно давно: жанр музыки, создаваемый с помощью электронных инструментов и синтезаторов"
   },
   {
    "term": "riemann hypothesis",
-   "lane": "культура и мемы",
-   "reason": "новые данные или научный проект, известно давно: гипотеза о расположении нулей дзета-функции в математике"
+   "lane": "технологии",
+   "reason": "новые данные или научный проект, известно давно: гипотеза о распределении простых чисел в математике"
   },
   {
-   "term": "cristiano ronaldo",
-   "lane": "культура и мемы",
-   "reason": "мем, персонаж или интернет-явление, известно давно: вирусный футболист, объект мемов и культовых цитат"
+   "term": "social media",
+   "lane": "технологии",
+   "reason": "устоявшаяся область, известно давно: платформы для распространения контента и взаимодействия"
+  },
+  {
+   "term": "virtual machine",
+   "lane": "технологии",
+   "reason": "технология, метод или инструмент, известно давно: виртуальная машина для запуска операционных систем на другом ПК"
+  },
+  {
+   "term": "waveshare",
+   "lane": "технологии",
+   "reason": "имя, компания или разовая новость, новое: бренд производителя экранов и устройств для IoT и промышленности"
   },
   {
    "term": "madden",
    "lane": "культура и мемы",
    "reason": "мем, персонаж или интернет-явление, известно давно: серия игр и персональный бренд про американский футбол"
-  },
-  {
-   "term": "abdul el sayed",
-   "lane": "рынки",
-   "reason": "имя, компания или разовая новость, новое: политическая карьера и выборы Абдул Эль-Саид"
   }
  ]
 }

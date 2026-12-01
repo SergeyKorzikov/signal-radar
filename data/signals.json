@@ -1178,10 +1178,12 @@
   "first_week": "2026-W47",
   "first_seen": "2026-11-23",
   "weeks": [
-   "2026-W47"
+   "2026-W47",
+   "2026-W48"
   ],
   "scores": [
-   74.1
+   74.1,
+   72.6
   ],
   "lane": "технологии"
  },
@@ -1327,7 +1329,7 @@
   ],
   "scores": [
    79.5,
-   81.6
+   80.5
   ],
   "lane": "технологии"
  },
@@ -1609,7 +1611,7 @@
    "2026-W48"
   ],
   "scores": [
-   73.4
+   77.6
   ],
   "lane": "технологии"
  },
@@ -1753,7 +1755,7 @@
    "2026-W48"
   ],
   "scores": [
-   71.5
+   78.3
   ],
   "lane": "технологии"
  },
@@ -1957,7 +1959,7 @@
    "2026-W48"
   ],
   "scores": [
-   81.4
+   74.5
   ],
   "lane": "рынки"
  },
@@ -2150,6 +2152,114 @@
   ],
   "scores": [
    68.6
+  ],
+  "lane": "рынки"
+ },
+ "trends:राज्य सभा": {
+  "label": "राज्य सभा",
+  "first_week": "2026-W48",
+  "first_seen": "2026-12-01",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:интер – дженоа": {
+  "label": "интер – дженоа",
+  "first_week": "2026-W48",
+  "first_seen": "2026-12-01",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:ibovespa hoje": {
+  "label": "ibovespa hoje",
+  "first_week": "2026-W48",
+  "first_seen": "2026-12-01",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:2849750": {
+  "label": "KILLDOZER SIMULATOR",
+  "first_week": "2026-W48",
+  "first_seen": "2026-12-01",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://coolom-games.itch.io/dating-killmulator-2": {
+  "label": "Dating Killmulator 2",
+  "first_week": "2026-W48",
+  "first_seen": "2026-12-01",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "steam:5279840": {
+  "label": "SCRAPSCRAP",
+  "first_week": "2026-W48",
+  "first_seen": "2026-12-01",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "coingecko:asenseai": {
+  "label": "AsenseAI (ASENSE)",
+  "first_week": "2026-W48",
+  "first_seen": "2026-12-01",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:derive": {
+  "label": "Derive (DRV)",
+  "first_week": "2026-W48",
+  "first_seen": "2026-12-01",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   83.2
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:679065": {
+  "label": "Will Emmanuel Macron win the 2027 French presidential election?",
+  "first_week": "2026-W48",
+  "first_seen": "2026-12-01",
+  "weeks": [
+   "2026-W48"
+  ],
+  "scores": [
+   78.5
   ],
   "lane": "рынки"
  }
