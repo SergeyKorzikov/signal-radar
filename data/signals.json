@@ -614,9 +614,11 @@
   "first_week": "2026-W46",
   "first_seen": "2026-11-18",
   "weeks": [
-   "2026-W46"
+   "2026-W46",
+   "2026-W49"
   ],
   "scores": [
+   79,
    79
   ],
   "lane": "культура и мемы"
@@ -1325,11 +1327,13 @@
   "first_seen": "2026-11-24",
   "weeks": [
    "2026-W47",
-   "2026-W48"
+   "2026-W48",
+   "2026-W49"
   ],
   "scores": [
    79.5,
-   80.5
+   80.5,
+   74.4
   ],
   "lane": "технологии"
  },
@@ -2260,6 +2264,174 @@
   ],
   "scores": [
    78.5
+  ],
+  "lane": "рынки"
+ },
+ "activator portable pro": {
+  "label": "activator portable pro",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   81.4
+  ],
+  "lane": "технологии"
+ },
+ "roblox script gui": {
+  "label": "roblox script gui",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   80.7
+  ],
+  "lane": "технологии"
+ },
+ "aimbot wallhack overlay": {
+  "label": "aimbot wallhack overlay",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   74.5
+  ],
+  "lane": "технологии"
+ },
+ "trends:ankarada okul tatil mi": {
+  "label": "ankarada okul tatil mi",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:mavs": {
+  "label": "mavs",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:राहुल गांधी": {
+  "label": "राहुल गांधी",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:1970220": {
+  "label": "Walk Hero",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://oliver-kuso.itch.io/every-last-grain": {
+  "label": "Every Last Grain",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "steam:5501070": {
+  "label": "Colonials",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "steam:5575420": {
+  "label": "Put Out The Sun",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "coingecko:ritual": {
+  "label": "Ritual (RITUAL)",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:apecoin": {
+  "label": "ApeCoin (APE)",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   79.5
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:river": {
+  "label": "River (RIVER)",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   77.7
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:4370956": {
+  "label": "Will Omonia finish first in UEL league phase?",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-03",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   61.8
   ],
   "lane": "рынки"
  }

@@ -1,0 +1,2449 @@
+{
+ "week": "2026-W49",
+ "start": "2026-11-24T00:00:00+00:00",
+ "end": "2026-12-01T00:00:00+00:00",
+ "generated_at": "2026-12-03T04:37+00:00",
+ "analyst": "local",
+ "summary": "Сигналы недели отражают смешение технологических инструментов (портативные активаторы, скрипты, моды), мемов и культурных трендов (мемы о Ганди, школе, сериалах), а также рост интереса к криптовалютам и новым играм. Важно следить за активностью в криптовалютных трендах и мем-событиях, так как они могут сигнализировать о росте вовлечённости и потенциальных рыночных сдвигах.",
+ "lanes": [
+  "наука",
+  "технологии",
+  "культура и мемы",
+  "игры",
+  "рынки"
+ ],
+ "stats": {
+  "docs": {
+   "arxiv": 5532,
+   "biorxiv": 1623,
+   "github": 3500,
+   "huggingface": 600,
+   "hn": 1625
+  },
+  "candidates": 599,
+  "history_weeks": 9,
+  "items": {
+   "wikipedia": 400,
+   "trends": 57,
+   "kym": 16,
+   "urban": 10,
+   "roblox": 140,
+   "steam": 100,
+   "itch": 36,
+   "polymarket": 47,
+   "coingecko": 15,
+   "modrinth": 100,
+   "_themes": 185
+  }
+ },
+ "main": [
+  {
+   "term": "activator portable pro",
+   "label": "activator portable pro",
+   "now": 152,
+   "by_source": {
+    "github": 152
+   },
+   "by_kind": {
+    "research": 0,
+    "builder": 152,
+    "talk": 0
+   },
+   "expected": 0.58,
+   "growth": 6.601,
+   "acceleration": 1.697,
+   "n_kinds": 1,
+   "builder_weight": 635.42,
+   "stars_per_day": 3646.8,
+   "novelty": 1.0,
+   "focus": 1.0,
+   "specificity": 0.94,
+   "weeks_seen": 1,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    142.66
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     152
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ],
+   "parts": {
+    "growth": 1.0,
+    "acceleration": 0.986,
+    "diversity": 0.0,
+    "builders": 0.993,
+    "media_gap": 1.0,
+    "toy_test": 0.2,
+    "novelty": 1.0,
+    "focus": 1.0
+   },
+   "score": 81.4,
+   "aliases": [
+    "activator portable",
+    "patch activator portable",
+    "patch activator",
+    "crack patch activator",
+    "crack patch",
+    "portable pro setup",
+    "portable pro",
+    "portable app",
+    "windows x64",
+    "pro setup",
+    "activator",
+    "windows portable"
+   ],
+   "examples": [
+    {
+     "source": "github",
+     "title": "statorwander4815/reaper-daw: Reaper, Reaper Download Free Windows x64, Reaper Crack Patch Activator Portable Pro Setup, Reaper Daw",
+     "url": "https://github.com/statorwander4815/reaper-daw",
+     "snippet": "026 reaper-daw reaper-full reaper-portable reaper-pro reaper-setup reaper-vst reaper-vst3 reaper-windows reaper-windows-download vst3",
+     "meta": {
+      "stars": 225,
+      "stars_per_day": 72.4
+     }
+    },
+    {
+     "source": "github",
+     "title": "enameldrift/gpt-fdisk-setup: GPT fdisk, GPT fdisk Download Free Windows x64, GPT fdisk Crack Patch Activator Portable Pro Setup, Gpt Fdisk Setup",
+     "url": "https://github.com/enameldrift/gpt-fdisk-setup",
+     "snippet": "isk gpt-fdisk-2026 gpt-fdisk-download gpt-fdisk-portable gpt-fdisk-pro gpt-fdisk-setup gpt-fdisk-windows gpt-fdisk-windows-11 portable-app windows-10 windows-11",
+     "meta": {
+      "stars": 165,
+      "stars_per_day": 54.6
+     }
+    },
+    {
+     "source": "github",
+     "title": "RogelioVillanueva93/obsidian-utility: Obsidian, Obsidian Download Free Windows x64, Obsidian Crack Patch Activator Portable Pro Setup, Obsidian",
+     "url": "https://github.com/RogelioVillanueva93/obsidian-utility",
+     "snippet": "2026 obsidian-download obsidian-portable obsidian-pro obsidian-setup obsidian-utility obsidian-windows obsidian-windows-11 portable-app windows-10 windows-11",
+     "meta": {
+      "stars": 143,
+      "stars_per_day": 47.2
+     }
+    }
+   ],
+   "fit": 0.03,
+   "fit_domain": "trading",
+   "domains": [
+    "Python",
+    "TypeScript",
+    "C++"
+   ],
+   "earn": 7.0,
+   "learn": 9.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 0,
+    "skeptic": 0,
+    "enthusiast": 0,
+    "examples": []
+   },
+   "toy_score": 0.2,
+   "media": 0,
+   "media_gap": 1.0,
+   "llm_title": "Портативный активатор Activator Pro",
+   "llm_what": "портативный активатор программного обеспечения для ДАВ",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 154
+    },
+    "domain": {
+     "domain": "activatorportablepro.com",
+     "free": true
+    }
+   },
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 154 репозиториев · домен activatorportablepro.com свободен",
+   "analysis": {
+    "what": "Портативный активатор Activator Pro — инструмент, который используется для размещения и активации программного обеспечения (например, Reaper, GPT fdisk, Obsidian) на ПК, часто в виде портативных установок с обходом лицензионных проверок.",
+    "why_now": "Упоминаний за неделю — 152, в 97.1 раза больше, чем ожидаемых 0.58.",
+    "earn_why": "Можно быстро создать и распространить активатор, но риски юридических последствий высоки",
+    "learn_why": "Понимание механизмов активации и защиты ПО важно для предотвращения нарушений и разработки безопасных решений",
+    "kill_criteria": "Появление официального уведомления от разработчика о блокировке активации или включение защиты от портативных активаторов",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Создать портативный активатор для популярных ПО, который работает в режиме «без установки» и поддерживает Windows 10/11",
+      "first_step": "Создать репозиторий на GitHub с базовым скриптом активации и примерами для Reaper, GPT fdisk, Obsidian"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Подготовить обзор рисков и законодательных ограничений использования активаторов в образовательных и коммерческих целях",
+      "first_step": "Собрать данные по лицензионным соглашениям и примерам использования активаторов в открытых репозиториях"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать портативный активатор как мод для Minecraft (в формате .jar или .zip), который активирует сторонние моды",
+      "first_step": "Проверить, возможно ли интегрировать активатор в структуру мода, не нарушая работы игры"
+     }
+    ],
+    "cheap_bet": "Создать репозиторий на GitHub с базовым скриптом активации и примерами для Reaper, GPT fdisk, Obsidian",
+    "title_ru": "Портативный активатор Activator Pro",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "roblox script gui",
+   "label": "roblox script gui",
+   "now": 110,
+   "by_source": {
+    "github": 110
+   },
+   "by_kind": {
+    "research": 0,
+    "builder": 110,
+    "talk": 0
+   },
+   "expected": 0.58,
+   "growth": 6.138,
+   "acceleration": 1.601,
+   "n_kinds": 1,
+   "builder_weight": 464.28,
+   "stars_per_day": 2666.9,
+   "novelty": 1.0,
+   "focus": 1.0,
+   "specificity": 0.67,
+   "weeks_seen": 1,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    103.24
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     110
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ],
+   "parts": {
+    "growth": 0.986,
+    "acceleration": 0.966,
+    "diversity": 0.0,
+    "builders": 0.979,
+    "media_gap": 1.0,
+    "toy_test": 0.2,
+    "novelty": 1.0,
+    "focus": 1.0
+   },
+   "score": 80.7,
+   "aliases": [
+    "keyless script pastebin",
+    "keyless script",
+    "script pastebin",
+    "hack cheat",
+    "autofarm hack cheat",
+    "autofarm hack",
+    "script gui",
+    "roblox script",
+    "autofarm script",
+    "pastebin",
+    "autofarm",
+    "script hub",
+    "keyless",
+    "roblox",
+    "roblox roblox script"
+   ],
+   "examples": [
+    {
+     "source": "github",
+     "title": "Stokes916/ice-hub-luau: Ice Hub Script, Ice Hub Roblox Script GUI, Ice Hub Autofarm Hack Cheat, Ice Hub Keyless Script Pastebin, Ice Hub Luau",
+     "url": "https://github.com/Stokes916/ice-hub-luau",
+     "snippet": "hub ice-hub-keyless ice-hub-luau ice-hub-pastebin ice-hub-roblox ice-hub-script ice-hub-scripthub ice-script icehubmodmenu-trainer roblox-script roblox-scripts",
+     "meta": {
+      "stars": 111,
+      "stars_per_day": 35.7
+     }
+    },
+    {
+     "source": "github",
+     "title": "kavyaaguilar/flow-hub-script: Flow Hub Script, Flow Hub Roblox Script GUI, Flow Hub Autofarm Hack Cheat, Flow Hub Keyless Script Pastebin, Flow Hub Script",
+     "url": "https://github.com/kavyaaguilar/flow-hub-script",
+     "snippet": "ub flow-hub-keyless flow-hub-pastebin flow-hub-roblox flow-hub-script flow-hub-scripthub flow-script flowhubmodmenu-trainer flowhubtrainermodmenu roblox-script roblox-scripts",
+     "meta": {
+      "stars": 109,
+      "stars_per_day": 35.0
+     }
+    },
+    {
+     "source": "github",
+     "title": "runtimesyscall/rivals-roblox-script: Rivals Roblox Script, Rivals Roblox Roblox Script GUI, Rivals Roblox Autofarm Hack Cheat, Rivals Roblox Keyless Script Pastebin, Rivals Roblox Script",
+     "url": "https://github.com/runtimesyscall/rivals-roblox-script",
+     "snippet": "-autofarm rivals-roblox rivals-roblox-roblox rivals-roblox-script rivals-roblox-scripthub rivals-script rivals-script-pastebin rivalsrobloxroblox rivalsrobloxroblox-setup roblox-script roblox-scripts",
+     "meta": {
+      "stars": 104,
+      "stars_per_day": 32.6
+     }
+    }
+   ],
+   "fit": 1.0,
+   "fit_domain": "games",
+   "domains": [
+    "Lua",
+    "Python",
+    "Luau"
+   ],
+   "earn": 8.0,
+   "learn": 7.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 0,
+    "skeptic": 0,
+    "enthusiast": 0,
+    "examples": []
+   },
+   "toy_score": 0.2,
+   "media": 0,
+   "media_gap": 1.0,
+   "llm_title": "Скрипт GUI для Roblox",
+   "llm_what": "скрипт для интерфейса в Roblox, позволяющий управлять объектами",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 125
+    },
+    "domain": {
+     "domain": "robloxscriptgui.com",
+     "free": true
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 125 репозиториев · домен robloxscriptgui.com свободен",
+   "analysis": {
+    "what": "Скрипт GUI — это инструмент для Roblox, позволяющий создавать интерфейсы в играх. Он используется для добавления кнопок, настроек и других элементов управления, которые игроки видят и взаимодействуют с ними.",
+    "why_now": "Упоминаний за неделю — 110, в 70,4 раза больше, чем ожидалось (0,58)",
+    "earn_why": "Можно быстро создавать и продавать готовые скрипты, особенно в виде модов или ассетов",
+    "learn_why": "Знание скриптов GUI позволяет быстро вносить изменения в игры и улучшать пользовательский интерфейс",
+    "kill_criteria": "Снижение упоминаний до 10 за неделю или исчезновение репозиториев на GitHub",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Создать готовый скрипт GUI для Roblox-игр с настройками и интерфейсом",
+      "first_step": "Создать репозиторий на GitHub с примером скрипта и документацией"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Предоставить обучение созданию скриптов GUI для разработчиков Roblox",
+      "first_step": "Написать пост на форумах Roblox или в Telegram-каналах о базовых принципах скриптов"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать мод с GUI-интерфейсом для популярной игры в Roblox",
+      "first_step": "Создать минимальный прототип GUI и разместить его в репозитории на GitHub"
+     }
+    ],
+    "cheap_bet": "Создать репозиторий на GitHub с примером скрипта и документацией",
+    "title_ru": "Скрипт GUI для Roblox",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "aimbot wallhack overlay",
+   "label": "aimbot wallhack overlay",
+   "now": 136,
+   "by_source": {
+    "github": 136
+   },
+   "by_kind": {
+    "research": 0,
+    "builder": 136,
+    "talk": 0
+   },
+   "expected": 0.58,
+   "growth": 6.442,
+   "acceleration": 1.664,
+   "n_kinds": 1,
+   "builder_weight": 575.52,
+   "stars_per_day": 3346.7,
+   "novelty": 1.0,
+   "focus": 0.96,
+   "specificity": 0.96,
+   "weeks_seen": 1,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    127.64
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     136
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ],
+   "parts": {
+    "growth": 0.993,
+    "acceleration": 0.979,
+    "diversity": 0.0,
+    "builders": 0.986,
+    "media_gap": 0.5,
+    "toy_test": 0.2,
+    "novelty": 1.0,
+    "focus": 0.96
+   },
+   "score": 74.5,
+   "aliases": [
+    "esp aimbot",
+    "aimbot wallhack",
+    "wallhack overlay",
+    "esp aimbot wallhack",
+    "cheat trainer",
+    "mod menu",
+    "wallhack",
+    "aimbot"
+   ],
+   "examples": [
+    {
+     "source": "github",
+     "title": "owl663/minecraft-overlay-x64: Minecraft Cheat, Minecraft Cheats, Minecraft Hack, Minecraft Trainer, Minecraft Mod Menu, Minecraft ESP Aimbot Wallhack Overlay, Minecraft Overlay",
+     "url": "https://github.com/owl663/minecraft-overlay-x64",
+     "snippet": "raft minecraft-cheat minecraft-cheat-trainer minecraft-cheats minecraft-mod-menu minecraft-mods minecraft-overlay-x64 minecraft-trainer minecraft-trainer-mod minecraftmodmenu-trainer minecrafttrainermod trainer",
+     "meta": {
+      "stars": 161,
+      "stars_per_day": 55.2
+     }
+    },
+    {
+     "source": "github",
+     "title": "archwayibis/tom-clancys-rainbow-six-siege-esp-overlay: Tom Clancy's Rainbow Six Siege Cheat, Tom Clancy's Rainbow Six Siege Cheats, Tom Clancy's Rainbow Six Siege Hack, Tom Clancy's Rainbow Six Siege Trainer, Tom Clancy'",
+     "url": "https://github.com/archwayibis/tom-clancys-rainbow-six-siege-esp-overlay",
+     "snippet": "m Clancys Rainbow Six Siege Esp Overlay. aimbot cheat cheats clancy esp external-cheat hack mod-menu overlay pc-trainer tom tom-clancy-s-rainbow-six-siege trainer wallhack",
+     "meta": {
+      "stars": 85,
+      "stars_per_day": 36.3
+     }
+    },
+    {
+     "source": "github",
+     "title": "thistlegrove/farming-simulator-25-mod-menu: Farming Simulator 25 Cheat, Farming Simulator 25 Cheats, Farming Simulator 25 Hack, Farming Simulator 25 Trainer, Farming Simulator 25 Mod Menu, Farming Simulator 25 ESP Aimbot",
+     "url": "https://github.com/thistlegrove/farming-simulator-25-mod-menu",
+     "snippet": "ming-cheat farming-simulator farming-simulator-25 farming-simulator-25-cheat farming-simulator-25-mod-menu farming-simulator-25-mods farming-simulator-25-trainer farming-simulator-cheat farming-simulator-mod-menu farming-simulator-trainer farming-trainer",
+     "meta": {
+      "stars": 111,
+      "stars_per_day": 34.8
+     }
+    }
+   ],
+   "fit": 0.03,
+   "fit_domain": "ai",
+   "domains": [
+    "C++",
+    "Python"
+   ],
+   "earn": 7.0,
+   "learn": 9.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 0,
+    "skeptic": 0,
+    "enthusiast": 0,
+    "examples": []
+   },
+   "toy_score": 0.2,
+   "media": null,
+   "media_gap": 0.5,
+   "llm_title": "Аимбот и вайлхак в оверлее",
+   "llm_what": "программное средство для обмана в играх — подсказки и скрытые функции",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 137
+    },
+    "domain": {
+     "domain": "aimbotwallhackoverlay.com",
+     "free": true
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 137 репозиториев · домен aimbotwallhackoverlay.com свободен",
+   "analysis": {
+    "what": "Инструменты, позволяющие обходить системы защиты в играх (aimbot, wallhack) и отображающие их на экране (overlay), распространяются в виде модов и кода на GitHub.",
+    "why_now": "136 упоминаний за неделю при ожидаемых 0.58, рост в 86.9 раза",
+    "earn_why": "Можно быстро создать и продать моды, но риски высоки",
+    "learn_why": "Важно понимать, как работают эти инструменты и как они обходят защиту",
+    "kill_criteria": "Появление официального запрета на использование таких модов в играх или открытие крупного сканера на GitHub",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Создать платформу для проверки и безопасного использования модов с аимботами и вайлхаками",
+      "first_step": "Проверить, есть ли угрозы безопасности в коде модов на GitHub"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Подготовить аналитику по риску использования аимботов и вайлхаков в играх",
+      "first_step": "Собрать 10 примеров модов с анализом их функций и кода"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать безопасный мод-меню для Minecraft, не включающий аимботы",
+      "first_step": "Найти 3 открытых репозитория без нарушений и протестировать их"
+     }
+    ],
+    "cheap_bet": "Проверить, есть ли угрозы безопасности в коде модов на GitHub",
+    "title_ru": "Аимбот и вайлхак в оверлее",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "gta vi",
+   "label": "gta vi",
+   "now": 45,
+   "by_source": {
+    "arxiv": 1,
+    "github": 39,
+    "hn": 5
+   },
+   "by_kind": {
+    "research": 1,
+    "builder": 39,
+    "talk": 5
+   },
+   "expected": 8.5,
+   "growth": 2.11,
+   "acceleration": 1.46,
+   "n_kinds": 2,
+   "builder_weight": 131.01,
+   "stars_per_day": 783.3,
+   "novelty": 0.75,
+   "focus": 0.96,
+   "specificity": 0.66,
+   "weeks_seen": 3,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    16.21,
+    82.9,
+    37.54
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     41,
+     39
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     4,
+     5
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ],
+   "parts": {
+    "growth": 0.815,
+    "acceleration": 0.932,
+    "diversity": 0.5,
+    "builders": 0.932,
+    "media_gap": 0.5,
+    "toy_test": 0.35,
+    "novelty": 0.75,
+    "focus": 0.96
+   },
+   "score": 74.4,
+   "aliases": [
+    "gta vi pc",
+    "vi pc"
+   ],
+   "examples": [
+    {
+     "source": "github",
+     "title": "DoubleGhosty/cool_fox: cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+     "url": "https://github.com/DoubleGhosty/cool_fox",
+     "snippet": "",
+     "meta": {
+      "stars": 1283,
+      "stars_per_day": 188.9
+     }
+    },
+    {
+     "source": "github",
+     "title": "tshadofr/Leila: GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
+     "url": "https://github.com/tshadofr/Leila",
+     "snippet": "ulation gta-vi gta6 launcher rust tauri xbox",
+     "meta": {
+      "stars": 481,
+      "stars_per_day": 109.2
+     }
+    },
+    {
+     "source": "github",
+     "title": "0x-402/GTA-VI-PS5-Arabic-Patch: Arabic localization patch for GTA VI on jailbroken PS5 consoles.",
+     "url": "https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch",
+     "snippet": "",
+     "meta": {
+      "stars": 267,
+      "stars_per_day": 75.2
+     }
+    },
+    {
+     "source": "hn",
+     "title": "GTA VI writer behind female protagonist deletes X account after online hate",
+     "url": "https://news.ycombinator.com/item?id=50678898",
+     "snippet": "",
+     "meta": {
+      "points": 61
+     }
+    },
+    {
+     "source": "hn",
+     "title": "GTA VI PC Race: live tracker of unofficial PC ports",
+     "url": "https://news.ycombinator.com/item?id=50622506",
+     "snippet": "",
+     "meta": {
+      "points": 8
+     }
+    },
+    {
+     "source": "hn",
+     "title": "Gta VI on VIctory – Low-VRAM Laptop Fork (RTX 2050 4 GB / 16 GB RAM)",
+     "url": "https://news.ycombinator.com/item?id=50663550",
+     "snippet": "",
+     "meta": {
+      "points": 6
+     }
+    },
+    {
+     "source": "arxiv",
+     "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+     "url": "https://arxiv.org/abs/2611.36517v2",
+     "snippet": "",
+     "meta": {}
+    }
+   ],
+   "fit": 0.47,
+   "fit_domain": "games",
+   "domains": [
+    "Rust",
+    "Python",
+    "C++"
+   ],
+   "earn": 8.0,
+   "learn": 5.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 111,
+    "skeptic": 0,
+    "enthusiast": 2,
+    "examples": [
+     {
+      "side": "энтузиаст",
+      "text": ", I could not care less, and am instead immersed in this world from more than a decade ago in Hong Kong. And finally, my point: from a business perspective, there is no difference in my legal, moral, ethical behavior and simpl",
+      "url": "https://news.ycombinator.com/item?id=50633535"
+     },
+     {
+      "side": "энтузиаст",
+      "text": "it is a decade+ old game. If someone can get GTA VI running well on the browser even with LLMs it will be an incredible achievement.",
+      "url": "https://news.ycombinator.com/item?id=50459651"
+     }
+    ]
+   },
+   "toy_score": 0.35,
+   "media": null,
+   "media_gap": 0.5,
+   "llm_title": "Порты и лаунчеры для GTA VI",
+   "llm_what": "неофициальные порты и лаунчеры для GTA VI",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
+    "modrinth": {
+     "count": 3
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 8189
+    },
+    "domain": {
+     "domain": "gtavi.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 3 · Steam: 0 игр · GitHub: 8189 репозиториев · домен gtavi.com занят",
+   "analysis": {
+    "what": "Инструменты и порты для запуска игры GTA VI на разных платформах, в основном на PC и PS5, включая лаунчеры, обновления и локализацию.",
+    "why_now": "Упоминаний в неделю — 45 (ожидаемо 8.5), рост в 4.3 раза; 8189 репозиториев на GitHub, 783 репозитория в день.",
+    "earn_why": "Можно быстро создать и продать лаунчер или патч, если есть техническая реализация",
+    "learn_why": "Технологии портов и Wine требуют глубоких знаний, но не требуют фундаментальных изменений в игровой индустрии",
+    "kill_criteria": "Появление официального лаунчера GTA VI или отключение поддержки неофициальных портов",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Создать лаунчер для GTA VI на PC с поддержкой Wine и Vulkan",
+      "first_step": "Создать репозиторий на GitHub с минимальным функционалом (запуск через Wine)"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Оценить стабильность и безопасность неофициальных портов для игроков",
+      "first_step": "Проверить 3–5 репозиториев на GitHub, оценить FPS, стабильность и наличие багов"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать локализацию GTA VI на арабском языке для PS5",
+      "first_step": "Создать базовый патч на основе существующего репозитория"
+     }
+    ],
+    "cheap_bet": "Создать репозиторий на GitHub с минимальным функционалом (запуск через Wine)",
+    "title_ru": "Порты и лаунчеры для GTA VI",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "trends:ankarada okul tatil mi",
+   "label": "ankarada okul tatil mi",
+   "lane": "культура и мемы",
+   "kind": "объект",
+   "now": 1,
+   "value": 5000,
+   "expected": 50.0,
+   "growth": 5.09,
+   "novelty": 1.0,
+   "metric_label": "5000 поисковых запросов за сутки (оценка Google) · новое в списке",
+   "by_source": {
+    "trends": 1
+   },
+   "score": 85.0,
+   "spark": [
+    0,
+    0,
+    0,
+    5000
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 1.0,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "trends",
+     "title": "ankarada okul tatil mi",
+     "url": "https://trends.google.com/trends/explore?q=ankarada%20okul%20tatil%20mi",
+     "snippet": "Ankara'nın kent merkezi ile İstanbul'un yüksek kesimlerinde kar yağışı etkili oldu",
+     "meta": {
+      "value": "5000 поисковых запросов за сутки (оценка Google)"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 2.0,
+   "learn": 1.0,
+   "stars_per_day": 0,
+   "llm_title": "Отпуск в школе в Анкаре?",
+   "llm_what": "вопрос о выходе школ в отпуск в Анкаре",
+   "llm_kind": "мем, персонаж или интернет-явление",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 0
+    },
+    "domain": {
+     "domain": "ankaradaokultatilmi.com",
+     "free": true
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен ankaradaokultatilmi.com свободен",
+   "analysis": {
+    "what": "Мем о школьном отпуске в Анкаре — вопрос в интернете, который появился в связи с погодой в Анкаре и Истанбуле. Люди спрашивают, будет ли отпуск в школе в Анкаре, из-за погодных условий.",
+    "why_now": "5000 поисковых запросов за сутки (оценка Google)",
+    "earn_why": "Мем не имеет прямой коммерческой ценности",
+    "learn_why": "Не нужно глубокое понимание погоды или образования",
+    "kill_criteria": "Погода в Анкаре улучшится, и запросы снизятся до 100 за сутки",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать игру, где ученики выбирают, идти в отпуск или оставаться в школе, в зависимости от погоды в Анкаре",
+      "first_step": "Найти 2–3 примера игр с тематикой школьных отпусков в Roblox"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод для Minecraft, где в Анкаре появляется снег и дети спрашивают, будет ли отпуск",
+      "first_step": "Проверить, есть ли в Minecraft моды с темой погоды в Анкаре"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать простой веб-сайт с ответом на вопрос: будет ли отпуск в Анкаре — в зависимости от погоды",
+      "first_step": "Проверить, свободен ли домен ankaradaokultatilmi.com"
+     }
+    ],
+    "cheap_bet": "Найти 2–3 примера игр с тематикой школьных отпусков в Roblox",
+    "title_ru": "Отпуск в школе в Анкаре?",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "trends:mavs",
+   "label": "mavs",
+   "lane": "культура и мемы",
+   "kind": "объект",
+   "now": 1,
+   "value": 5000,
+   "expected": 50.0,
+   "growth": 5.09,
+   "novelty": 1.0,
+   "metric_label": "5000 поисковых запросов за сутки (оценка Google) · новое в списке",
+   "by_source": {
+    "trends": 1
+   },
+   "score": 84.5,
+   "spark": [
+    0,
+    0,
+    0,
+    5000
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.98,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "trends",
+     "title": "mavs",
+     "url": "https://trends.google.com/trends/explore?q=mavs",
+     "snippet": "Mavericks' arena reversal leaves Valley View Mall site facing another setback",
+     "meta": {
+      "value": "5000 поисковых запросов за сутки (оценка Google)"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 4.0,
+   "learn": 6.0,
+   "stars_per_day": 0,
+   "llm_title": "Мавз (Mavs)",
+   "llm_what": "мем или вирусный персонаж из команды Мавз",
+   "llm_kind": "мем, персонаж или интернет-явление",
+   "occupancy": {
+    "modrinth": {
+     "count": 1
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 1467
+    },
+    "domain": {
+     "domain": "mavs.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "моды Minecraft: 1 · Steam: 0 игр · GitHub: 1467 репозиториев · домен mavs.com занят",
+   "analysis": {
+    "what": "Мавз (Mavs) — интернет-мем, связанный с персонажем из видеоигры или сцены в мультиплатформенной культуре, в частности, с упоминанием в контексте «Mavericks' arena reversal». Сейчас он активно ищется в поиске.",
+    "why_now": "5000 поисковых запросов в сутки (оценка Google)",
+    "earn_why": "Мемы с высокой вовлечённостью могут привлекать внимание, но без прямой коммерческой модели — рискованно",
+    "learn_why": "Для понимания контекста мема важно знать, как он развивается в культуре и как взаимодействует с другими мемами",
+    "kill_criteria": "Снижение поисковых запросов до 100 в сутки или исчезновение упоминаний в контекстах",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать мини-игру с персонажем Мавз, где игроки участвуют в сцене из мема",
+      "first_step": "Найти в Roblox существующие моды с упоминанием 'Mavs' и проанализировать их механику"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать 3D-мод для Minecraft, где Мавз — центральный персонаж",
+      "first_step": "Проверить, есть ли уже моды на GitHub, и взять за основу наиболее активный (1467 репозиториев)"
+     },
+     {
+      "channel": "мерч или цифровые товары",
+      "idea": "Создать цифровой товар — NFT-карту Мавза или телеграм-бот с его диалогами",
+      "first_step": "Проверить, занят ли домен mavs.com — если да, предложить альтернативу"
+     }
+    ],
+    "cheap_bet": "Найти в Roblox существующие моды с упоминанием 'Mavs' и проанализировать их механику",
+    "title_ru": "Мавз (Mavs)",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "trends:राहुल गांधी",
+   "label": "राहुल गांधी",
+   "lane": "культура и мемы",
+   "kind": "объект",
+   "now": 1,
+   "value": 2000,
+   "expected": 50.0,
+   "growth": 3.81,
+   "novelty": 1.0,
+   "metric_label": "2000 поисковых запросов за сутки (оценка Google) · новое в списке",
+   "by_source": {
+    "trends": 1
+   },
+   "score": 84.1,
+   "spark": [
+    0,
+    0,
+    0,
+    2000
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.96,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "trends",
+     "title": "राहुल गांधी",
+     "url": "https://trends.google.com/trends/explore?q=राहुल%20गांधी",
+     "snippet": "Text of PM's remarks in the Rajya Sabha",
+     "meta": {
+      "value": "2000 поисковых запросов за сутки (оценка Google)"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 4.0,
+   "learn": 3.0,
+   "stars_per_day": 0,
+   "llm_title": "Рахул Ганди в тренде",
+   "llm_what": "поисковый тренд вокруг политика Rahul Gandhi",
+   "llm_kind": "мем, персонаж или интернет-явление",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 0
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев",
+   "analysis": {
+    "what": "Мем о Рахуле Ганди, связанный с цитатами его выступлений в парламенте, всплыл в поиске. Люди ищут его имя и цитаты, как если бы это было интернет-явление.",
+    "why_now": "2000 поисковых запросов в сутки (оценка Google)",
+    "earn_why": "Мемы могут быть использованы в контенте, но без прямой коммерческой модели — рискованно",
+    "learn_why": "Понимание мемов и политических цитат полезно, но не требует глубоких знаний",
+    "kill_criteria": "Снижение поисковых запросов до 100 в сутки или исчезновение из Google Trends",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать мини-игру с персонажем Рахула Ганди, который повторяет цитаты из парламента",
+      "first_step": "Найти 3 наиболее часто цитируемые цитаты из выступлений Рахула Ганди"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод для Minecraft с персонажем Рахула Ганди, который говорит цитаты",
+      "first_step": "Создать базовую модель персонажа и текстовые цитаты"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать сайт с коллекцией цитат Рахула Ганди и их анализом",
+      "first_step": "Собрать 50 цитат из официальных источников"
+     }
+    ],
+    "cheap_bet": "Найти 3 наиболее часто цитируемые цитаты из выступлений Рахула Ганди",
+    "title_ru": "Рахул Ганди в тренде",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "тема:sery",
+   "label": "series",
+   "lane": "культура и мемы",
+   "kind": "тема",
+   "now": 16,
+   "expected": 0.0,
+   "growth": 0.0,
+   "novelty": 0.7,
+   "hops": 2,
+   "metric_label": "16 объектов на 2 платформах: itch.io, Википедия",
+   "by_source": {
+    "wikipedia": 15,
+    "itch": 1
+   },
+   "score": 79,
+   "parts": {
+    "hops": 0.33,
+    "items": 1
+   },
+   "examples": [
+    {
+     "source": "wikipedia",
+     "title": "Survivor Series: WarGames (2026)",
+     "url": "https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026)",
+     "snippet": "The 2026 Survivor Series: WarGames, also promoted as Survivor Series: WarGames Houston, was a professional wrestling premium live event (PLE) produced by WWE, held for wrestlers from the promotion's main roster brands, Raw and SmackDown. It was the 40th annual Survivor Series event, and the fifth annual branded as \"WarGames\", and took place during Thanksgiving weekend in the United States on Novem",
+     "meta": {
+      "value": "717 тыс. просмотров Википедии за неделю"
+     }
+    },
+    {
+     "source": "wikipedia",
+     "title": "The Body (TV series)",
+     "url": "https://en.wikipedia.org/wiki/The_Body_(TV_series)",
+     "snippet": "The Body is an American coming-of-age psychological drama horror series created by Quinn Shephard. The series premiered on Netflix on November 11, 2026, and received positive reviews from critics. It was renewed for a second season on December 2, 2026.",
+     "meta": {
+      "value": "464 тыс. просмотров Википедии за неделю"
+     }
+    },
+    {
+     "source": "wikipedia",
+     "title": "From (TV series)",
+     "url": "https://en.wikipedia.org/wiki/From_(TV_series)",
+     "snippet": "",
+     "meta": {
+      "value": "279 тыс. просмотров Википедии за неделю"
+     }
+    },
+    {
+     "source": "wikipedia",
+     "title": "Dancing with the Stars (American TV series) season 35",
+     "url": "https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_35",
+     "snippet": "",
+     "meta": {
+      "value": "270 тыс. просмотров Википедии за неделю"
+     }
+    },
+    {
+     "source": "wikipedia",
+     "title": "Bigg Boss (Hindi TV series) season 20",
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
+     "snippet": "",
+     "meta": {
+      "value": "212 тыс. просмотров Википедии за неделю"
+     }
+    },
+    {
+     "source": "wikipedia",
+     "title": "Dig (2026 TV series)",
+     "url": "https://en.wikipedia.org/wiki/Dig_(2026_TV_series)",
+     "snippet": "",
+     "meta": {
+      "value": "177 тыс. просмотров Википедии за неделю"
+     }
+    },
+    {
+     "source": "wikipedia",
+     "title": "Nocturne (TV series)",
+     "url": "https://en.wikipedia.org/wiki/Nocturne_(TV_series)",
+     "snippet": "",
+     "meta": {
+      "value": "155 тыс. просмотров Википедии за неделю"
+     }
+    },
+    {
+     "source": "wikipedia",
+     "title": "Yellowjackets (TV series)",
+     "url": "https://en.wikipedia.org/wiki/Yellowjackets_(TV_series)",
+     "snippet": "",
+     "meta": {
+      "value": "136 тыс. просмотров Википедии за неделю"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.06,
+   "fit_domain": "games",
+   "earn": 7.0,
+   "learn": 8.0,
+   "stars_per_day": 0,
+   "llm_title": "Сериал",
+   "llm_what": "серия телесериалов или мероприятий",
+   "llm_kind": "мем, персонаж или интернет-явление",
+   "occupancy": {
+    "modrinth": {
+     "count": 951
+    },
+    "steam": {
+     "count": 10
+    },
+    "github": {
+     "count": 368445
+    },
+    "domain": {
+     "domain": "series.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "моды Minecraft: 951 · Steam: 10 игр · GitHub: 368445 репозиториев · домен series.com занят",
+   "analysis": {
+    "what": "Мем о сериале — интернет-явление, связанное с названием «Сериал», которое активно используется в Википедии и в виде модов в Minecraft. Примеры включают конкретные сериалы, такие как «Survivor Series: WarGames» и «The Body», с упоминанием их запуска в 2026 году.",
+    "why_now": "16 объектов на двух платформах: 15 в Википедии, 1 на itch.io. В Википедии — 717 тыс. просмотров за неделю для одного из сериалов.",
+    "earn_why": "Мемы о сериалах могут быть использованы для создания контента в игровых платформах, где есть потенциал для коммерциализации",
+    "learn_why": "Знание структуры и трендов в сериале позволяет быстро адаптироваться к новым форматам контента",
+    "kill_criteria": "Падение просмотров в Википедии ниже 100 тыс. за неделю или исчезновение 3+ примеров в базе данных",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать мини-сериал в Roblox, где игроки участвуют в сюжетах, наподобие «The Body» или «Survivor Series»",
+      "first_step": "Найти 3 популярных сюжетных линий из Википедии и создать концепт-карты для них"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать мод для Minecraft, в котором игроки могут создавать или играть в сериалы, например, как в «Dancing with the Stars»",
+      "first_step": "Создать базовый мод с интерфейсом для выбора сериала и его сцен"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать простой сайт с фильтром сериалов по годам, жанрам и платформам, как в Википедии",
+      "first_step": "Собрать список 10 популярных сериалов из Википедии и оформить их в виде карточек"
+     }
+    ],
+    "cheap_bet": "Найти 3 популярных сюжетных линий из Википедии и создать концепт-карты для них",
+    "title_ru": "Сериал",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "steam:1970220",
+   "label": "Walk Hero",
+   "lane": "игры",
+   "kind": "объект",
+   "now": 1,
+   "value": 100,
+   "expected": 0.5,
+   "growth": 6.07,
+   "novelty": 1.0,
+   "metric_label": "100 место в популярных новинках · новое в списке",
+   "by_source": {
+    "steam": 1
+   },
+   "score": 85.0,
+   "spark": [
+    0,
+    0,
+    0,
+    100
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 1.0,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "steam",
+     "title": "Walk Hero",
+     "url": "https://store.steampowered.com/app/1970220",
+     "snippet": "",
+     "meta": {
+      "value": "100 место в популярных новинках"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 7.0,
+   "learn": 3.0,
+   "stars_per_day": 0,
+   "llm_title": "Walk Hero",
+   "llm_what": "новая игра-платформа с элементами приключения и персонажей",
+   "llm_kind": "игра, мод или игровой жанр",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 3
+    },
+    "github": {
+     "count": 27
+    },
+    "domain": {
+     "domain": "walkhero.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 3 игр · GitHub: 27 репозиториев · домен walkhero.com занят",
+   "analysis": {
+    "what": "Игра Walk Hero — новая игра в жанре «ходьба» (walk hero), появившаяся в топе Steam. В ней игроки перемещаются по миру, выполняя задания, что делает её простой и доступной.",
+    "why_now": "Появилась на 100-м месте в популярных новинках Steam — это показатель роста визуальной заметности.",
+    "earn_why": "Можно быстро создать копию и запустить на платформах с низким порогом входа",
+    "learn_why": "Не требуется глубокие знания — достаточно понимания механик ходьбы и простых заданий",
+    "kill_criteria": "Удаление из топа Steam или отсутствие новых игроков в течение 3 недель",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать аналог Walk Hero в Roblox с механикой ходьбы и простыми заданиями",
+      "first_step": "Проверить, есть ли в Roblox аналоги похожих игр и найти их структуру"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод для Minecraft, где игроки могут ходить по ландшафту с заданиями",
+      "first_step": "Найти базовые моды для ходьбы и добавить систему задач"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать сайт walkhero.com с описанием игры и инструкциями",
+      "first_step": "Запустить простую статическую страницу с описанием и ссылками на Steam"
+     }
+    ],
+    "cheap_bet": "Проверить, есть ли в Roblox аналоги похожих игр и найти их структуру",
+    "title_ru": "Walk Hero",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "itch:https://oliver-kuso.itch.io/every-last-grain",
+   "label": "Every Last Grain",
+   "lane": "игры",
+   "kind": "объект",
+   "now": 1,
+   "value": 36,
+   "expected": 0.5,
+   "growth": 4.62,
+   "novelty": 1.0,
+   "metric_label": "36 место в «новых и популярных» · новое в списке",
+   "by_source": {
+    "itch": 1
+   },
+   "score": 85.0,
+   "spark": [
+    0,
+    0,
+    0,
+    36
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 1.0,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "itch",
+     "title": "Every Last Grain",
+     "url": "https://oliver-kuso.itch.io/every-last-grain",
+     "snippet": "OFFICIAL DEMO Clear the desert. One spoonful at a time.",
+     "meta": {
+      "value": "36 место в «новых и популярных»"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 4.0,
+   "learn": 6.0,
+   "stars_per_day": 0,
+   "llm_title": "Каждая последняя крупа",
+   "llm_what": "игра про очистку пустыни с помощью ложек",
+   "llm_kind": "игра, мод или игровой жанр",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 5
+    },
+    "domain": {
+     "domain": "everylastgrain.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 5 репозиториев · домен everylastgrain.com занят",
+   "analysis": {
+    "what": "Игра-мод для Minecraft, где нужно очистить пустыню, собирая крупу по одной ложке. Название — Every Last Grain.",
+    "why_now": "Появилось на itch.io на 36 месте в списке «новых и популярных» — новое в списке.",
+    "earn_why": "Моды и игры с уникальной концепцией могут привлекать внимание, но без масштаба — низкая прибыль",
+    "learn_why": "Концепция проста, но требует понимания механик сбора ресурсов и визуальной атмосферы",
+    "kill_criteria": "Нет роста в топе на itch.io или отсутствие активных пользователей в течение 2 недель",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать аналогичную игру в Roblox с механикой сбора крупы",
+      "first_step": "Проверить, есть ли в Roblox моды с аналогичной механикой"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать мод для Minecraft, основанный на концепции «одна ложка за раз»",
+      "first_step": "Создать базовый мод с простой механикой и прототипом"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать сайт с описанием игры и визуализацией процесса очистки пустыни",
+      "first_step": "Запустить статичный сайт на основе домена everylastgrain.com"
+     }
+    ],
+    "cheap_bet": "Проверить, есть ли в Roblox моды с аналогичной механикой",
+    "title_ru": "Каждая последняя крупа",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "steam:5501070",
+   "label": "Colonials",
+   "lane": "игры",
+   "kind": "объект",
+   "now": 1,
+   "value": 99,
+   "expected": 0.5,
+   "growth": 6.06,
+   "novelty": 1.0,
+   "metric_label": "99 место в популярных новинках · новое в списке",
+   "by_source": {
+    "steam": 1
+   },
+   "score": 84.7,
+   "spark": [
+    0,
+    0,
+    0,
+    99
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.99,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "steam",
+     "title": "Colonials",
+     "url": "https://store.steampowered.com/app/5501070",
+     "snippet": "",
+     "meta": {
+      "value": "99 место в популярных новинках"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 7.0,
+   "learn": 6.0,
+   "stars_per_day": 0,
+   "llm_title": "Колониалы",
+   "llm_what": "игра о поиске и защите колоний на планете",
+   "llm_kind": "игра, мод или игровой жанр",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 3
+    },
+    "github": {
+     "count": 823
+    },
+    "domain": {
+     "domain": "colonials.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 3 игр · GitHub: 823 репозиториев · домен colonials.com занят",
+   "analysis": {
+    "what": "Игра «Колониалы» — стратегия в стиле «сбор и расширение» с элементами управления колонией. В ней игроки управляют ресурсами и развитием территории, как в классических стратегиях.",
+    "why_now": "Новое в списке популярных новинок на Steam — 99-е место, что указывает на рост визуальной заметности.",
+    "earn_why": "Моды и игры в Minecraft — активно развиваются, есть спрос на простые стратегии",
+    "learn_why": "Стратегии управления ресурсами и колониями — базовые, но востребованные в играх",
+    "kill_criteria": "Падение позиции в топе Steam ниже 100-го места в течение 2 недель без новых обновлений",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать аналог «Колониалы» в Roblox с механикой сбора ресурсов и расширения территории",
+      "first_step": "Найти 3 примера механик из оригинальной игры и перенести их в формат Roblox"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод для Minecraft, где игроки строят колонии и управляют ресурсами",
+      "first_step": "Создать концепт-дизайн колонии и прототип механики в Minecraft"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать веб-платформу для планирования колоний с визуализацией роста и ресурсов",
+      "first_step": "Зарегистрировать домен colonials.com и разработать базовую страницу с описанием игры"
+     }
+    ],
+    "cheap_bet": "Найти 3 примера механик из оригинальной игры и перенести их в формат Roblox",
+    "title_ru": "Колониалы",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "steam:5575420",
+   "label": "Put Out The Sun",
+   "lane": "игры",
+   "kind": "объект",
+   "now": 1,
+   "value": 98,
+   "expected": 0.5,
+   "growth": 6.04,
+   "novelty": 1.0,
+   "metric_label": "98 место в популярных новинках · новое в списке",
+   "by_source": {
+    "steam": 1
+   },
+   "score": 84.5,
+   "spark": [
+    0,
+    0,
+    0,
+    98
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.98,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "steam",
+     "title": "Put Out The Sun",
+     "url": "https://store.steampowered.com/app/5575420",
+     "snippet": "",
+     "meta": {
+      "value": "98 место в популярных новинках"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 4.0,
+   "learn": 3.0,
+   "stars_per_day": 0,
+   "llm_title": "Погаси Солнце",
+   "llm_what": "игра о выживании в условиях космической катастрофы",
+   "llm_kind": "игра, мод или игровой жанр",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 2
+    },
+    "github": {
+     "count": 0
+    },
+    "domain": {
+     "domain": "putoutthesun.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 2 игр · GitHub: 0 репозиториев · домен putoutthesun.com занят",
+   "analysis": {
+    "what": "Игра в стиле мода для Minecraft, где игроки пытаются погасить солнце, чтобы уменьшить температуру мира. Игра появилась в новинках на Steam.",
+    "why_now": "98-е место в популярных новинках на Steam — показывает рост внимания, но не массовый тренд.",
+    "earn_why": "Моды и игры в Minecraft могут быть быстро распространены, но без активного сообщества — мало дохода",
+    "learn_why": "Понимание механик модов и игровых сценариев полезно, но не требует глубоких знаний",
+    "kill_criteria": "Удаление из списка новинок Steam или отсутствие активных пользователей в течение 2 недель",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать аналогичную игру в Roblox, где игроки погасают солнце, чтобы охладить мир",
+      "first_step": "Проверить, есть ли в Roblox аналогичные механики или тематики"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать мод для Minecraft, где солнце можно погасить с помощью специальных блоков",
+      "first_step": "Найти базовые механики в Minecraft, которые можно использовать для реализации"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать веб-сайт с интерактивной картой, где пользователи могут 'погасить солнце' и увидеть эффект",
+      "first_step": "Занять домен putoutthesun.com и создать простую интерактивную страницу"
+     }
+    ],
+    "cheap_bet": "Проверить, есть ли в Roblox аналогичные механики или тематики",
+    "title_ru": "Погаси Солнце",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "coingecko:ritual",
+   "label": "Ritual (RITUAL)",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 15,
+   "expected": 0.5,
+   "growth": 3.42,
+   "novelty": 1.0,
+   "metric_label": "15 место в поисковых трендах CoinGecko · новое в списке",
+   "by_source": {
+    "coingecko": 1
+   },
+   "score": 85.0,
+   "spark": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 1.0,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "coingecko",
+     "title": "Ritual (RITUAL)",
+     "url": "https://www.coingecko.com/en/coins/ritual",
+     "snippet": "",
+     "meta": {
+      "value": "15 место в поисковых трендах CoinGecko"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 7.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "Криптовалюта Ritual (RITUAL)",
+   "llm_what": "криптовалюта с растущим интересом на рынках",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Криптовалюта Ritual (RITUAL) входит в топ-15 поисковых трендов на CoinGecko, что указывает на рост интереса к ней среди пользователей.",
+    "why_now": "15 место в поисковых трендах CoinGecko — новое в списке",
+    "earn_why": "Можно быстро вложить в криптовалюту и получить прибыль при росте, если есть доступ к данным",
+    "learn_why": "Для понимания динамики криптовалютных трендов важно знать, как работают поисковые тренды",
+    "kill_criteria": "Падение позиции RITUAL ниже 100-го места в поисковых трендах CoinGecko или исчезновение из топ-15",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "Поставить ставку на рост цены криптовалюты RITUAL в ближайшие недели",
+      "first_step": "Проверить исторические данные и объемы поисковых запросов на CoinGecko"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Создать аналитический отчет о росте интереса к RITUAL и его позиции в топ-15",
+      "first_step": "Собрать данные по поисковым трендам и сравнить с предыдущими периодами"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Разработать стратегию входа в рынок с учетом роста поисковых запросов",
+      "first_step": "Оценить объем интереса и динамику позиции в топ-15"
+     }
+    ],
+    "cheap_bet": "Проверить исторические данные и объемы поисковых запросов на CoinGecko",
+    "title_ru": "Криптовалюта Ritual (RITUAL)",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "coingecko:apecoin",
+   "label": "ApeCoin (APE)",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 12,
+   "expected": 0.5,
+   "growth": 3.12,
+   "novelty": 1.0,
+   "metric_label": "12 место в поисковых трендах CoinGecko · новое в списке",
+   "by_source": {
+    "coingecko": 1
+   },
+   "score": 79.5,
+   "spark": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.79,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "coingecko",
+     "title": "ApeCoin (APE)",
+     "url": "https://www.coingecko.com/en/coins/apecoin",
+     "snippet": "",
+     "meta": {
+      "value": "12 место в поисковых трендах CoinGecko"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 6.0,
+   "learn": 7.0,
+   "stars_per_day": 0,
+   "llm_title": "ApeCoin (APE)",
+   "llm_what": "коин-актив на рынке NFT и децентрализованных финансов",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "ApeCoin (APE) входит в топ-12 поисковых трендов на CoinGecko — это указывает на рост интереса к криптовалюте, связанной с проектом ApeCoin.",
+    "why_now": "12-е место в поисковых трендах на CoinGecko — новое появление в списке",
+    "earn_why": "возможно получить доход от торговли, если цена растет",
+    "learn_why": "нужно понимать динамику криптовалютных трендов и поведение инвесторов",
+    "kill_criteria": "отсутствие поисковых запросов в течение 7 дней подряд",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "поставить ставку на рост цены ApeCoin в ближайшие недели",
+      "first_step": "проверить исторические данные и объемы поисковых запросов за последние 7 дней"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "создать позицию в торговом боте, отслеживающем ApeCoin",
+      "first_step": "интегрировать ApeCoin в систему отслеживания поисковых трендов"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "предложить инвестиционный продукт на ApeCoin для инвесторов",
+      "first_step": "провести анализ поисковых запросов и определить целевую аудиторию"
+     }
+    ],
+    "cheap_bet": "проверить исторические данные и объемы поисковых запросов за последние 7 дней",
+    "title_ru": "ApeCoin (APE)",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "coingecko:river",
+   "label": "River (RIVER)",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 11,
+   "expected": 0.5,
+   "growth": 3.0,
+   "novelty": 1.0,
+   "metric_label": "11 место в поисковых трендах CoinGecko · новое в списке",
+   "by_source": {
+    "coingecko": 1
+   },
+   "score": 77.7,
+   "spark": [
+    0,
+    0,
+    0,
+    11
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.71,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "coingecko",
+     "title": "River (RIVER)",
+     "url": "https://www.coingecko.com/en/coins/river",
+     "snippet": "",
+     "meta": {
+      "value": "11 место в поисковых трендах CoinGecko"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 7.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "Криптовалютный актив RIVER",
+   "llm_what": "коин-актив с ростом интереса в криптовалютных рынках",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Криптовалютный актив RIVER входит в топ-11 поисковых трендов на CoinGecko, что указывает на рост интереса к нему среди пользователей.",
+    "why_now": "11 место в поисковых трендах CoinGecko",
+    "earn_why": "Можно быстро вложить и получить прибыль, если актив растет в трендах",
+    "learn_why": "Для понимания рыночной динамики важно изучать поисковые тренды и поведение инвесторов",
+    "kill_criteria": "Упадет с 11-го места в поисковых трендах CoinGecko и не появится в новых трендах в течение 2 недель",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "Поставить ставку на RIVER в криптовалютном рынке",
+      "first_step": "Проверить текущую цену и объем торгов на CoinGecko"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Создать аналитический отчет о RIVER и его позиции в трендах",
+      "first_step": "Собрать данные о поисковых трендах и рыночной капитализации"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Разработать стратегию входа/выхода для инвестора",
+      "first_step": "Оценить риски и динамику поисковых запросов"
+     }
+    ],
+    "cheap_bet": "Проверить текущую цену и объем торгов на CoinGecko",
+    "title_ru": "Криптовалютный актив RIVER",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "polymarket:4370956",
+   "label": "Will Omonia finish first in UEL league phase?",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 165603.876667,
+   "expected": 30787.4,
+   "growth": 1.3,
+   "novelty": 1.0,
+   "metric_label": "166 тыс. долларов оборота за сутки · новое в списке",
+   "by_source": {
+    "polymarket": 1
+   },
+   "score": 61.8,
+   "spark": [
+    0,
+    0,
+    0,
+    165603.876667
+   ],
+   "parts": {
+    "growth": 0.43,
+    "rank": 0.85,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "polymarket",
+     "title": "Will Omonia finish first in UEL league phase?",
+     "url": "https://polymarket.com/market/will-omonia-finish-first-in-uel-league-phase",
+     "snippet": "This market will resolve according to the team that finishes first in the league phase of the 2026-27 UEFA Europa League.\n\nIf at any point it becomes impossible for the listed club to finish first in the league phase (e.g. they are mathematically eliminated), the associated market will resolve to \"N",
+     "meta": {
+      "value": "166 тыс. долларов оборота за сутки"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.9,
+   "fit_domain": "trading",
+   "earn": 7.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "Ставка на лидерство Омонии в фазе лиги",
+   "llm_what": "ставка на то, что клуб окажется первым в фазе лиги УЕФА",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Ставка на то, что клуб Омония окажется первым в фазе лиги УЕФА-Лиги, с оборотом 166 тысяч долларов в сутки.",
+    "why_now": "Новое в списке на Polymarket — 166 тыс. долларов оборота за сутки.",
+    "earn_why": "Можно быстро получить доход, если ставка растёт и становится популярной",
+    "learn_why": "Знание структуры рынка ставок помогает прогнозировать поведение игроков",
+    "kill_criteria": "Омония математически вычеркнута из лидерства в фазе лиги",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "Сделать ставку на лидерство Омонии в фазе лиги УЕФА-Лиги",
+      "first_step": "Проверить текущие шансы и текущий оборот на Polymarket"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Создать отчёт о динамике ставок на лидерство в УЕФА-Лиге",
+      "first_step": "Собрать данные по ставкам на Омонию и другие клубы в фазе лиги"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Предложить альтернативу ставке — например, на второе место",
+      "first_step": "Оценить, какова вероятность второго места для Омонии"
+     }
+    ],
+    "cheap_bet": "Проверить текущие шансы и текущий оборот на Polymarket",
+    "title_ru": "Ставка на лидерство Омонии в фазе лиги",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  }
+ ],
+ "outside": [],
+ "wave": [
+  {
+   "term": "desktop app",
+   "label": "desktop app",
+   "now": 199,
+   "by_source": {
+    "github": 197,
+    "hn": 2
+   },
+   "by_kind": {
+    "research": 0,
+    "builder": 197,
+    "talk": 2
+   },
+   "expected": 78.63,
+   "growth": 1.314,
+   "acceleration": 0.753,
+   "n_kinds": 2,
+   "builder_weight": 925.99,
+   "stars_per_day": 10231.2,
+   "novelty": 0.0,
+   "focus": 0.99,
+   "specificity": 0.45,
+   "weeks_seen": 10,
+   "series": [
+    42.27,
+    42.98,
+    70.59,
+    60.8,
+    46.32,
+    30.21,
+    47.56,
+    422.56,
+    184.89
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     46,
+     46,
+     70,
+     58,
+     47,
+     26,
+     44,
+     209,
+     197
+    ],
+    "talk": [
+     1,
+     2,
+     1,
+     2,
+     1,
+     3,
+     1,
+     2,
+     2
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ]
+  },
+  {
+   "term": "software engineering",
+   "label": "software engineering",
+   "now": 135,
+   "by_source": {
+    "arxiv": 16,
+    "github": 118,
+    "hn": 1
+   },
+   "by_kind": {
+    "research": 16,
+    "builder": 118,
+    "talk": 1
+   },
+   "expected": 72.0,
+   "growth": 0.887,
+   "acceleration": 0.252,
+   "n_kinds": 2,
+   "builder_weight": 599.04,
+   "stars_per_day": 7065.5,
+   "novelty": 0.0,
+   "focus": 0.88,
+   "specificity": 0.38,
+   "weeks_seen": 10,
+   "series": [
+    28.48,
+    26.16,
+    20.17,
+    30.4,
+    82.78,
+    31.38,
+    176.18,
+    238.58,
+    125.76
+   ],
+   "series_by_kind": {
+    "research": [
+     26,
+     22,
+     20,
+     26,
+     12,
+     12,
+     18,
+     0,
+     16
+    ],
+    "builder": [
+     5,
+     6,
+     0,
+     3,
+     72,
+     15,
+     145,
+     118,
+     118
+    ],
+    "talk": [
+     1,
+     1,
+     2,
+     0,
+     5,
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ]
+  },
+  {
+   "term": "vision language action",
+   "label": "vision language action",
+   "now": 134,
+   "by_source": {
+    "arxiv": 132,
+    "github": 2
+   },
+   "by_kind": {
+    "research": 132,
+    "builder": 2,
+    "talk": 0
+   },
+   "expected": 74.59,
+   "growth": 0.837,
+   "acceleration": 0.032,
+   "n_kinds": 2,
+   "builder_weight": 6.02,
+   "stars_per_day": 15.0,
+   "novelty": 0.0,
+   "focus": 0.33,
+   "specificity": 0.19,
+   "weeks_seen": 10,
+   "series": [
+    87.29,
+    88.76,
+    66.56,
+    62.9,
+    61.1,
+    55.78,
+    96.2,
+    6.07,
+    125.76
+   ],
+   "series_by_kind": {
+    "research": [
+     92,
+     92,
+     66,
+     58,
+     60,
+     45,
+     86,
+     0,
+     132
+    ],
+    "builder": [
+     3,
+     3,
+     0,
+     2,
+     2,
+     4,
+     3,
+     3,
+     2
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ]
+  },
+  {
+   "term": "language action",
+   "label": "language action",
+   "now": 135,
+   "by_source": {
+    "arxiv": 133,
+    "github": 2
+   },
+   "by_kind": {
+    "research": 133,
+    "builder": 2,
+    "talk": 0
+   },
+   "expected": 77.47,
+   "growth": 0.793,
+   "acceleration": 0.036,
+   "n_kinds": 2,
+   "builder_weight": 6.02,
+   "stars_per_day": 15.0,
+   "novelty": 0.0,
+   "focus": 0.32,
+   "specificity": 0.18,
+   "weeks_seen": 10,
+   "series": [
+    91.89,
+    94.37,
+    71.6,
+    62.9,
+    62.09,
+    56.94,
+    98.36,
+    6.07,
+    126.7
+   ],
+   "series_by_kind": {
+    "research": [
+     96,
+     98,
+     71,
+     58,
+     60,
+     46,
+     88,
+     0,
+     133
+    ],
+    "builder": [
+     4,
+     3,
+     0,
+     2,
+     3,
+     4,
+     3,
+     3,
+     2
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ]
+  },
+  {
+   "term": "vision language",
+   "label": "vision language",
+   "now": 437,
+   "by_source": {
+    "arxiv": 429,
+    "biorxiv": 3,
+    "github": 5,
+    "huggingface": 8
+   },
+   "by_kind": {
+    "research": 432,
+    "builder": 5,
+    "talk": 0
+   },
+   "expected": 257.34,
+   "growth": 0.762,
+   "acceleration": -0.08,
+   "n_kinds": 2,
+   "builder_weight": 12.25,
+   "stars_per_day": 21.1,
+   "novelty": 0.0,
+   "focus": 0.29,
+   "specificity": 0.64,
+   "weeks_seen": 10,
+   "series": [
+    261.88,
+    268.15,
+    230.94,
+    213.86,
+    205.97,
+    231.26,
+    393.43,
+    20.22,
+    410.14
+   ],
+   "series_by_kind": {
+    "research": [
+     280,
+     280,
+     222,
+     198,
+     205,
+     191,
+     353,
+     2,
+     432
+    ],
+    "builder": [
+     5,
+     7,
+     7,
+     6,
+     4,
+     13,
+     18,
+     14,
+     13
+    ],
+    "talk": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ]
+  }
+ ],
+ "rejected": [
+  {
+   "term": "win32 api",
+   "lane": "технологии",
+   "reason": "технология, метод или инструмент, известно давно: интерфейс программирования приложений для Windows"
+  },
+  {
+   "term": "riemann hypothesis",
+   "lane": "технологии",
+   "reason": "новые данные или научный проект, известно давно: гипотеза о распределении простых чисел"
+  },
+  {
+   "term": "electronic music",
+   "lane": "технологии",
+   "reason": "устоявшаяся область, известно давно: жанр музыки, создаваемый с помощью электронных инструментов и синтезаторов"
+  },
+  {
+   "term": "zeta function",
+   "lane": "наука",
+   "reason": "новые данные или научный проект, известно давно: функция, связывающая числа и распределение простых"
+  },
+  {
+   "term": "james",
+   "lane": "культура и мемы",
+   "reason": "имя, компания или разовая новость, известно давно: имя известного человека, связанное с разными контекстами"
+  }
+ ]
+}
