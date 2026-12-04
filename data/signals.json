@@ -1333,7 +1333,7 @@
   "scores": [
    79.5,
    80.5,
-   74.4
+   77.2
   ],
   "lane": "технологии"
  },
@@ -1612,10 +1612,12 @@
   "first_week": "2026-W48",
   "first_seen": "2026-11-26",
   "weeks": [
-   "2026-W48"
+   "2026-W48",
+   "2026-W49"
   ],
   "scores": [
-   77.6
+   77.6,
+   80.0
   ],
   "lane": "технологии"
  },
@@ -1756,10 +1758,12 @@
   "first_week": "2026-W48",
   "first_seen": "2026-11-27",
   "weeks": [
-   "2026-W48"
+   "2026-W48",
+   "2026-W49"
   ],
   "scores": [
-   78.3
+   78.3,
+   78.4
   ],
   "lane": "технологии"
  },
@@ -2432,6 +2436,162 @@
   ],
   "scores": [
    61.8
+  ],
+  "lane": "рынки"
+ },
+ "laravel rust": {
+  "label": "laravel rust",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   77.4
+  ],
+  "lane": "технологии"
+ },
+ "trends:andy burnham": {
+  "label": "andy burnham",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:cafer mahiroğlu": {
+  "label": "cafer mahiroğlu",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:плавание чемпионат мира": {
+  "label": "плавание чемпионат мира",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   83.7
+  ],
+  "lane": "культура и мемы"
+ },
+ "wikipedia:mike_love": {
+  "label": "Mike Love",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   64.2
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:5354180": {
+  "label": "Ready or Not: The Fifth Gate",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://qwertyprophecy.itch.io/mortholme": {
+  "label": "The Dark Queen of Mortholme",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "steam:2870790": {
+  "label": "Dumpster Gang",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "steam:2710920": {
+  "label": "Aeterna Lucis",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.2
+  ],
+  "lane": "игры"
+ },
+ "coingecko:quantum-resistant-ledger": {
+  "label": "Quantum Resistant Ledger (QRL)",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   83.2
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:quantus": {
+  "label": "Quantus (QTC)",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   77.7
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:stable-2": {
+  "label": "​​Stable (STABLE)",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   71.1
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:701503": {
+  "label": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-04",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   70.2
   ],
   "lane": "рынки"
  }
