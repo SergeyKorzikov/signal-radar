@@ -1333,7 +1333,7 @@
   "scores": [
    79.5,
    80.5,
-   77.2
+   81.3
   ],
   "lane": "технологии"
  },
@@ -1617,7 +1617,7 @@
   ],
   "scores": [
    77.6,
-   80.0
+   79.6
   ],
   "lane": "технологии"
  },
@@ -2447,7 +2447,7 @@
    "2026-W49"
   ],
   "scores": [
-   77.4
+   79.5
   ],
   "lane": "технологии"
  },
@@ -2591,7 +2591,175 @@
    "2026-W49"
   ],
   "scores": [
-   70.2
+   81.5
+  ],
+  "lane": "рынки"
+ },
+ "gemini neon": {
+  "label": "gemini neon",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   70.1
+  ],
+  "lane": "наука"
+ },
+ "gaia data release": {
+  "label": "gaia data release",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   48.3
+  ],
+  "lane": "наука"
+ },
+ "deutsch": {
+  "label": "deutsch",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   44.7
+  ],
+  "lane": "наука"
+ },
+ "billing guide": {
+  "label": "billing guide",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   78.1
+  ],
+  "lane": "технологии"
+ },
+ "trends:chelsea": {
+  "label": "chelsea",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:бензин": {
+  "label": "бензин",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:punjab state dear 200 monthly lottery": {
+  "label": "punjab state dear 200 monthly lottery",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "wikipedia:warren_buffett": {
+  "label": "Warren Buffett",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   67.9
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:3788110": {
+  "label": "DungeonBox",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "steam:4167640": {
+  "label": "Horde of Distraction",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "steam:4544470": {
+  "label": "veadotube",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "coingecko:starknet": {
+  "label": "Starknet (STRK)",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   79.5
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:1144471": {
+  "label": "Will Satoshi move any Bitcoin in 2026?",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   78.6
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:1339768": {
+  "label": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-05",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   73.9
   ],
   "lane": "рынки"
  }
