@@ -1619,7 +1619,7 @@
   ],
   "scores": [
    77.6,
-   73.4
+   73.9
   ],
   "lane": "технологии"
  },
@@ -2617,7 +2617,7 @@
    "2026-W49"
   ],
   "scores": [
-   48.3
+   48.9
   ],
   "lane": "наука"
  },
@@ -2737,7 +2737,7 @@
    "2026-W49"
   ],
   "scores": [
-   85.0
+   83.2
   ],
   "lane": "рынки"
  },
@@ -2749,7 +2749,7 @@
    "2026-W49"
   ],
   "scores": [
-   78.6
+   78.1
   ],
   "lane": "рынки"
  },
@@ -2773,7 +2773,7 @@
    "2026-W49"
   ],
   "scores": [
-   75.4
+   75.0
   ],
   "lane": "технологии"
  },
@@ -2785,7 +2785,7 @@
    "2026-W49"
   ],
   "scores": [
-   73.6
+   74.2
   ],
   "lane": "технологии"
  },
@@ -2872,5 +2872,173 @@
    84.7
   ],
   "lane": "игры"
+ },
+ "ml kem": {
+  "label": "ml kem",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   66.2
+  ],
+  "lane": "наука"
+ },
+ "artistic style": {
+  "label": "artistic style",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   47.7
+  ],
+  "lane": "наука"
+ },
+ "hunyuan3d": {
+  "label": "hunyuan3d",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   45.2
+  ],
+  "lane": "наука"
+ },
+ "qwen4 35b a3b": {
+  "label": "qwen4 35b a3b",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "технологии"
+ },
+ "trends:sarıyer sk": {
+  "label": "sarıyer sk",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:virgil a miller": {
+  "label": "virgil a miller",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:jonathan roumie": {
+  "label": "jonathan roumie",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "тема:jame": {
+  "label": "james",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84
+  ],
+  "lane": "культура и мемы"
+ },
+ "roblox:383310974": {
+  "label": "[DAY 6 🎁] Adopt Me!",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://jaysgame.itch.io/vanguard-monsters": {
+  "label": "Vanguard Monsters",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "steam:4314170": {
+  "label": "Jibbers",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "roblox:10774764208": {
+  "label": "[UPD3] Anime Pixel Legends",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "игры"
+ },
+ "polymarket:4713962": {
+  "label": "Russia military action against an EU country by December 31, 2026?",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:679063": {
+  "label": "Will Sylvain Durif win the 2027 French presidential election?",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-07",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   83.8
+  ],
+  "lane": "рынки"
  }
 }
