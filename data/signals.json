@@ -1619,7 +1619,7 @@
   ],
   "scores": [
    77.6,
-   73.9
+   73.4
   ],
   "lane": "технологии"
  },
@@ -2617,7 +2617,7 @@
    "2026-W49"
   ],
   "scores": [
-   48.9
+   49.3
   ],
   "lane": "наука"
  },
@@ -2737,7 +2737,7 @@
    "2026-W49"
   ],
   "scores": [
-   83.2
+   79.5
   ],
   "lane": "рынки"
  },
@@ -2773,7 +2773,7 @@
    "2026-W49"
   ],
   "scores": [
-   75.0
+   75.4
   ],
   "lane": "технологии"
  },
@@ -2905,7 +2905,7 @@
    "2026-W49"
   ],
   "scores": [
-   45.2
+   46.9
   ],
   "lane": "наука"
  },
@@ -2917,7 +2917,7 @@
    "2026-W49"
   ],
   "scores": [
-   85.0
+   87.0
   ],
   "lane": "технологии"
  },
@@ -3013,7 +3013,7 @@
    "2026-W49"
   ],
   "scores": [
-   84.6
+   85.0
   ],
   "lane": "игры"
  },
@@ -3038,6 +3038,126 @@
   ],
   "scores": [
    83.8
+  ],
+  "lane": "рынки"
+ },
+ "multiresolution": {
+  "label": "multiresolution",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-08",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   41.4
+  ],
+  "lane": "наука"
+ },
+ "trends:7 aralık reyting sonuçları": {
+  "label": "7 aralık reyting sonuçları",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-08",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:al-gharafa vs al-nassr": {
+  "label": "al-gharafa vs al-nassr",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-08",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:9 aralık okullar tatil mi": {
+  "label": "9 aralık okullar tatil mi",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-08",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "тема:javokhir sindarov": {
+  "label": "javokhir sindarov",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-08",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   69
+  ],
+  "lane": "культура и мемы"
+ },
+ "тема:physic": {
+  "label": "physics",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-08",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   92
+  ],
+  "lane": "игры"
+ },
+ "steam:5164050": {
+  "label": "theHunter: Call of the Wild™ - Texas Hunting Reserve",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-08",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "coingecko:zetachain": {
+  "label": "ZetaChain (ZETA)",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-08",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   81.4
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:561268": {
+  "label": "Will Elissa Slotkin win the 2028 US Presidential Election?",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-08",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   80.4
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:559653": {
+  "label": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-08",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   78.9
   ],
   "lane": "рынки"
  }
