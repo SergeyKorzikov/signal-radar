@@ -2617,7 +2617,7 @@
    "2026-W49"
   ],
   "scores": [
-   49.3
+   50.1
   ],
   "lane": "наука"
  },
@@ -2773,7 +2773,7 @@
    "2026-W49"
   ],
   "scores": [
-   75.4
+   75.6
   ],
   "lane": "технологии"
  },
@@ -2785,7 +2785,7 @@
    "2026-W49"
   ],
   "scores": [
-   74.2
+   73.7
   ],
   "lane": "технологии"
  },
@@ -2917,7 +2917,7 @@
    "2026-W49"
   ],
   "scores": [
-   87.0
+   81.4
   ],
   "lane": "технологии"
  },
@@ -2977,7 +2977,7 @@
    "2026-W49"
   ],
   "scores": [
-   85.0
+   84.8
   ],
   "lane": "игры"
  },
@@ -3158,6 +3158,138 @@
   ],
   "scores": [
    78.9
+  ],
+  "lane": "рынки"
+ },
+ "ray tracing": {
+  "label": "ray tracing",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   35.0
+  ],
+  "lane": "наука"
+ },
+ "direct download": {
+  "label": "direct download",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   75.1
+  ],
+  "lane": "технологии"
+ },
+ "trends:betis vs como": {
+  "label": "betis vs como",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:toluca": {
+  "label": "toluca",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:реал бетис – комо": {
+  "label": "реал бетис – комо",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "тема:zohran mamdani": {
+  "label": "zohran mamdani",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   69
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:5487230": {
+  "label": "Warframe: Kullervo Prime Access - Weapons Pack",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://galaxytrail.itch.io/petal-crash-2": {
+  "label": "Petal Crash 2",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "coingecko:lil-shrub": {
+  "label": "Lil' Shrub (SHRUB)",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:iotex": {
+  "label": "IoTeX (IOTX)",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   81.4
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:561287": {
+  "label": "Will Chris Van Hollen win the 2028 US Presidential Election?",
+  "first_week": "2026-W49",
+  "first_seen": "2026-12-09",
+  "weeks": [
+   "2026-W49"
+  ],
+  "scores": [
+   72.6
   ],
   "lane": "рынки"
  }

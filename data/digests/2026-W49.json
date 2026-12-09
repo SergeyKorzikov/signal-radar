@@ -1,10 +1,10 @@
 {
  "week": "2026-W49",
- "start": "2026-11-29T00:00:00+00:00",
- "end": "2026-12-06T00:00:00+00:00",
- "generated_at": "2026-12-08T16:23+00:00",
+ "start": "2026-11-30T00:00:00+00:00",
+ "end": "2026-12-07T00:00:00+00:00",
+ "generated_at": "2026-12-09T18:50+00:00",
  "analyst": "local",
- "summary": "Сигналы недели объединяются вокруг трендов в технологиях (LLM, 3D-моделирование, многомасштабное моделирование), криптовалютных трендов (ZetaChain, Starknet) и массовых мемов, связанных с политическими прогнозами и спортивными сценариями. В первую очередь стоит следить за активностью в LLM-экосистеме, ростом интереса к криптовалютам и динамикой мем-событий, которые могут сигнализировать о смене общественного настроения или всплеске вовлечённости.",
+ "summary": "Неделя характеризуется сильным вовлечением в мемы, игровые технологии и криптовалюты, с акцентом на локальные инструменты, визуализацию и интерактивные платформы. Общая тенденция — рост интереса к экспериментальным и ироничным контентам, а также к технологиям, работающим в автономном режиме. На первое место стоит мониторинг мем-сигналов и криптовалютных ставок, так как они отражают социальные тренды и поведение пользователей.",
  "lanes": [
   "наука",
   "технологии",
@@ -14,50 +14,50 @@
  ],
  "stats": {
   "docs": {
-   "arxiv": 6093,
-   "biorxiv": 1581,
-   "github": 2833,
+   "arxiv": 6020,
+   "biorxiv": 1561,
+   "github": 2961,
    "huggingface": 600,
-   "hn": 1800
+   "hn": 1819
   },
-  "candidates": 708,
+  "candidates": 671,
   "history_weeks": 9,
   "items": {
    "wikipedia": 400,
    "trends": 58,
    "kym": 16,
    "urban": 10,
-   "roblox": 134,
+   "roblox": 137,
    "steam": 100,
    "itch": 36,
-   "polymarket": 54,
+   "polymarket": 44,
    "coingecko": 15,
    "modrinth": 100,
-   "_themes": 221
+   "_themes": 185
   }
  },
  "main": [
   {
    "term": "gaia data release",
    "label": "gaia data release",
-   "now": 31,
+   "now": 30,
    "by_source": {
-    "arxiv": 31
+    "arxiv": 30
    },
    "by_kind": {
-    "research": 31,
+    "research": 30,
     "builder": 0,
     "talk": 0
    },
    "expected": 1.35,
-   "growth": 3.768,
-   "acceleration": 0.268,
+   "growth": 3.719,
+   "acceleration": 0.257,
    "n_kinds": 1,
    "builder_weight": 0,
    "stars_per_day": 0,
    "novelty": 0.5,
-   "focus": 0.87,
-   "specificity": 0.58,
+   "focus": 0.9,
+   "specificity": 0.57,
    "weeks_seen": 5,
    "series": [
     0.0,
@@ -68,7 +68,7 @@
     2.32,
     3.24,
     0.0,
-    29.5
+    28.46
    ],
    "series_by_kind": {
     "research": [
@@ -80,7 +80,7 @@
      2,
      3,
      0,
-     31
+     30
     ],
     "builder": [
      0,
@@ -117,29 +117,22 @@
     "now"
    ],
    "parts": {
-    "growth": 0.953,
-    "acceleration": 0.453,
+    "growth": 0.966,
+    "acceleration": 0.463,
     "diversity": 0.0,
     "builders": 0.0,
     "media_gap": 0.5,
     "toy_test": 0.2,
     "novelty": 0.5,
-    "focus": 0.87
+    "focus": 0.9
    },
-   "score": 49.3,
+   "score": 50.1,
    "aliases": [
     "gaia data",
     "gaia dr4",
     "data release"
    ],
    "examples": [
-    {
-     "source": "arxiv",
-     "title": "Photometry-constrained fitting of astrometric microlensing: Parameter and lens property recovery in Gaia DR4 simulations",
-     "url": "https://arxiv.org/abs/2611.40017v1",
-     "snippet": "Gaia Data Release 4 (DR4) provides epoch photometry and astrometry, opening new opportunities to determine physical microlens properties. We test sequential photometric and astrometric modelling for the Gaia DR4 microlensing catalogue, assessing parameter and lens property recovery, the reliability of formal Einstein-r",
-     "meta": {}
-    },
     {
      "source": "arxiv",
      "title": "Love Is in The Air: CARMENES meets Gaia DR3 and its babies. Confirmation of five Gaia DR3 substellar candidates with CARMENES",
@@ -153,6 +146,13 @@
      "url": "https://arxiv.org/abs/2612.02782v1",
      "snippet": "Gaia astrometry has revealed over 3.6 million binary systems, which are published in Data Release 4 (DR4). Complementary spectroscopic orbital solutions would further enhance the scientific value by providing independent orbital constraints and enabling more precise mass determinations. We aim to determine the radial-v",
      "meta": {}
+    },
+    {
+     "source": "arxiv",
+     "title": "Gaia Data Release 4: The Gaia ESA archive",
+     "url": "https://arxiv.org/abs/2612.02808v1",
+     "snippet": "The Gaia ESA archive (GEA) at the ESAC Science Data Centre (ESDC) acts as the main one-stop shop for the scientific community to access all public data of the European Space Agency (ESA) Gaia astrometry mission. Gaia's fourth data release (Gaia DR4) is served from the Gaia archive, using International Virtual Observato",
+     "meta": {}
     }
    ],
    "fit": 0.03,
@@ -163,7 +163,7 @@
     "astro-ph.GA"
    ],
    "earn": 2.0,
-   "learn": 7.0,
+   "learn": 8.0,
    "lane": "наука",
    "toy": {
     "comments": 0,
@@ -173,8 +173,8 @@
    },
    "toy_score": 0.2,
    "media_gap": 0.5,
-   "llm_title": "Релиз данных Gaia DR4",
-   "llm_what": "новый набор данных о звездах и галактиках из спутника Gaia",
+   "llm_title": "Релиз данных Gaia",
+   "llm_what": "новый набор данных о звездах и планетах из проекта Gaia",
    "llm_kind": "новые данные или научный проект",
    "occupancy": {
     "roblox": {
@@ -198,262 +198,32 @@
    },
    "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 25 репозиториев · домен gaiadatarelease.com свободен",
    "analysis": {
-    "what": "Релиз научных данных Gaia DR4 — это новое обновление астрономических данных, содержащее информацию о миллионах двойных звёзд, микролинзировании и экзопланетных кандидатах, доступное для анализа научных сообществ.",
-    "why_now": "31 упоминания за неделю при ожидаемых 1.35 — рост в 13.6 раза",
-    "earn_why": "Нет прямого дохода от публичного доступа к данным",
-    "learn_why": "Для понимания научного контекста важно знать основы астрономии и анализа данных",
-    "kill_criteria": "Нет роста упоминаний в течение 2 недель или отсутствие новых научных статей в arXiv",
+    "what": "Релиз данных Gaia — это новая научная информация от миссии Европейского космического агентства (ESA), включающая данные о звездах, двойных системах и экзопланетах. В частности, в DR4 представлены более 3,6 млн двойных звёзд и тысячи сигналов возможных экзопланет.",
+    "why_now": "30 упоминаний за неделю при ожидаемых 1.35 — рост в 13.2 раза",
+    "earn_why": "Нет прямого коммерческого применения, данные не востребованы в массовом сегменте",
+    "learn_why": "Для астрономов и студентов важно понимать, как работают данные Gaia, чтобы интерпретировать результаты",
+    "kill_criteria": "Появление 10+ научных статей, не связанных с Gaia DR4, и отсутствие интереса в астрономических сообществах",
     "stage": "разгон",
     "window": "месяцы",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать интерактивный анализатор данных Gaia DR4 для астрономов",
-      "first_step": "Найти 3 научных статьи из arXiv, связанные с Gaia DR4, и выделить ключевые параметры"
+      "idea": "Создать интерактивный портал для астрономов, где можно анализировать данные Gaia DR4",
+      "first_step": "Найти 3 научных статьи из arXiv, связанных с Gaia DR4, и выделить ключевые параметры"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Подготовить обзор научных возможностей Gaia DR4 для студентов и исследователей",
-      "first_step": "Собрать 5 статей из arXiv и выделить 3 ключевых направления"
+      "idea": "Подготовить обзор научных возможностей Gaia DR4 для астрономов и студентов",
+      "first_step": "Собрать 5 статей из arXiv и проанализировать их методы и выводы"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Оценить потенциал рынка аналитических сервисов на основе Gaia DR4",
-      "first_step": "Провести анализ 3-х статей и определить, какие типы данных востребованы"
+      "idea": "Оценить потенциал рынка аналитических сервисов на основе Gaia-данных",
+      "first_step": "Провести анализ 3-х статей и выделить сегменты, где данные могут быть полезны"
      }
     ],
-    "cheap_bet": "Найти 3 научных статьи из arXiv, связанные с Gaia DR4, и выделить ключевые параметры",
-    "title_ru": "Релиз данных Gaia DR4",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "hunyuan3d",
-   "label": "hunyuan3d",
-   "now": 5,
-   "by_source": {
-    "arxiv": 3,
-    "github": 2,
-    "huggingface": 3
-   },
-   "by_kind": {
-    "research": 3,
-    "builder": 2,
-    "talk": 0
-   },
-   "expected": 0.64,
-   "growth": 1.872,
-   "acceleration": 0.466,
-   "n_kinds": 2,
-   "builder_weight": 6.51,
-   "stars_per_day": 17.2,
-   "novelty": 0.5,
-   "focus": 0.62,
-   "specificity": 1.0,
-   "weeks_seen": 5,
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.97,
-    0.0,
-    0.0,
-    0.0,
-    4.76
-   ],
-   "series_by_kind": {
-    "research": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     3
-    ],
-    "builder": [
-     0,
-     0,
-     0,
-     0,
-     2,
-     0,
-     2,
-     3,
-     5
-    ],
-    "talk": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "series_weeks": [
-    "2026-W41",
-    "2026-W42",
-    "2026-W43",
-    "2026-W44",
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "2026-W48",
-    "now"
-   ],
-   "parts": {
-    "growth": 0.713,
-    "acceleration": 0.6,
-    "diversity": 0.5,
-    "builders": 0.54,
-    "media_gap": 0.5,
-    "toy_test": 0.2,
-    "novelty": 0.5,
-    "focus": 0.62
-   },
-   "score": 46.9,
-   "examples": [
-    {
-     "source": "github",
-     "title": "Lightikindle/hunyuan3d-2-webui: Hunyuan3D 2 Webui, hunyuan3d 2 webui, Hunyuan3D 2 Webui Windows, Hunyuan3D 2 Webui x64, Hunyuan3D 2 Webui 2026, Hunyuan3D 2 Webui Portable, AI WebUI, Local AI, CUDA",
-     "url": "https://github.com/Lightikindle/hunyuan3d-2-webui",
-     "snippet": "-webui",
-     "meta": {
-      "stars": 49,
-      "stars_per_day": 9.7
-     }
-    },
-    {
-     "source": "github",
-     "title": "VynoxGames/claude-roblox-blender-skill-uiverse: Free Claude skills for Roblox creators: reference image to a clean, part-split Roblox model in Blender (Hunyuan3D + Claude).",
-     "url": "https://github.com/VynoxGames/claude-roblox-blender-skill-uiverse",
-     "snippet": "ng blender claude claude-code claude-skills gamedev hunyuan3d low-poly roblox roblox-studio",
-     "meta": {
-      "stars": 41,
-      "stars_per_day": 7.5
-     }
-    },
-    {
-     "source": "huggingface",
-     "title": "tencent/Hunyuan3D-2.1 (image-to-3d)",
-     "url": "https://huggingface.co/tencent/Hunyuan3D-2.1",
-     "snippet": "3d 2 diffusers image to 3d text to 3d",
-     "meta": {
-      "likes": 1453
-     }
-    },
-    {
-     "source": "huggingface",
-     "title": "tencent/Hunyuan3D-2.1",
-     "url": "https://huggingface.co/spaces/tencent/Hunyuan3D-2.1",
-     "snippet": "",
-     "meta": {
-      "likes": 2439
-     }
-    },
-    {
-     "source": "huggingface",
-     "title": "tencent/Hunyuan3D-2",
-     "url": "https://huggingface.co/spaces/tencent/Hunyuan3D-2",
-     "snippet": "",
-     "meta": {
-      "likes": 3458
-     }
-    },
-    {
-     "source": "arxiv",
-     "title": "Redraft, Don't Resample: When Test-Time Compute Scales in Generative 3D Reconstruction",
-     "url": "https://arxiv.org/abs/2612.01457v1",
-     "snippet": "",
-     "meta": {}
-    },
-    {
-     "source": "arxiv",
-     "title": "Closed-Loop Velocity Matching for Physics-Guided Shape Optimization in Generative Latent Spaces",
-     "url": "https://arxiv.org/abs/2612.04976v1",
-     "snippet": "",
-     "meta": {}
-    },
-    {
-     "source": "arxiv",
-     "title": "ContiStyle3D: Continuous Reference-Guided 3D Stylization with Texture-Color Control",
-     "url": "https://arxiv.org/abs/2612.05511v1",
-     "snippet": "",
-     "meta": {}
-    }
-   ],
-   "fit": 0.12,
-   "fit_domain": "games",
-   "domains": [
-    "cs.CV",
-    "C++",
-    "Python"
-   ],
-   "earn": 8.0,
-   "learn": 7.0,
-   "lane": "наука",
-   "toy": {
-    "comments": 0,
-    "skeptic": 0,
-    "enthusiast": 0,
-    "examples": []
-   },
-   "toy_score": 0.2,
-   "media_gap": 0.5,
-   "llm_title": "Hunyuan3D — генерация 3D моделей",
-   "llm_what": "нейросеть для генерации 3D-моделей из изображений",
-   "llm_kind": "технология, метод или инструмент",
-   "occupancy": {
-    "modrinth": {
-     "count": 0
-    },
-    "steam": {
-     "count": 0
-    },
-    "github": {
-     "count": 590
-    },
-    "domain": {
-     "domain": "hunyuan3d.com",
-     "free": false
-    }
-   },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 590 репозиториев · домен hunyuan3d.com занят",
-   "analysis": {
-    "what": "Hunyuan3D — инструмент для генерации 3D-моделей из изображений, доступный через веб-интерфейсы и модели на GitHub и Hugging Face.",
-    "why_now": "5 упоминаний за неделю против ожидаемых 0.64, рост в 3.7 раза",
-    "earn_why": "Технология может быть быстро интегрирована в продукты, где нужна генерация 3D-моделей",
-    "learn_why": "Для разработчиков 3D-сред и дизайнеров важно понимать, как работают инструменты генерации 3D",
-    "kill_criteria": "Появление 2–3 серьёзных багов в генерации моделей, приводящих к нестабильности или неприемлемому качеству",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "продукт на основе технологии",
-      "idea": "Создать сервис для генерации 3D-моделей из фото для дизайнеров и разработчиков",
-      "first_step": "Создать MVP на основе Hunyuan3D 2 WebUI с примером изображения в качестве входа"
-     },
-     {
-      "channel": "игра в Roblox",
-      "idea": "Интегрировать генерацию 3D-моделей в Roblox-создание для быстрого создания объектов",
-      "first_step": "Проверить, возможно ли использовать Hunyuan3D в скриптах Roblox Studio с помощью Blender"
-     },
-     {
-      "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Провести обучение по использованию Hunyuan3D для разработчиков 3D-сред",
-      "first_step": "Собрать 5 примеров использования в Minecraft и Roblox, создать обучающий материал"
-     }
-    ],
-    "cheap_bet": "Создать MVP на основе Hunyuan3D 2 WebUI с примером изображения в качестве входа",
-    "title_ru": "Hunyuan3D — генерация 3D моделей",
+    "cheap_bet": "Найти 3 научных статьи из arXiv, связанных с Gaia DR4, и выделить ключевые параметры",
+    "title_ru": "Релиз данных Gaia",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -472,11 +242,11 @@
     "talk": 0
    },
    "expected": 1.28,
-   "growth": 1.982,
-   "acceleration": 0.317,
+   "growth": 1.979,
+   "acceleration": 0.316,
    "n_kinds": 2,
-   "builder_weight": 7.77,
-   "stars_per_day": 41.6,
+   "builder_weight": 7.53,
+   "stars_per_day": 36.7,
    "novelty": 0.0,
    "focus": 0.5,
    "specificity": 1.0,
@@ -490,7 +260,7 @@
     2.32,
     0.0,
     0.0,
-    7.61
+    7.59
    ],
    "series_by_kind": {
     "research": [
@@ -539,10 +309,10 @@
     "now"
    ],
    "parts": {
-    "growth": 0.76,
-    "acceleration": 0.487,
+    "growth": 0.755,
+    "acceleration": 0.51,
     "diversity": 0.5,
-    "builders": 0.587,
+    "builders": 0.578,
     "media_gap": 0.5,
     "toy_test": 0.2,
     "novelty": 0.0,
@@ -556,8 +326,8 @@
      "url": "https://github.com/hku-mars/DALIO",
      "snippet": "",
      "meta": {
-      "stars": 248,
-      "stars_per_day": 33.2
+      "stars": 252,
+      "stars_per_day": 29.4
      }
     },
     {
@@ -567,7 +337,7 @@
      "snippet": "",
      "meta": {
       "stars": 62,
-      "stars_per_day": 8.4
+      "stars_per_day": 7.3
      }
     },
     {
@@ -599,8 +369,8 @@
     "C++",
     "eess.SP"
    ],
-   "earn": 4.0,
-   "learn": 8.0,
+   "earn": 7.0,
+   "learn": 9.0,
    "lane": "наука",
    "toy": {
     "comments": 0,
@@ -614,6 +384,11 @@
    "llm_what": "метод разделения данных по разным масштабам",
    "llm_kind": "новые данные или научный проект",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -628,34 +403,251 @@
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 442 репозиториев · домен multiresolution.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 442 репозиториев · домен multiresolution.com занят",
    "analysis": {
-    "what": "Многомасштабное моделирование — метод, при котором системы или данные разбиваются на разные уровни детализации для более точного анализа. Используется в задачах, где важны как глобальные, так и локальные особенности, например, в симуляции движения роботов или распознавании радиоизлучения.",
-    "why_now": "Упоминаний за неделю — 8, в 4 раза больше, чем ожидается (1.28)",
-    "earn_why": "Многомасштабное моделирование — сложная технология, требующая глубоких знаний, но пока нет прямых коммерческих продуктов",
-    "learn_why": "Для работы в робототехнике или радиотехнике важно понимать, как масштабы влияют на точность",
-    "kill_criteria": "Появление 2–3 научных статей, в которых многомасштабный подход не показывает улучшения по метрикам, а в других случаях — ухудшается",
+    "what": "Многомасштабное моделирование — метод, при котором системы (например, роботы, ЛИДАР-датчики или радиосигналы) анализируются на разных уровнях детализации, чтобы эффективно работать в сложных условиях, таких как шум или изменение среды.",
+    "why_now": "Упоминаний в неделю выросли с 1.28 до 8 — рост в 3.9 раза, что указывает на резкий рост интереса к теме.",
+    "earn_why": "Технология может быть применена в робототехнике и радиоанализе, где есть высокая стоимость разработки и сложность задач",
+    "learn_why": "Для специалистов в робототехнике и машинном обучении важно понимать, как масштабные модели работают в реальных условиях",
+    "kill_criteria": "Появление публикаций, в которых многомасштабный подход не показывает улучшения в производительности по сравнению с традиционными методами при реальных условиях",
     "stage": "разгон",
     "window": "месяцы",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Разработать инструмент для симуляции взаимодействия роботов с пластичными материалами",
-      "first_step": "Найти 3 репозитория на GitHub с использованием multiresolution и оценить их архитектуру"
+      "idea": "Разработать инструмент для моделирования движения роботов в нестабильных средах с использованием многомасштабного подхода",
+      "first_step": "Найти 3 репозитория на GitHub, похожих на hku-mars/MultiMap, и проанализировать их архитектуру"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Создать обзор научных работ по многомасштабному моделированию для инженеров в области робототехники",
-      "first_step": "Собрать 5 статей из arXiv и GitHub по теме"
+      "idea": "Создать обучающий материал по многомасштабному моделированию для разработчиков робототехники",
+      "first_step": "Собрать 3 примера из arXiv и GitHub, где используется многомасштабная структура"
      },
      {
       "channel": "продукт на основе технологии",
-      "idea": "Разработать модель для идентификации радиоизлучения с учётом мультипульсных каналов",
-      "first_step": "Проверить, есть ли в репозиториях код, реализующий адаптивную многомасштабную обработку"
+      "idea": "Создать модель для идентификации радиоисточников с учетом мультиплексных каналов",
+      "first_step": "Проверить, как работает метод из arXiv по SEI (specific emitter identification) с адаптивной многомасштабной обработкой"
      }
     ],
-    "cheap_bet": "Найти 3 репозитория на GitHub с использованием multiresolution и оценить их архитектуру",
+    "cheap_bet": "Найти 3 репозитория на GitHub, похожих на hku-mars/MultiMap, и проанализировать их архитектуру",
     "title_ru": "Многомасштабное моделирование",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "ray tracing",
+   "label": "ray tracing",
+   "now": 22,
+   "by_source": {
+    "arxiv": 16,
+    "github": 6
+   },
+   "by_kind": {
+    "research": 16,
+    "builder": 6,
+    "talk": 0
+   },
+   "expected": 10.12,
+   "growth": 1.049,
+   "acceleration": 0.115,
+   "n_kinds": 2,
+   "builder_weight": 17.98,
+   "stars_per_day": 47.0,
+   "novelty": 0.0,
+   "focus": 0.45,
+   "specificity": 0.29,
+   "weeks_seen": 10,
+   "series": [
+    8.27,
+    8.41,
+    5.04,
+    15.72,
+    12.81,
+    11.62,
+    5.4,
+    10.11,
+    20.87
+   ],
+   "series_by_kind": {
+    "research": [
+     5,
+     7,
+     4,
+     10,
+     11,
+     6,
+     4,
+     1,
+     16
+    ],
+    "builder": [
+     4,
+     2,
+     1,
+     5,
+     2,
+     4,
+     1,
+     4,
+     6
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ],
+   "parts": {
+    "growth": 0.122,
+    "acceleration": 0.32,
+    "diversity": 0.5,
+    "builders": 0.735,
+    "media_gap": 0.5,
+    "toy_test": 0.2,
+    "novelty": 0.0,
+    "focus": 0.45
+   },
+   "score": 35.0,
+   "examples": [
+    {
+     "source": "github",
+     "title": "SamG-Coder/SmartCore: A procedural outdoors in C# / .NET 11 Native AOT with Vulkan 1.3: a lawn grown blade by blade under a sky of volumetric clouds",
+     "url": "https://github.com/SamG-Coder/SmartCore",
+     "snippet": "ic-scattering csharp dotnet graphics native-aot ray-tracing real-time-rendering silk-net volumetric-clouds vulkan",
+     "meta": {
+      "stars": 54,
+      "stars_per_day": 16.1
+     }
+    },
+    {
+     "source": "github",
+     "title": "Clevates/v-ray-7-renderer: V-Ray 7 Renderer for Windows: Photorealistic 3D Rendering with Global Illumination, Ray Tracing and",
+     "url": "https://github.com/Clevates/v-ray-7-renderer",
+     "snippet": "-app productivity software software-engineering windows windows-10 windows-11 windows-app",
+     "meta": {
+      "stars": 120,
+      "stars_per_day": 13.4
+     }
+    },
+    {
+     "source": "github",
+     "title": "Patricklumowa/Yharnam-Traced: Yharnam Traced — The most optimized Bloodborne on PC: 185 FPS raw raster, ~80 FPS lightweight full Path Tracing.",
+     "url": "https://github.com/Patricklumowa/Yharnam-Traced",
+     "snippet": "lss frame-generation fsr3 path-tracing ray-tracing vulkan",
+     "meta": {
+      "stars": 48,
+      "stars_per_day": 6.5
+     }
+    },
+    {
+     "source": "arxiv",
+     "title": "Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction",
+     "url": "https://arxiv.org/abs/2611.40342v1",
+     "snippet": "",
+     "meta": {}
+    },
+    {
+     "source": "arxiv",
+     "title": "Physics Informed Digital Twin for RIS-assisted Wireless Communication System",
+     "url": "https://arxiv.org/abs/2611.40380v1",
+     "snippet": "",
+     "meta": {}
+    },
+    {
+     "source": "arxiv",
+     "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
+     "url": "https://arxiv.org/abs/2611.40899v1",
+     "snippet": "",
+     "meta": {}
+    }
+   ],
+   "fit": 0.14,
+   "fit_domain": "learning",
+   "domains": [
+    "eess.SP",
+    "cs.CV",
+    "C++"
+   ],
+   "earn": 8.0,
+   "learn": 9.0,
+   "lane": "наука",
+   "toy": {
+    "comments": 21,
+    "skeptic": 0,
+    "enthusiast": 0,
+    "examples": []
+   },
+   "toy_score": 0.2,
+   "media_gap": 0.5,
+   "llm_title": "Расчет лучей (ray tracing)",
+   "llm_what": "метод графического моделирования света в 3D-сценах",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
+    "modrinth": {
+     "count": 14
+    },
+    "steam": {
+     "count": 3
+    },
+    "github": {
+     "count": 16195
+    },
+    "domain": {
+     "domain": "raytracing.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 14 · Steam: 3 игр · GitHub: 16195 репозиториев · домен raytracing.com занят",
+   "analysis": {
+    "what": "Расчет лучей (ray tracing) — метод визуализации, при котором световые лучи моделируются в 3D-сценах, чтобы получить реалистичные изображения. Используется в графических приложениях, 3D-рендеринге и симуляциях.",
+    "why_now": "22 упоминания за неделю против ожидаемых 10.12 — рост в 2.1 раза; 16 упоминаний на arXiv, 6 на GitHub",
+    "earn_why": "метод может быть использован в высококонкурентных рынках (архитектура, кино, игры), где реалистичность важна",
+    "learn_why": "знания о ray tracing нужны для работы в 3D-визуализации, рендеринге, симуляциях — востребованы в индустрии",
+    "kill_criteria": "отсутствие улучшения производительности или роста в 3D-индустрии в течение 3 месяцев",
+    "stage": "разгон",
+    "window": "месяцы",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "разработать 3D-рендеринг-инструмент с поддержкой ray tracing для архитектурного проектирования",
+      "first_step": "найти 3 проекта на GitHub с open-source ray tracing и проанализировать их API"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "создать курс по применению ray tracing в визуализации и 3D-дизайне",
+      "first_step": "собрать 5 примеров из GitHub и arXiv с пояснениями для учебного материала"
+     },
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "разработать плагин для 3D-редактора, поддерживающий реалистичное освещение с ray tracing",
+      "first_step": "проверить, есть ли у 3D-редакторов (например, Blender) API для интеграции ray tracing"
+     }
+    ],
+    "cheap_bet": "найти 3 проекта на GitHub с open-source ray tracing и проанализировать их API",
+    "title_ru": "Расчет лучей (ray tracing)",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -663,26 +655,26 @@
   {
    "term": "qwen4 35b a3b",
    "label": "qwen4 35b a3b",
-   "now": 33,
+   "now": 32,
    "by_source": {
-    "github": 30,
-    "huggingface": 59,
+    "github": 29,
+    "huggingface": 66,
     "hn": 3
    },
    "by_kind": {
     "research": 0,
-    "builder": 30,
+    "builder": 29,
     "talk": 3
    },
    "expected": 0.57,
-   "growth": 4.305,
-   "acceleration": 1.219,
+   "growth": 4.256,
+   "acceleration": 1.208,
    "n_kinds": 2,
-   "builder_weight": 91.09,
-   "stars_per_day": 313.3,
+   "builder_weight": 96.17,
+   "stars_per_day": 391.4,
    "novelty": 1.0,
    "focus": 1.0,
-   "specificity": 0.85,
+   "specificity": 0.87,
    "weeks_seen": 1,
    "series": [
     0.0,
@@ -693,7 +685,7 @@
     0.0,
     0.0,
     0.0,
-    28.55
+    27.51
    ],
    "series_by_kind": {
     "research": [
@@ -716,7 +708,7 @@
      0,
      0,
      0,
-     89
+     95
     ],
     "talk": [
      0,
@@ -743,15 +735,15 @@
    ],
    "parts": {
     "growth": 0.98,
-    "acceleration": 0.947,
+    "acceleration": 0.952,
     "diversity": 0.5,
-    "builders": 0.94,
-    "media_gap": 1.0,
+    "builders": 0.966,
+    "media_gap": 0.5,
     "toy_test": 0.35,
     "novelty": 1.0,
     "focus": 1.0
    },
-   "score": 87.0,
+   "score": 81.4,
    "aliases": [
     "qwen4 35b",
     "35b a3b",
@@ -759,22 +751,22 @@
    ],
    "examples": [
     {
-     "source": "github",
-     "title": "wiseaser/qwen4-35b-on-8gb-vram-80toks: Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.",
-     "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
-     "snippet": "rk gguf llm-inference local-llm moe quantization qwen qwen4 rtx3060 strata",
-     "meta": {
-      "stars": 234,
-      "stars_per_day": 80.9
-     }
-    },
-    {
      "source": "huggingface",
      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
      "snippet": "4 moe image text to text eval results",
      "meta": {
-      "likes": 6761
+      "likes": 7376
+     }
+    },
+    {
+     "source": "github",
+     "title": "wiseaser/qwen4-35b-on-8gb-vram-80toks: Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.",
+     "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
+     "snippet": "rk gguf llm-inference local-llm moe quantization qwen qwen4 rtx3060 strata",
+     "meta": {
+      "stars": 304,
+      "stars_per_day": 76.2
      }
     },
     {
@@ -783,7 +775,7 @@
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
      "snippet": "qwen qwen4 moe image text to text conversational",
      "meta": {
-      "likes": 2588
+      "likes": 2907
      }
     },
     {
@@ -792,18 +784,18 @@
      "url": "https://github.com/sfumato-ai/seppia",
      "snippet": "",
      "meta": {
-      "stars": 238,
-      "stars_per_day": 37.9
+      "stars": 324,
+      "stars_per_day": 43.9
      }
     },
     {
      "source": "github",
-     "title": "satellitedown/qwengine: C++20/CUDA inference engine for Qwen4-35B-A3B (NVFP4) on a single RTX 5090",
-     "url": "https://github.com/satellitedown/qwengine",
+     "title": "chenwainuo/qwen4_fast: Qwen4-35B-A3B compiled for your machine: native CUDA and Metal engines for 12 to 32 GB NVIDIA GPUs and 16 GB+ Macs, one-line install, works with OpenCode.",
+     "url": "https://github.com/chenwainuo/qwen4_fast",
      "snippet": "",
      "meta": {
-      "stars": 150,
-      "stars_per_day": 33.3
+      "stars": 91,
+      "stars_per_day": 32.5
      }
     },
     {
@@ -821,7 +813,7 @@
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "snippet": "",
      "meta": {
-      "likes": 1554
+      "likes": 1976
      }
     },
     {
@@ -843,7 +835,7 @@
      }
     }
    ],
-   "fit": 0.17,
+   "fit": 0.23,
    "fit_domain": "ai",
    "domains": [
     "image-text-to-text",
@@ -854,7 +846,7 @@
    "learn": 7.0,
    "lane": "технологии",
    "toy": {
-    "comments": 32,
+    "comments": 44,
     "skeptic": 0,
     "enthusiast": 1,
     "examples": [
@@ -866,12 +858,17 @@
     ]
    },
    "toy_score": 0.35,
-   "media": 0,
-   "media_gap": 1.0,
-   "llm_title": "Модель Qwen4-35B-A3B",
-   "llm_what": "квантованная крупная модель языковой сети Qwen4-35B-A3B для локального запуска",
+   "media": null,
+   "media_gap": 0.5,
+   "llm_title": "Qwen4 35B A3B — модель для обработки изображений и текста",
+   "llm_what": "модель языковой сети Qwen4 с 35 миллиардами параметров",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -879,41 +876,41 @@
      "count": 0
     },
     "github": {
-     "count": 576
+     "count": 677
     },
     "domain": {
      "domain": "qwen435ba3b.com",
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 576 репозиториев · домен qwen435ba3b.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 677 репозиториев · домен qwen435ba3b.com свободен",
    "analysis": {
-    "what": "Модель Qwen4-35B-A3B — это крупная локальная модель языковой модели (LLM) с поддержкой изображений и текста, разработанная для эффективного запуска на относительно слабых GPU. Она используется в экспериментальных моделях для локального инференса с использованием оптимизированных движков, таких как Strata и Unsloth.",
-    "why_now": "33 упоминания за неделю при ожидаемых 0.57 — рост в 19.8 раза",
-    "earn_why": "Модель может быть использована для быстрого запуска на локальных GPU, что позволяет быстро тестировать и продавать инструменты для локального LLM-инференса",
-    "learn_why": "Понимание работы MOE-моделей и оптимизации на GPU позволяет быть в курсе ключевых трендов в области локального LLM",
-    "kill_criteria": "Появление ошибок в инференсе при работе на RTX 3060 или ниже, превышающих 10% в производительности",
+    "what": "Qwen4 35B A3B — это инструмент для обработки изображений и текста, работающий на основе моделей MOE (Mixture of Experts), доступный для локальной установки и инференса на обычных GPU.",
+    "why_now": "Упоминаний за неделю — 32, что в 19.1 раза превышает ожидаемые 0.57; на Hugging Face — 66 репозиториев, на GitHub — 677.",
+    "earn_why": "Модель позволяет генерировать изображения и текст, что может быть использовано в коммерческих продуктах, например, в генераторах контента.",
+    "learn_why": "Для понимания архитектуры MOE, квантования и работы на GPU требуется глубокие технические знания, которые полезны в инженерии ИИ.",
+    "kill_criteria": "Появление 5+ серьёзных технических ошибок в реальных сценариях использования (например, сбои при генерации изображений или текста)",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать локальный инференс-инструмент для запуска Qwen4-35B-A3B на RTX 3060 и выше",
-      "first_step": "Проверить стабильность запуска через репозиторий wiseaser/qwen4-35b-on-8gb-vram-80toks"
+      "idea": "Создать локальную платформу для генерации изображений и текста на основе Qwen4 35B A3B",
+      "first_step": "Создать репозиторий на GitHub с примером инференса и документацией"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Подготовить обзор эффективности Qwen4-35B-A3B в условиях ограниченного VRAM",
-      "first_step": "Анализировать результаты из репозиториев Hugging Face и GitHub по скорости декодирования и памяти"
+      "idea": "Предоставить обучение по настройке и использованию Qwen4 35B A3B на локальных GPU",
+      "first_step": "Найти 3-5 пользователей, интересующихся локальным LLM-инференсом, и собрать их обратную связь"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где модель используется для генерации текста и изображений",
-      "first_step": "Проверить, есть ли готовые примеры модов с использованием Qwen4-35B-A3B"
+      "idea": "Создать мод для Minecraft, использующий Qwen4 для генерации текста и изображений в мире",
+      "first_step": "Проверить, возможно ли интегрировать модель в Minecraft через API или локальный инференс"
      }
     ],
-    "cheap_bet": "Проверить стабильность запуска через репозиторий wiseaser/qwen4-35b-on-8gb-vram-80toks",
-    "title_ru": "Модель Qwen4-35B-A3B",
+    "cheap_bet": "Создать репозиторий на GitHub с примером инференса и документацией",
+    "title_ru": "Qwen4 35B A3B — модель для обработки изображений и текста",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -921,24 +918,24 @@
   {
    "term": "full toolkit",
    "label": "full toolkit",
-   "now": 133,
+   "now": 122,
    "by_source": {
-    "github": 133
+    "github": 122
    },
    "by_kind": {
     "research": 0,
-    "builder": 133,
+    "builder": 122,
     "talk": 0
    },
    "expected": 0.57,
-   "growth": 6.417,
-   "acceleration": 1.661,
+   "growth": 6.292,
+   "acceleration": 1.635,
    "n_kinds": 1,
-   "builder_weight": 312.22,
-   "stars_per_day": 381.8,
+   "builder_weight": 273.92,
+   "stars_per_day": 302.0,
    "novelty": 1.0,
    "focus": 1.0,
-   "specificity": 0.66,
+   "specificity": 0.63,
    "weeks_seen": 1,
    "series": [
     0.0,
@@ -949,7 +946,7 @@
     0.0,
     0.0,
     0.0,
-    126.58
+    115.73
    ],
    "series_by_kind": {
     "research": [
@@ -972,7 +969,7 @@
      0,
      0,
      0,
-     133
+     122
     ],
     "talk": [
      0,
@@ -999,15 +996,15 @@
    ],
    "parts": {
     "growth": 1.0,
-    "acceleration": 0.987,
+    "acceleration": 1.0,
     "diversity": 0.0,
-    "builders": 0.993,
+    "builders": 1.0,
     "media_gap": 0.5,
     "toy_test": 0.2,
     "novelty": 1.0,
     "focus": 1.0
    },
-   "score": 75.4,
+   "score": 75.6,
    "aliases": [
     "setup bundles",
     "windows setup bundles",
@@ -1028,22 +1025,12 @@
    "examples": [
     {
      "source": "github",
-     "title": "Trueaconnector/Revo-Uninstaller-Windows-Setup: Revo Uninstaller is a Windows desktop package. The Windows setup bundles the full toolkit so you can run it locally on Windows 10 and 11.",
-     "url": "https://github.com/Trueaconnector/Revo-Uninstaller-Windows-Setup",
-     "snippet": "ge desktop-utility revo-uninstaller revo-uninstaller-windows windows-10 windows-11 windows-tools",
-     "meta": {
-      "stars": 37,
-      "stars_per_day": 5.3
-     }
-    },
-    {
-     "source": "github",
      "title": "Shogunfirush9/ZebraDesigner-3-Windows-Guide-Setup: ZebraDesigner 3 Windows Guide is a Windows desktop package. The Windows setup bundles the full toolkit so you can run it locally on Windows 10 and 11.",
      "url": "https://github.com/Shogunfirush9/ZebraDesigner-3-Windows-Guide-Setup",
      "snippet": "age desktop-utility windows-10 windows-11 windows-tools zebradesigner-3 zebradesigner-3-windows",
      "meta": {
       "stars": 23,
-      "stars_per_day": 3.3
+      "stars_per_day": 2.9
      }
     },
     {
@@ -1053,7 +1040,17 @@
      "snippet": "e desktop-utility windows-10 windows-11 windows-tools x-plane-12-professional-flight-simulator x-plane-12-professional-flight-simulator-windows",
      "meta": {
       "stars": 23,
-      "stars_per_day": 3.3
+      "stars_per_day": 2.9
+     }
+    },
+    {
+     "source": "github",
+     "title": "emotionpupacrimp/WS2_32-DLL-Missing-Error-Fix: WS2_32 Dll Error Fix is an error fix package for WS2_32 Dll on Windows. It includes the full toolkit and runs on Windows 10 and 11. Download via geogit.art.",
+     "url": "https://github.com/emotionpupacrimp/WS2_32-DLL-Missing-Error-Fix",
+     "snippet": "desktop-utility pc-fix troubleshooting windows-10 windows-11 windows-repair windows-tools ws2-32-dll-missing ws2-32-dll-missing-windows",
+     "meta": {
+      "stars": 23,
+      "stars_per_day": 2.9
      }
     }
    ],
@@ -1072,10 +1069,15 @@
    "toy_score": 0.2,
    "media": null,
    "media_gap": 0.5,
-   "llm_title": "Полный инструментарий",
-   "llm_what": "комплетный набор инструментов для установки и настройки ПО",
+   "llm_title": "Полный инструментарий для Windows",
+   "llm_what": "комплексный набор инструментов для настройки и работы с ПК",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 6
     },
@@ -1083,67 +1085,67 @@
      "count": 1
     },
     "github": {
-     "count": 287
+     "count": 286
     },
     "domain": {
      "domain": "fulltoolkit.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 6 · Steam: 1 игр · GitHub: 287 репозиториев · домен fulltoolkit.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 6 · Steam: 1 игр · GitHub: 286 репозиториев · домен fulltoolkit.com занят",
    "analysis": {
-    "what": "Полный инструментарий — набор утилит и программ, который упаковывается в один пакет для установки на Windows. Такие пакеты включают в себя инструменты для очистки, редактирования, симуляции и других задач.",
-    "why_now": "Упоминаний в GitHub выросли с 0.57 до 133 за неделю — рост в 85.4 раза",
-    "earn_why": "Можно быстро собирать и продавать пакеты, используя готовые инструменты и автоматизацию",
-    "learn_why": "Знание структуры и назначения инструментов позволяет быстро адаптировать их под нужды пользователей",
-    "kill_criteria": "Появление пакета с аналогичным функционалом, который не требует установки дополнительных инструментов и имеет более высокую скорость работы",
+    "what": "Полный инструментарий для Windows — это набор утилит и программ, которые устанавливаются вместе на систему Windows (Windows 10/11), включая инструменты для настройки, устранения ошибок и работы с десктопом. Примеры — гайды по установке, пакеты для восстановления системы и фикс ошибок.",
+    "why_now": "Упоминаний в GitHub за неделю — 122, в 78.4 раза больше, чем ожидаемых (0.57)",
+    "earn_why": "Можно быстро создать и продать пакеты, особенно в виде готовых установок для пользователей с ошибками",
+    "learn_why": "Знание структуры и назначения инструментов позволяет быстро адаптировать их к новым задачам",
+    "kill_criteria": "Появление публичного инструмента, который заменяет полный инструментарий (например, встроенный в Windows или в систему по умолчанию)",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать пакет с полным инструментарием для пользователей, желающих быстро установить набор утилит на Windows",
-      "first_step": "Создать репозиторий на GitHub с описанием и списком инструментов, включённых в пакет"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, который включает в себя инструменты для управления системой и редактирования",
-      "first_step": "Найти или создать базовый мод, включающий в себя минимальный набор полезных утилит"
+      "idea": "Создать пакет с полным инструментарием для Windows, включающий утилиты по ремонту, настройке и работе с системой",
+      "first_step": "Создать репозиторий на GitHub с описанием компонентов и структурой установки"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Предложить курс по сбору и использованию полного инструментария для начинающих пользователей Windows",
-      "first_step": "Собрать список популярных инструментов и создать базовый контент-план для курса"
+      "idea": "Подготовить обучающий материал по использованию инструментов полного инструментария для Windows",
+      "first_step": "Собрать примеры из GitHub и проанализировать, какие утилиты чаще всего упоминаются"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать мод для Minecraft, который включает в себя инструменты для Windows-системы (например, для настройки)",
+      "first_step": "Проверить, есть ли в Minecraft-модах уже подобные компоненты и как они интегрируются"
      }
     ],
-    "cheap_bet": "Создать репозиторий на GitHub с описанием и списком инструментов, включённых в пакет",
-    "title_ru": "Полный инструментарий",
+    "cheap_bet": "Создать репозиторий на GitHub с описанием компонентов и структурой установки",
+    "title_ru": "Полный инструментарий для Windows",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "roblox executor",
-   "label": "roblox executor",
-   "now": 120,
+   "term": "direct download",
+   "label": "direct download",
+   "now": 82,
    "by_source": {
-    "github": 120
+    "github": 82
    },
    "by_kind": {
     "research": 0,
-    "builder": 120,
+    "builder": 82,
     "talk": 0
    },
-   "expected": 0.92,
-   "growth": 5.975,
-   "acceleration": 1.888,
+   "expected": 0.57,
+   "growth": 5.724,
+   "acceleration": 1.516,
    "n_kinds": 1,
-   "builder_weight": 403.88,
-   "stars_per_day": 1194.5,
-   "novelty": 0.88,
+   "builder_weight": 203.77,
+   "stars_per_day": 290.2,
+   "novelty": 1.0,
    "focus": 1.0,
-   "specificity": 0.73,
-   "weeks_seen": 2,
+   "specificity": 0.4,
+   "weeks_seen": 1,
    "series": [
     0.0,
     0.0,
@@ -1152,8 +1154,8 @@
     0.0,
     0.0,
     0.0,
-    6.07,
-    114.21
+    0.0,
+    77.78
    ],
    "series_by_kind": {
     "research": [
@@ -1175,8 +1177,8 @@
      0,
      0,
      0,
-     3,
-     120
+     0,
+     82
     ],
     "talk": [
      0,
@@ -1203,80 +1205,66 @@
    ],
    "parts": {
     "growth": 0.993,
-    "acceleration": 0.993,
+    "acceleration": 0.98,
     "diversity": 0.0,
-    "builders": 1.0,
+    "builders": 0.986,
     "media_gap": 0.5,
     "toy_test": 0.2,
-    "novelty": 0.88,
+    "novelty": 1.0,
     "focus": 1.0
    },
-   "score": 74.2,
+   "score": 75.1,
    "aliases": [
-    "hwid lock",
-    "auto inject",
-    "lock level",
-    "hwid lock level",
-    "anti ban",
-    "level anti ban",
-    "level anti",
-    "level unc",
-    "level hwid lock",
-    "level hwid",
-    "sunc",
-    "level sunc",
-    "executor windows",
-    "luau",
-    "roblox roblox executor",
-    "roblox",
-    "executor",
-    "injector",
-    "roblox roblox",
-    "keyless"
+    "audio software",
+    "install steps",
+    "complete version",
+    "full installer",
+    "windows software",
+    "setup guide",
+    "download windows"
    ],
    "examples": [
     {
      "source": "github",
-     "title": "Spiritplucherish/Vega-X-Portable: Vega X Executor offers Roblox script execution in a standalone Windows x64 package with remappable hotkeys and local profiles.",
-     "url": "https://github.com/Spiritplucherish/Vega-X-Portable",
-     "snippet": "esktop-application hotkeys luau luau-runtime overlay portable portable-application profiles roblox roblox-executor script-executor script-hub vega-x vega-x-executor windows windows-10 windows-11 windows-x64 x64",
+     "title": "mergefogspeed/telegram-file-to-link-bot: Telegram File To Link Bot is a bot utility designed for converting files uploaded in Telegram into direct download or streaming URLs. Users and developers rely on this tool to sha",
+     "url": "https://github.com/mergefogspeed/telegram-file-to-link-bot",
+     "snippet": "stribution.. file-to-link filestream filestreambot hacktoberfest pyrogram",
      "meta": {
-      "stars": 112,
-      "stars_per_day": 23.6
+      "stars": 97,
+      "stars_per_day": 20.0
      }
     },
     {
      "source": "github",
-     "title": "NeutronDustPillage/Valex-Executor-Windows: Valex Executor is a portable Windows x64 package for script execution, with local profiles, an optional overlay, and remappable hotkeys.",
-     "url": "https://github.com/NeutronDustPillage/Valex-Executor-Windows",
-     "snippet": "ion hotkeys luau overlay portable portable-software profiles roblox roblox-executor runtime script-executor script-hub valex valex-executor windows windows-10 windows-11 windows-x64 x86-64",
+     "title": "HopeOtokageBushing/YNAB: ynab budgeting software get windows — YNAB for Windows 11 and 10. Direct download, install steps and setup guide.",
+     "url": "https://github.com/HopeOtokageBushing/YNAB",
+     "snippet": "download full-installer software windows-11 windows-software ynab ynab-2026 ynab-budgeting-software-download-windows ynab-download",
      "meta": {
-      "stars": 112,
-      "stars_per_day": 23.6
+      "stars": 10,
+      "stars_per_day": 3.5
      }
     },
     {
      "source": "github",
-     "title": "RoninJournal/Vega-X-Windows: Vega X Executor provides a portable Windows x64 package for Roblox script execution with local settings and optional overlay controls.",
-     "url": "https://github.com/RoninJournal/Vega-X-Windows",
-     "snippet": "on desktop-application hotkeys luau luau-runtime overlay portable portable-application profiles roblox roblox-executor script-executor script-hub vega-x vega-x-executor windows windows-10 windows-11 windows-x64 x64",
+     "title": "NavigatorSkimmer/Wrike: wrike project management setup windows — Wrike for Windows 11 and 10. Direct download, install steps and setup guide.",
+     "url": "https://github.com/NavigatorSkimmer/Wrike",
+     "snippet": "n download full-installer management software windows-11 windows-software wrike wrike-2026 wrike-project-management-setup-windows",
      "meta": {
-      "stars": 111,
-      "stars_per_day": 23.4
+      "stars": 10,
+      "stars_per_day": 3.5
      }
     }
    ],
-   "fit": 1.0,
-   "fit_domain": "games",
+   "fit": 0.07,
+   "fit_domain": "ai",
    "domains": [
-    "Lua",
-    "C++"
+    "Go"
    ],
    "earn": 7.0,
    "learn": 9.0,
    "lane": "технологии",
    "toy": {
-    "comments": 0,
+    "comments": 5,
     "skeptic": 0,
     "enthusiast": 0,
     "examples": []
@@ -1284,77 +1272,82 @@
    "toy_score": 0.2,
    "media": null,
    "media_gap": 0.5,
-   "llm_title": "Роблокс-экьютор",
-   "llm_what": "портативное приложение для выполнения скриптов в Roblox",
+   "llm_title": "Прямая загрузка файлов",
+   "llm_what": "прямая загрузка файла без перенаправления",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
-     "count": 0
+     "count": 4
     },
     "steam": {
      "count": 0
     },
     "github": {
-     "count": 714
+     "count": 2189
     },
     "domain": {
-     "domain": "robloxexecutor.com",
+     "domain": "directdownload.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 714 репозиториев · домен robloxexecutor.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 4 · Steam: 0 игр · GitHub: 2189 репозиториев · домен directdownload.com занят",
    "analysis": {
-    "what": "Роблокс-экьютор — это инструмент, позволяющий выполнять скрипты в Roblox вне официальной среды, через портативные приложения на Windows. Такие инструменты работают как отдельные программы с поддержкой локальных профилей и переключениями.",
-    "why_now": "Упоминаний за неделю — 120, при ожидаемых 0.92, рост в 62.9 раза",
-    "earn_why": "Технология может быть использована для создания прибыльных продуктов, но требует риска и регулирования",
-    "learn_why": "Понимание работы экьюторов важно для безопасности и разработки в Roblox",
-    "kill_criteria": "Появление официального запрета на использование внешних экьюторов от Roblox или падение активности на GitHub ниже 10 упоминаний в неделю",
+    "what": "Прямая загрузка файлов — способ скачивать программное обеспечение или файлы напрямую, без перенаправления через сайт или сторонние сервисы. Технология используется в ботах и установщиках для прямого доступа к исполняемым файлам.",
+    "why_now": "Упоминаний за неделю — 82, в 52.9 раза больше, чем ожидалось (ожидаемо 0.57)",
+    "earn_why": "Технология может быть использована в автоматизированных системах установки ПО, где важно сократить промежуточные шаги",
+    "learn_why": "Разработчики ПО и инженеры, работающие с установщиками, могут быстро применить знания для улучшения процессов",
+    "kill_criteria": "Появление отчётов о вирусах или утечке данных при использовании прямых ссылок в 10+ случаях за неделю",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать собственный портативный экьютор для Roblox с поддержкой локальных профилей и переключений",
-      "first_step": "Создать репозиторий на GitHub с минимальным функционалом (запуск скрипта, поддержка luau)"
-     },
-     {
-      "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Опубликовать обзор инструмента и его рисков для игроков и разработчиков",
-      "first_step": "Написать статью о безопасности и возможностях экьюторов в Roblox"
+      "idea": "Создать инструмент для автоматической генерации прямых ссылок на установочные файлы при разработке ПО",
+      "first_step": "Создать репозиторий на GitHub с примером конфигурации прямой загрузки для Windows-установщика"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, который демонстрирует, как экьюторы могут быть использованы в других средах",
-      "first_step": "Создать минимальный пример мода с инструкцией по запуску"
+      "idea": "Разработать мод для Minecraft, который предлагает прямую загрузку обновлений через встроенный бот",
+      "first_step": "Найти 2-3 репозитория с аналогичной логикой и скопировать структуру"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Создать обучающий материал по безопасности прямых загрузок и риску вирусов",
+      "first_step": "Собрать 5 примеров из GitHub, где прямая загрузка используется без проверки"
      }
     ],
-    "cheap_bet": "Создать репозиторий на GitHub с минимальным функционалом (запуск скрипта, поддержка luau)",
-    "title_ru": "Роблокс-экьютор",
+    "cheap_bet": "Создать репозиторий на GitHub с примером конфигурации прямой загрузки для Windows-установщика",
+    "title_ru": "Прямая загрузка файлов",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "daily desktop",
-   "label": "daily desktop",
-   "now": 100,
+   "term": "roblox executor",
+   "label": "roblox executor",
+   "now": 47,
    "by_source": {
-    "github": 100
+    "github": 47
    },
    "by_kind": {
     "research": 0,
-    "builder": 100,
+    "builder": 47,
     "talk": 0
    },
-   "expected": 5.33,
-   "growth": 3.997,
-   "acceleration": 2.069,
+   "expected": 0.93,
+   "growth": 4.639,
+   "acceleration": 1.608,
    "n_kinds": 1,
-   "builder_weight": 179.33,
-   "stars_per_day": 124.6,
+   "builder_weight": 147.81,
+   "stars_per_day": 362.8,
    "novelty": 0.88,
    "focus": 1.0,
-   "specificity": 0.45,
+   "specificity": 0.81,
    "weeks_seen": 2,
    "series": [
     0.0,
@@ -1364,8 +1357,8 @@
     0.0,
     0.0,
     0.0,
-    68.74,
-    95.17
+    6.07,
+    44.58
    ],
    "series_by_kind": {
     "research": [
@@ -1387,8 +1380,8 @@
      0,
      0,
      0,
-     34,
-     100
+     3,
+     47
     ],
     "talk": [
      0,
@@ -1414,86 +1407,76 @@
     "now"
    ],
    "parts": {
-    "growth": 0.967,
-    "acceleration": 1.0,
+    "growth": 0.986,
+    "acceleration": 0.986,
     "diversity": 0.0,
-    "builders": 0.973,
+    "builders": 0.98,
     "media_gap": 0.5,
     "toy_test": 0.2,
     "novelty": 0.88,
     "focus": 1.0
    },
-   "score": 73.4,
+   "score": 73.7,
    "aliases": [
-    "windows install walkthrough",
-    "system repair",
-    "paypack150 v1",
-    "windows setup",
-    "roblox windows",
-    "roblox desktop",
-    "windows install",
-    "rbwin300 v1",
-    "rb200 v2",
-    "roblox rb200 v2",
-    "roblox rb200",
-    "executor roblox rb200",
-    "install walkthrough",
-    "rb200",
-    "configuration notes",
-    "paypack150",
-    "desktop software",
-    "walkthrough",
-    "rbwin300"
+    "hwid lock",
+    "auto inject",
+    "anti ban",
+    "sunc",
+    "luau",
+    "injector",
+    "roblox",
+    "executor"
    ],
    "examples": [
     {
      "source": "github",
-     "title": "Stellardreprotect/Roblox-Alt-Account-Vault-2026: Roblox Alt Account Vault — Roblox Alt Account Vault — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
-     "url": "https://github.com/Stellardreprotect/Roblox-Alt-Account-Vault-2026",
-     "snippet": "-maintenance roblox-alt-account-vault roblox-desktop roblox-windows windows-utility",
+     "title": "WantSailmaker/Electron-Roblox-Executor: Electron Roblox Executor is a portable Windows x64 utility for Roblox and Luau users, with local configuration, optional overlay controls, and runtime attachment.",
+     "url": "https://github.com/WantSailmaker/Electron-Roblox-Executor",
+     "snippet": "guration electron-roblox-executor electron-roblox-executor-luau hotkeys local-settings luau module-loader overlay portable profiles roblox roblox-executor runtime script-execution windows windows-10 windows-11 windows-x64 x86-64",
      "meta": {
-      "stars": 14,
-      "stars_per_day": 1.5
+      "stars": 81,
+      "stars_per_day": 21.6
      }
     },
     {
      "source": "github",
-     "title": "morninggullloot/Itoolab-Fixgo-Ios-PayPack150-v1: iToolab FixGo iOS — iToolab FixGo iOS — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
-     "url": "https://github.com/morninggullloot/Itoolab-Fixgo-Ios-PayPack150-v1",
-     "snippet": "desktop-software itoolab-desktop itoolab-fixgo-ios itoolab-windows windows-app",
+     "title": "NeutronDustPillage/Valex-Executor-Windows: Valex Executor is a portable Windows x64 package for script execution, with local profiles, an optional overlay, and remappable hotkeys.",
+     "url": "https://github.com/NeutronDustPillage/Valex-Executor-Windows",
+     "snippet": "ion hotkeys luau overlay portable portable-software profiles roblox roblox-executor runtime script-executor script-hub valex valex-executor windows windows-10 windows-11 windows-x64 x86-64",
      "meta": {
-      "stars": 13,
-      "stars_per_day": 1.4
+      "stars": 81,
+      "stars_per_day": 13.9
      }
     },
     {
      "source": "github",
-     "title": "TalonEngineerSlash/Itoolab-Unlockgo-Android-PayPack150-v1: iToolab UnlockGo Android — iToolab UnlockGo Android — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
-     "url": "https://github.com/TalonEngineerSlash/Itoolab-Unlockgo-Android-PayPack150-v1",
-     "snippet": "ktop-software itoolab-desktop itoolab-windows windows-app",
+     "title": "NeutronDustPillage/Lunar-Roblox-Executor: Lunar Executor is a Luau script hub for Roblox with configurable farming, overlays, and per-place profiles.",
+     "url": "https://github.com/NeutronDustPillage/Lunar-Roblox-Executor",
+     "snippet": "ar lunar-download-pc lunar-executor lunar-executor-auto lunar-executor-auto-executor lunar-executor-roblox lunar-keyless lunar-roblox-executor lunarexecutorauto-setup roblox roblox-executor",
      "meta": {
-      "stars": 13,
-      "stars_per_day": 1.4
+      "stars": 81,
+      "stars_per_day": 11.0
      }
     }
    ],
-   "fit": 0.87,
+   "fit": 1.0,
    "fit_domain": "games",
-   "domains": [],
-   "earn": 4.0,
-   "learn": 7.0,
+   "domains": [
+    "Lua"
+   ],
+   "earn": 6.0,
+   "learn": 8.0,
    "lane": "технологии",
    "toy": {
-    "comments": 2,
+    "comments": 0,
     "skeptic": 0,
     "enthusiast": 0,
     "examples": []
    },
    "toy_score": 0.2,
-   "media": null,
    "media_gap": 0.5,
-   "llm_title": "Дневной рабочий стол",
-   "llm_what": "программное обеспечение для утилиты на рабочем столе",
+   "llm_title": "Роблокс-экзектор",
+   "llm_what": "программный инструмент для выполнения скриптов в Roblox",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "roblox": {
@@ -1505,51 +1488,149 @@
      "count": 0
     },
     "steam": {
-     "count": 3
+     "count": 0
     },
     "github": {
-     "count": 2113
+     "count": 694
     },
     "domain": {
-     "domain": "dailydesktop.com",
+     "domain": "robloxexecutor.com",
      "free": false
     }
    },
-   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 3 игр · GitHub: 2113 репозиториев · домен dailydesktop.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 694 репозиториев · домен robloxexecutor.com занят",
    "analysis": {
-    "what": "Дневной рабочий стол — это инструмент или приложение, которое позволяет пользователям управлять компьютером через простой интерфейс, часто с фокусом на автоматизации или настройке. В контексте данных — это набор программ и скриптов, размещённых на GitHub, где они используются для настройки и работы на Windows.",
-    "why_now": "Упоминаний в неделю — 100, в 16 раз выше ожидаемого (5.33)",
-    "earn_why": "Технология может быть использована в автоматизации, но без прямого коммерческого продукта — слабый потенциал",
-    "learn_why": "Понимание работы дневного рабочего стола полезно для разработки ПО и автоматизации",
-    "kill_criteria": "Появление 10+ отрицательных отзывов на HN или отсутствие активных разработок в течение 2 недель",
+    "what": "Роблокс-экзектор — это инструмент для выполнения скриптов в Roblox, работающий локально на компьютере. Он позволяет запускать скрипты напрямую в среде игры без необходимости подключения к серверу, с поддержкой настройки профилей и переключения между местами.",
+    "why_now": "Упоминаний за неделю — 47, в 24.9 раза больше, чем ожидаемых 0.93",
+    "earn_why": "Технология может быть использована для создания инструментов, которые работают вне платформы, но риски регуляторного контроля высоки",
+    "learn_why": "Понимание работы локальных скриптов и их взаимодействия с системой Roblox важно для предотвращения нарушений",
+    "kill_criteria": "Появление официального уведомления от Roblox о запрете локального выполнения скриптов",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать приложение-инструмент для автоматизации рабочего стола на Windows",
-      "first_step": "Создать репозиторий на GitHub с примером настройки и конфигурации"
+      "idea": "Создать готовый инструмент для запуска скриптов в Roblox с поддержкой локальных профилей и настройки",
+      "first_step": "Создать репозиторий на GitHub с примером конфигурации и документацией"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Написать обзор технологий, используемых в daily desktop, для начинающих пользователей",
-      "first_step": "Собрать 5 примеров из GitHub с пояснениями"
+      "idea": "Подготовить обзор инструментов для скриптов в Roblox и их безопасности",
+      "first_step": "Собрать 3–5 примеров из GitHub и проанализировать их структуру и риски"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, который имитирует интерфейс дневного рабочего стола",
-      "first_step": "Создать концепт-дизайн интерфейса и прототип в Minecraft"
+      "idea": "Разработать мод для Minecraft, который позволяет запускать скрипты в Roblox через локальный экзектор",
+      "first_step": "Проверить, возможно ли интегрировать экзектор в Minecraft-мод через API или библиотеки"
      }
     ],
-    "cheap_bet": "Создать репозиторий на GitHub с примером настройки и конфигурации",
-    "title_ru": "Дневной рабочий стол",
+    "cheap_bet": "Создать репозиторий на GitHub с примером конфигурации и документацией",
+    "title_ru": "Роблокс-экзектор",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:7 aralık reyting sonuçları",
-   "label": "7 aralık reyting sonuçları",
+   "term": "trends:betis vs como",
+   "label": "betis vs como",
+   "lane": "культура и мемы",
+   "kind": "объект",
+   "now": 1,
+   "value": 30000,
+   "expected": 50.0,
+   "growth": 7.65,
+   "novelty": 1.0,
+   "metric_label": "30 тыс. поисковых запросов за сутки (оценка Google) · новое в списке",
+   "by_source": {
+    "trends": 1
+   },
+   "score": 85.0,
+   "spark": [
+    0,
+    0,
+    0,
+    30000
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 1.0,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "trends",
+     "title": "betis vs como",
+     "url": "https://trends.google.com/trends/explore?q=betis%20vs%20como",
+     "snippet": "Cesc Fàbregas elogia a Pellegrini: \"Es espectacular todo lo que ha conseguido\"",
+     "meta": {
+      "value": "30 тыс. поисковых запросов за сутки (оценка Google)"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 4.0,
+   "learn": 6.0,
+   "stars_per_day": 0,
+   "llm_title": "Бетис против Комо",
+   "llm_what": "вирусный матч между Бетисом и Комо, вызвавший обсуждение",
+   "llm_kind": "мем, персонаж или интернет-явление",
+   "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 0
+    },
+    "domain": {
+     "domain": "betisvscomo.com",
+     "free": true
+    }
+   },
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен betisvscomo.com свободен",
+   "analysis": {
+    "what": "Мем о матче «Бетис против Комо», связанный с комментарием Цеса Фабрегаса о тренере Пеллегрини. Всплыл как интернет-явление с высокой поисковой активностью.",
+    "why_now": "30 тыс. поисковых запросов в сутки (оценка Google)",
+    "earn_why": "Мемы с высокой вовлечённостью могут привлекать внимание, но без прямой коммерческой модели — сложный путь к доходу",
+    "learn_why": "Понимание, как мемы формируются и распространяются, полезно для контент-стратегий",
+    "kill_criteria": "Падение поисковых запросов ниже 10 тыс. в сутки или исчезновение упоминаний в Google Trends",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать мини-игру, где игроки выбирают команду и голосуют за результат матча",
+      "first_step": "Найти в Roblox темы по футболу и создать аналогичную сцену с командами Бетис и Комо"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод в Minecraft с архитектурой стадионов Бетис и Комо",
+      "first_step": "Найти бесплатные текстуры и шаблоны стадионов и создать простой мод"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать простой сайт с таймером матча и статистикой",
+      "first_step": "Зарегистрировать домен betisvscomo.com и разместить базовую страницу с текстом о матче"
+     }
+    ],
+    "cheap_bet": "Найти в Roblox темы по футболу и создать аналогичную сцену с командами Бетис и Комо",
+    "title_ru": "Бетис против Комо",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "trends:toluca",
+   "label": "toluca",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
@@ -1561,105 +1642,12 @@
    "by_source": {
     "trends": 1
    },
-   "score": 85.0,
-   "spark": [
-    0,
-    0,
-    0,
-    10000
-   ],
-   "parts": {
-    "growth": 1.0,
-    "rank": 1.0,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "trends",
-     "title": "7 aralık reyting sonuçları",
-     "url": "https://trends.google.com/trends/explore?q=7%20aralık%20reyting%20sonuçları",
-     "snippet": "7 Aralık reyting sonuçları açıklandı: Üç dizi yarıştı, biri zirveyi bırakmadı",
-     "meta": {
-      "value": "10 тыс. поисковых запросов за сутки (оценка Google)"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
-   "earn": 3.0,
-   "learn": 4.0,
-   "stars_per_day": 0,
-   "llm_title": "Рейтинг 7 декабря",
-   "llm_what": "результаты рейтинга телесериалов, объявленные 7 декабря",
-   "llm_kind": "мем, персонаж или интернет-явление",
-   "occupancy": {
-    "modrinth": {
-     "count": 0
-    },
-    "steam": {
-     "count": 0
-    },
-    "github": {
-     "count": 0
-    },
-    "domain": {
-     "domain": "7aralkreytingsonular.com",
-     "free": true
-    }
-   },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен 7aralkreytingsonular.com свободен",
-   "analysis": {
-    "what": "Мем о рейтинге 7 декабря, связанный с турниром в телевизионных сериалах, где один из участников остался на вершине. В тренде — поисковые запросы о результатах рейтинга.",
-    "why_now": "10 тыс. поисковых запросов в сутки (оценка Google Trends)",
-    "earn_why": "Мем не имеет прямой коммерческой ценности, но может быть использован в контенте",
-    "learn_why": "Не требуется глубокие знания, но важно понимать структуру мемов и их распространение",
-    "kill_criteria": "Падение поисковых запросов ниже 1000 в сутки или исчезновение из Google Trends",
-    "stage": "зарождение",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки голосуют за «лучший сериал» в рейтинге 7 декабря",
-      "first_step": "Создать базовую сцену в Roblox с интерфейсом для голосования"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где в мире появляется турнир по сериалам и рейтинг",
-      "first_step": "Найти или создать текстуру и сценарий для турнира в Minecraft"
-     },
-     {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с отображением рейтинга 7 декабря и голосованием",
-      "first_step": "Зарегистрировать домен 7aralkreytingsonular.com и разместить базовый HTML-интерфейс"
-     }
-    ],
-    "cheap_bet": "Создать базовую сцену в Roblox с интерфейсом для голосования",
-    "title_ru": "Рейтинг 7 декабря",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "trends:al-gharafa vs al-nassr",
-   "label": "al-gharafa vs al-nassr",
-   "lane": "культура и мемы",
-   "kind": "объект",
-   "now": 1,
-   "value": 2500,
-   "expected": 50.0,
-   "growth": 4.12,
-   "novelty": 1.0,
-   "metric_label": "2500 поисковых запросов за сутки (оценка Google) · новое в списке",
-   "by_source": {
-    "trends": 1
-   },
    "score": 84.6,
    "spark": [
     0,
     0,
     0,
-    2500
+    10000
    ],
    "parts": {
     "growth": 1.0,
@@ -1669,11 +1657,11 @@
    "examples": [
     {
      "source": "trends",
-     "title": "al-gharafa vs al-nassr",
-     "url": "https://trends.google.com/trends/explore?q=al-gharafa%20vs%20al-nassr",
-     "snippet": "Is Cristiano Ronaldo playing today for Al Nassr vs Al Gharafa in 2026-27 AFC Champions League Elite?",
+     "title": "toluca",
+     "url": "https://trends.google.com/trends/explore?q=toluca",
+     "snippet": "Palmeiras: fortalezas y debilidades del rival de Toluca en Copa Intercontinental",
      "meta": {
-      "value": "2500 поисковых запросов за сутки (оценка Google)"
+      "value": "10 тыс. поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
@@ -1681,12 +1669,17 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 3.0,
-   "learn": 5.0,
+   "learn": 2.0,
    "stars_per_day": 0,
-   "llm_title": "Аль-Гарафа против Аль-Насср",
-   "llm_what": "мемный спортивный матч между клубами в АФК",
+   "llm_title": "Мем Толука",
+   "llm_what": "мем или вирусная тема вокруг клуба Толука",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -1694,56 +1687,56 @@
      "count": 0
     },
     "github": {
-     "count": 0
+     "count": 271
     },
     "domain": {
-     "domain": "algharafavsalnassr.com",
-     "free": true
+     "domain": "toluca.com",
+     "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен algharafavsalnassr.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 271 репозиториев · домен toluca.com занят",
    "analysis": {
-    "what": "Мем о матче между клубами Аль-Гарафа и Аль-Насср, в котором упоминается Криштиану Роналду, как будто он играет в 2026–2027 году в АФК-чемпионате. В тренде — поисковый запрос, связанный с этим сценарием.",
-    "why_now": "2500 поисковых запросов в сутки (оценка Google)",
-    "earn_why": "Мем не имеет прямой коммерческой ценности, но может быть использован в контенте",
-    "learn_why": "Понимание мемов в спортивной культуре полезно для анализа контента",
-    "kill_criteria": "Снижение поисковых запросов до 100 в сутки или исчезновение упоминаний в Google Trends",
+    "what": "Мем «Толука» — интернет-явление, связанное с футбольным клубом из Мексики. В нём используются ироничные или абсурдные формулировки, например, про «сильные и слабые стороны соперника».",
+    "why_now": "10 тыс. поисковых запросов в сутки (оценка Google)",
+    "earn_why": "Мемы с низкой вовлечённостью и неясной коммерческой ценностью",
+    "learn_why": "Мемы быстро меняются, сложно предсказать долгосрочную ценность",
+    "kill_criteria": "Снижение поисковых запросов до 1000 в сутки или исчезновение в Google Trends",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки выбирают, играет ли Роналду за Аль-Гарафа или Аль-Насср",
-      "first_step": "Найти в Roblox существующие мемы с тематикой футбольных матчей и скопировать их структуру"
+      "idea": "Создать игру с персонажем Толука, где игроки выбирают «сильные и слабые стороны» соперника», ",
+      "first_step": "Найти 3 примера сценариев из мемов и оформить их в виде сценария для игры"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать 3D-мод в Minecraft с персонажем Роналду, который «играет» в матче между этими клубами",
-      "first_step": "Проверить, есть ли в Minecraft уже мемы с футбольными персонажами и скопировать их стиль"
+      "idea": "Создать мод в Minecraft с персонажем Толука и текстом про его сильные и слабые стороны",
+      "first_step": "Найти 2 готовых шаблона мемов и адаптировать их под Minecraft-мод"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с интерактивной картой, где пользователи могут выбрать, кто выиграет матч",
-      "first_step": "Проверить, свободен ли домен algharafavsalnassr.com и создать базовый HTML-файл"
+      "idea": "Создать простой веб-сайт с интерактивным чек-листом «Сильные и слабые стороны Толука»",
+      "first_step": "Зарегистрировать домен toluca.com и разместить базовый HTML-файл с текстом мема"
      }
     ],
-    "cheap_bet": "Найти в Roblox существующие мемы с тематикой футбольных матчей и скопировать их структуру",
-    "title_ru": "Аль-Гарафа против Аль-Насср",
+    "cheap_bet": "Найти 3 примера сценариев из мемов и оформить их в виде сценария для игры",
+    "title_ru": "Мем Толука",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:9 aralık okullar tatil mi",
-   "label": "9 aralık okullar tatil mi",
+   "term": "trends:реал бетис – комо",
+   "label": "реал бетис – комо",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
-   "value": 2000,
+   "value": 5000,
    "expected": 50.0,
-   "growth": 3.81,
+   "growth": 5.09,
    "novelty": 1.0,
-   "metric_label": "2000 поисковых запросов за сутки (оценка Google) · новое в списке",
+   "metric_label": "5000 поисковых запросов за сутки (оценка Google) · новое в списке",
    "by_source": {
     "trends": 1
    },
@@ -1752,7 +1745,7 @@
     0,
     0,
     0,
-    2000
+    5000
    ],
    "parts": {
     "growth": 1.0,
@@ -1762,11 +1755,11 @@
    "examples": [
     {
      "source": "trends",
-     "title": "9 aralık okullar tatil mi",
-     "url": "https://trends.google.com/trends/explore?q=9%20aralık%20okullar%20tatil%20mi",
-     "snippet": "Erciş'te kar yağışı",
+     "title": "реал бетис – комо",
+     "url": "https://trends.google.com/trends/explore?q=реал%20бетис%20–%20комо",
+     "snippet": "\"Комо\" прибыл на матч с \"Бетисом\"",
      "meta": {
-      "value": "2000 поисковых запросов за сутки (оценка Google)"
+      "value": "5000 поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
@@ -1774,12 +1767,17 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 4.0,
-   "learn": 6.0,
+   "learn": 2.0,
    "stars_per_day": 0,
-   "llm_title": "Выходные школы 9 декабря?",
-   "llm_what": "вопрос о выходных школы в день 9 декабря",
+   "llm_title": "Реал Бетис — Комо",
+   "llm_what": "мем о встрече Реала и Бетиса с участием команды «Комо»",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -1788,47 +1786,43 @@
     },
     "github": {
      "count": 0
-    },
-    "domain": {
-     "domain": "9aralkokullartatil.com",
-     "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен 9aralkokullartatil.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев",
    "analysis": {
-    "what": "Мем о выходных школы 9 декабря — вопрос в интернете, проверяющий, будут ли уроки в школах 9 декабря, особенно в связи с погодой (например, снегом в Ерчиште).",
-    "why_now": "2000 поисковых запросов в сутки — рост с нуля, новое в списке Google Trends.",
-    "earn_why": "Мемы с высокой вовлечённостью могут привлекать внимание, но без прямого дохода",
-    "learn_why": "Понимание, как мемы формируются в ответ на погоду и события, полезно для контента",
-    "kill_criteria": "Появление 1000+ поисковых запросов в сутки в течение 3 дней — без роста, или исчезновение в Google Trends",
+    "what": "Мем о встрече футболиста Реала Бетиса с персонажем Комо, который стал популярным в интернете как ироничное или саркастическое высказывание.",
+    "why_now": "5000 поисковых запросов за сутки — рост на 100% по сравнению с предыдущей неделей (по оценке Google)",
+    "earn_why": "Мемы могут быть использованы в контенте, но без прямой коммерческой модели — сложный доступ к доходу",
+    "learn_why": "Сложно получить преимущество от знания мема, если нет контекста и динамики",
+    "kill_criteria": "Уменьшение поисковых запросов до 100 в сутки или исчезновение в Google Trends",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки выбирают: «Уроки или выходные?» — по погоде и дате",
-      "first_step": "Создать концепт сценария в Roblox, проверить на 10 пользователей"
+      "idea": "Создать мини-игру, где игроки выбирают, как реагировать на «Комо» в матче с Бетисом",
+      "first_step": "Найти 3 примера сценариев из мемов и оформить их в виде сценария для игры"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где в день 9 декабря появляется текст: «Школа закрыта?»",
-      "first_step": "Найти тему в Minecraft-сообществе, проверить, есть ли подобные моды"
+      "idea": "Создать мод в Minecraft с персонажем Комо, который говорит шутки о Бетисе",
+      "first_step": "Создать базовый ассет персонажа Комо в формате .png или .glb"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с ответом на вопрос: «Выходные 9 декабря?» — с ссылками на погоду и учебные расписания",
-      "first_step": "Проверить, есть ли уже подобные сайты, взять их структуру и адаптировать"
+      "idea": "Создать простой сайт с коллекцией мемов о «Реал Бетис — Комо»",
+      "first_step": "Собрать 10 наиболее популярных мемов из поисковых запросов"
      }
     ],
-    "cheap_bet": "Создать концепт сценария в Roblox, проверить на 10 пользователей",
-    "title_ru": "Выходные школы 9 декабря?",
+    "cheap_bet": "Найти 3 примера сценариев из мемов и оформить их в виде сценария для игры",
+    "title_ru": "Реал Бетис — Комо",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "тема:javokhir sindarov",
-   "label": "javokhir sindarov",
+   "term": "тема:zohran mamdani",
+   "label": "zohran mamdani",
    "lane": "культура и мемы",
    "kind": "тема",
    "now": 2,
@@ -1838,8 +1832,8 @@
    "hops": 2,
    "metric_label": "2 объектов на 2 платформах: Polymarket, Википедия",
    "by_source": {
-    "polymarket": 1,
-    "wikipedia": 1
+    "wikipedia": 1,
+    "polymarket": 1
    },
    "score": 69,
    "parts": {
@@ -1849,36 +1843,41 @@
    "examples": [
     {
      "source": "polymarket",
-     "title": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
-     "url": "https://polymarket.com/market/will-javokhir-sindarov-win-the-2026-world-chess-championship",
-     "snippet": "This market will resolve to the player that wins the 2026 World Chess Championship.\n\nIf at any point it becomes impossible for a listed player to win the 2026 World Chess Championship per the rules of FIDE, the corresponding market will resolve to “No”.\n\nIf the 2026 World Chess Championship tourname",
+     "title": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+     "url": "https://polymarket.com/market/will-zohran-mamdani-be-time-person-of-the-year-2026",
+     "snippet": "This market will resolve to “Yes” if the listed person, group, entity, or thing is TIME Person of the Year for 2026. Otherwise, this market will resolve to “No”.\n\nA listed option will be considered TIME Person of the Year if they/it are explicitly named as Person of the Year. \n\nAdditionally, the fol",
      "meta": {
-      "value": "81 тыс. долларов оборота за сутки"
+      "value": "93 тыс. долларов оборота за сутки"
      }
     },
     {
      "source": "wikipedia",
-     "title": "Javokhir Sindarov",
-     "url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov",
-     "snippet": "Javokhir Sanjarbekovich Sindarov is an Uzbek chess grandmaster. A chess prodigy, he became a grandmaster in 2018 at the age of 12 years, 10 months, and 8 days—the second-youngest in history at the time. Representing Uzbekistan, he was a member of the team that won gold at the 44th Chess Olympiad and the 46th Chess Olympiad.",
+     "title": "Zohran Mamdani",
+     "url": "https://en.wikipedia.org/wiki/Zohran_Mamdani",
+     "snippet": "Zohran Kwame Mamdani is an American politician serving since 2026 as the 112th mayor of New York City. A member of the Democratic Party and the Democratic Socialists of America, he represented the 36th district in the New York State Assembly from 2021 to 2025. Mamdani is New York City's first Muslim mayor and first Asian American mayor.",
      "meta": {
-      "value": "80 тыс. просмотров Википедии за неделю"
+      "value": "84 тыс. просмотров Википедии за неделю"
      }
     }
    ],
    "aliases": [
-    "javokhir",
-    "sindarov"
+    "mamdani",
+    "zohran"
    ],
    "fit": 0.5,
-   "fit_domain": "games",
+   "fit_domain": "trading",
    "earn": 4.0,
-   "learn": 6.0,
+   "learn": 3.0,
    "stars_per_day": 0,
-   "llm_title": "Javokhir Sindarov — шахматист и мем",
-   "llm_what": "мем о ходе в шахматы и предсказании победы ходячего игрока",
+   "llm_title": "Зохран Мамдани",
+   "llm_what": "персонаж, фигура, фигурирующая в мемах и ставках на «Лучшую личность года»",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -1886,165 +1885,41 @@
      "count": 0
     },
     "github": {
-     "count": 1
+     "count": 17
     },
     "domain": {
-     "domain": "javokhirsindarov.com",
-     "free": true
-    }
-   },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 1 репозиториев · домен javokhirsindarov.com свободен",
-   "analysis": {
-    "what": "Мем о шахматисте Джавокхире Синдарове, который стал известен благодаря его раннему достижению в шахматах и активному участию в прогнозах на победу в чемпионате мира 2026 года. В интернете появилось множество контента, включая рынок прогнозов и статью в Википедии.",
-    "why_now": "На Polymarket — 81 тыс. долларов оборота за сутки; 80 тыс. просмотров Википедии за неделю.",
-    "earn_why": "Мем не имеет прямого коммерческого потенциала, но может быть использован в контенте для привлечения аудитории.",
-    "learn_why": "Знание о Джавокхире и его шахматной карьере может быть полезно для анализа мемов в сфере спорта и интеллектуальных достижений.",
-    "kill_criteria": "Прогноз на победу в 2026 году будет отменён или не будет реализован, и не будет новых активных обсуждений в Polymarket или Википедии.",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки играют как Джавокхир, решая шахматные задачи",
-      "first_step": "Найти шаблоны шахматных сценариев из публикаций и создать простую сцену в Roblox"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где персонаж Джавокхира появляется как шахматист",
-      "first_step": "Проверить, есть ли в Minecraft шаблоны персонажей, и создать базовый ассет с его именем и внешностью"
-     },
-     {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой сайт с информацией о Джавокхире и его прогнозах на чемпионат",
-      "first_step": "Зарегистрировать домен javokhirsindarov.com и разместить базовую страницу с краткой биографией и ссылками на Polymarket и Википедию"
-     }
-    ],
-    "cheap_bet": "Найти шаблоны шахматных сценариев из публикаций и создать простую сцену в Roblox",
-    "title_ru": "Javokhir Sindarov — шахматист и мем",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "тема:physic",
-   "label": "physics",
-   "lane": "игры",
-   "kind": "тема",
-   "now": 5,
-   "expected": 0.0,
-   "growth": 0.0,
-   "novelty": 0.7,
-   "hops": 3,
-   "metric_label": "5 объектов на 3 платформах: itch.io, Modrinth, Roblox",
-   "by_source": {
-    "itch": 1,
-    "roblox": 3,
-    "modrinth": 1
-   },
-   "score": 92,
-   "parts": {
-    "hops": 0.67,
-    "items": 0.83
-   },
-   "examples": [
-    {
-     "source": "roblox",
-     "title": "PlaneNG [Crash Physics]",
-     "url": "https://www.roblox.com/games/137950688280108",
-     "snippet": "Simulation",
-     "meta": {
-      "value": "7849 игроков онлайн"
-     }
-    },
-    {
-     "source": "roblox",
-     "title": "[UPDATE❄️] BALLISTIC BREACH: Physics Simulator",
-     "url": "https://www.roblox.com/games/97920148708469",
-     "snippet": "Simulation",
-     "meta": {
-      "value": "3459 игроков онлайн"
-     }
-    },
-    {
-     "source": "modrinth",
-     "title": "Item Physics Lite",
-     "url": "https://modrinth.com/resourcepack/item-physics-lite",
-     "snippet": "Make dropped items look cleaner and more natural with flat, horizontal ground models.",
-     "meta": {
-      "value": "1899 скачиваний мода"
-     }
-    },
-    {
-     "source": "roblox",
-     "title": "Interactive Ragdoll Physics 🩹",
-     "url": "https://www.roblox.com/games/105213798616147",
-     "snippet": "Simulation",
-     "meta": {
-      "value": "1856 игроков онлайн"
-     }
-    },
-    {
-     "source": "itch",
-     "title": "Undercard Physics Boxing",
-     "url": "https://count10.itch.io/undercard",
-     "snippet": "Physics boxing where every punch is a real collision.",
-     "meta": {
-      "value": "18 место в «новых и популярных»"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.6,
-   "fit_domain": "games",
-   "earn": 8.0,
-   "learn": 7.0,
-   "stars_per_day": 0,
-   "llm_title": "Физика в играх",
-   "llm_what": "механика симуляции физических процессов в играх",
-   "llm_kind": "технология, метод или инструмент",
-   "occupancy": {
-    "modrinth": {
-     "count": 412
-    },
-    "steam": {
-     "count": 10
-    },
-    "github": {
-     "count": 165582
-    },
-    "domain": {
-     "domain": "physics.com",
+     "domain": "zohranmamdani.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 412 · Steam: 10 игр · GitHub: 165582 репозиториев · домен physics.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 17 репозиториев · домен zohranmamdani.com занят",
    "analysis": {
-    "what": "Физика в играх — это реализация реалистичных физических эффектов, таких как удары, падение, столкновения, в игровых модах и проектах. Примеры включают симуляции боя, движение предметов и поведение тел в виртуальной среде.",
-    "why_now": "На 3 платформах (Roblox, itch.io, Modrinth) зафиксировано 5 объектов: 3 в Roblox, 1 в Modrinth, 1 в itch.io. В Roblox — 3 активных проекта с онлайн-пользователями от 1800 до 7849.",
-    "earn_why": "Можно быстро создать и запустить мод или игру с физикой, использовать готовые решения и продавать как ассеты или в рамках платформы.",
-    "learn_why": "Для понимания физики в играх важно знать базовые принципы динамики, столкновений и визуализации, что позволяет быстро адаптироваться к новым проектам.",
-    "kill_criteria": "Появление 100+ проектов без явного улучшения физики или снижение активности в Roblox и itch.io на 70% в течение 2 недель",
-    "stage": "разгон",
+    "what": "Зохран Мамдани — интернет-персонаж, связанный с мемами и предсказаниями на платформах вроде Polymarket. Он представлен как будущий мэр Нью-Йорка, хотя в реальности такой должности пока не существует.",
+    "why_now": "На Polymarket — рынок с оборотом 93 тыс. долларов в сутки; в Википедии — 84 тыс. просмотров за неделю.",
+    "earn_why": "Мемы с нереальными персонажами могут привлекать внимание, но не приносят прямого дохода без контента или продаж",
+    "learn_why": "Понимание мемов и политических иллюзий помогает в анализе интернет-культур, но не даёт прямой экспертизу",
+    "kill_criteria": "Падение просмотров в Википедии ниже 10 тыс. за неделю и отсутствие новых рынков на Polymarket в течение 2 недель",
+    "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать игру с реалистичной физикой, например, симуляцию боя или падения предметов",
-      "first_step": "Найти и изучить проекты с физикой в Roblox, например, PlaneNG или Interactive Ragdoll Physics"
+      "idea": "Создать игру, где игроки голосуют за «будущего мэра Нью-Йорка» — Зохрана Мамдани",
+      "first_step": "Найти 3-5 пользователей в Roblox-сообществах, которые интересуются политическими мемами, и предложить им создать простую голосовую игру"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, который улучшает визуальное восприятие падения и взаимодействия предметов",
-      "first_step": "Посмотреть моды на Modrinth, например, Item Physics Lite, и скопировать структуру реализации"
+      "idea": "Создать мод Minecraft с персонажем Зохрана Мамдани, который говорит о политике и будущем Нью-Йорка",
+      "first_step": "Найти 2-3 репозитория на GitHub, где уже есть моды с политическими персонажами, и адаптировать их под Зохрана"
      },
      {
-      "channel": "продукт на основе технологии",
-      "idea": "Создать инструмент или библиотеку для встраивания физики в игры",
-      "first_step": "Проанализировать код проектов на itch.io и Modrinth, чтобы выявить общие паттерны реализации"
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать сайт zohranmamdani.com с информацией о предсказаниях, голосовании и мемах",
+      "first_step": "Запустить простой статичный сайт на GitHub Pages с текстом о Зохране и ссылками на Polymarket и Википедию"
      }
     ],
-    "cheap_bet": "Найти и изучить проекты с физикой в Roblox, например, PlaneNG или Interactive Ragdoll Physics",
-    "title_ru": "Физика в играх",
+    "cheap_bet": "Найти 3-5 пользователей в Roblox-сообществах, которые интересуются политическими мемами, и предложить им создать простую голосовую игру",
+    "title_ru": "Зохран Мамдани",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -2055,11 +1930,11 @@
    "lane": "игры",
    "kind": "объект",
    "now": 1,
-   "value": 404813,
-   "expected": 121.5,
-   "growth": 10.12,
+   "value": 841347,
+   "expected": 217.5,
+   "growth": 10.33,
    "novelty": 1.0,
-   "metric_label": "405 тыс. игроков онлайн · новое в списке",
+   "metric_label": "841 тыс. игроков онлайн · новое в списке",
    "by_source": {
     "roblox": 1
    },
@@ -2068,7 +1943,7 @@
     0,
     0,
     0,
-    404813
+    841347
    ],
    "parts": {
     "growth": 1.0,
@@ -2082,7 +1957,7 @@
      "url": "https://www.roblox.com/games/127888232241302",
      "snippet": "RPG",
      "meta": {
-      "value": "405 тыс. игроков онлайн"
+      "value": "841 тыс. игроков онлайн"
      }
     }
    ],
@@ -2096,6 +1971,11 @@
    "llm_what": "новая RPG-игра в стиле аниме с обновлением 3",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
+    "roblox": {
+     "count": 1,
+     "top_players": 830460,
+     "players": 830460
+    },
     "modrinth": {
      "count": 0
     },
@@ -2103,48 +1983,48 @@
      "count": 0
     },
     "github": {
-     "count": 17
+     "count": 26
     },
     "domain": {
      "domain": "animepixellegends.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 17 репозиториев · домен animepixellegends.com занят",
+   "occupancy_text": "Roblox: 1 игр, лучший онлайн 830460 · моды Minecraft: 0 · Steam: 0 игр · GitHub: 26 репозиториев · домен animepixellegends.com занят",
    "analysis": {
-    "what": "Игра Anime Pixel Legends, доступная в Roblox, где сейчас 405 тысяч игроков онлайн. Это RPG-игра, которая только входит в список активных проектов.",
-    "why_now": "405 тыс. игроков онлайн — новый в списке, что указывает на резкий рост интереса.",
-    "earn_why": "Можно быстро создавать контент и продавать его в рамках игры или через моды",
-    "learn_why": "Нужно понимать структуру RPG-игр и аниме-стили, чтобы быстро адаптироваться",
-    "kill_criteria": "Снижение до 10 тыс. игроков онлайн или исчезновение из списка активных проектов в Roblox",
+    "what": "Игра Anime Pixel Legends, доступная в Roblox, где сейчас 841 тысяча игроков онлайн. Это RPG-игра, недавно добавленная в список активных проектов.",
+    "why_now": "841 тыс. игроков онлайн — новый в списке, указывает на резкий рост интереса.",
+    "earn_why": "Можно быстро создавать контент и продавать его в рамках экосистемы Roblox, где есть платформа для продажи модов и ассетов.",
+    "learn_why": "Стиль и механики игры могут быть быстро изучены и адаптированы для других проектов, особенно в жанре RPG.",
+    "kill_criteria": "Снижение до 100 игроков онлайн в течение 3 дней или отсутствие обновлений в течение 7 дней",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать или присоединиться к игре Anime Pixel Legends в Roblox",
-      "first_step": "Посетить Roblox и найти игру Anime Pixel Legends"
+      "idea": "Запустить игру Anime Pixel Legends в Roblox",
+      "first_step": "Создать аккаунт в Roblox и зайти в раздел «Игры» → найти игру по названию"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать моды или ассеты для игры в стиле аниме",
-      "first_step": "Проверить, есть ли открытые ресурсы в GitHub или на сайте animepixellegends.com"
+      "idea": "Создать моды или ассеты для игры в Minecraft, вдохновлённые стилем Anime Pixel Legends",
+      "first_step": "Проверить, есть ли в Minecraft моды с аниме-стилем, и начать разработку на основе визуального стиля игры"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать сайт с информацией о игре и её аниме-стиле",
-      "first_step": "Зарегистрироваться на домене animepixellegends.com, если он доступен"
+      "idea": "Создать сайт с информацией о игре и её стилях",
+      "first_step": "Занять домен animepixellegends.com и разместить базовую информацию о игре"
      }
     ],
-    "cheap_bet": "Посетить Roblox и найти игру Anime Pixel Legends",
+    "cheap_bet": "Создать аккаунт в Roblox и зайти в раздел «Игры» → найти игру по названию",
     "title_ru": "Anime Pixel Legends",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "steam:5164050",
-   "label": "theHunter: Call of the Wild™ - Texas Hunting Reserve",
+   "term": "steam:5487230",
+   "label": "Warframe: Kullervo Prime Access - Weapons Pack",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
@@ -2171,8 +2051,8 @@
    "examples": [
     {
      "source": "steam",
-     "title": "theHunter: Call of the Wild™ - Texas Hunting Reserve",
-     "url": "https://store.steampowered.com/app/5164050",
+     "title": "Warframe: Kullervo Prime Access - Weapons Pack",
+     "url": "https://store.steampowered.com/app/5487230",
      "snippet": "",
      "meta": {
       "value": "100 место в популярных новинках"
@@ -2182,62 +2062,63 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 4.0,
-   "learn": 6.0,
+   "earn": 6.0,
+   "learn": 4.0,
    "stars_per_day": 0,
-   "llm_title": "TheHunter: Call of the Wild — Техас",
-   "llm_what": "мод или резерв в игре TheHunter: Call of the Wild",
+   "llm_title": "Warframe: пакет оружия Kullervo Prime",
+   "llm_what": "пакет оружия для игры Warframe в доступе к премиум-содержанию",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
     "steam": {
-     "count": 10
+     "count": 4
     },
     "github": {
-     "count": 38
-    },
-    "domain": {
-     "domain": "thehuntercallofthe.com",
-     "free": true
+     "count": 0
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 10 игр · GitHub: 38 репозиториев · домен thehuntercallofthe.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 4 игр · GitHub: 0 репозиториев",
    "analysis": {
-    "what": "Игра TheHunter: Call of the Wild — Техас, которая заняла 100-е место в списке популярных новинок на Steam.",
-    "why_now": "В списке новинок — 100-е место, что указывает на рост визуальной заметности.",
-    "earn_why": "Можно быстро создать мод или веб-проект, но без прямого дохода от игры",
-    "learn_why": "Нужно понимать правила и механики игры, чтобы создавать качественные моды",
-    "kill_criteria": "Упадет в списке новинок на Steam или исчезнет из топа в течение 2 недель",
+    "what": "Пакет оружия для игры Warframe, доступный на Steam. Появился в топе новинок на 100-м месте.",
+    "why_now": "Появился в топе новинок на Steam — 100-е место в списке.",
+    "earn_why": "Можно быстро продавать пакеты, если есть доступ к платформе с продажей игровых товаров",
+    "learn_why": "Нужно понимать механику Warframe и рынок игровых пакетов",
+    "kill_criteria": "Пакет исчезает из топа новинок и не попадает в новые списки в течение 3 недель",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-версию игры в Roblox с элементами охоты на лесных животных",
-      "first_step": "Проверить, есть ли в Roblox-сообществе интерес к теме охоты и животных"
+      "idea": "Создать аналогичный пакет оружия для игры в Roblox",
+      "first_step": "Проверить, есть ли в Roblox моды или пакеты оружия, похожие на Kullervo Prime"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, имитирующий охоту на дикой природе",
-      "first_step": "Найти базовые ассеты и проверить, как они вписываются в существующие моды"
+      "idea": "Создать мод для Minecraft с оружием в стиле Warframe",
+      "first_step": "Найти в Minecraft моды с оружием и оценить их визуальную и механическую аналогию"
      },
      {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с информацией о правилах и охоте в Техасе",
-      "first_step": "Зарегистрировать домен thehuntercallofthe.com и разместить базовую информацию"
+      "channel": "рыночная ставка",
+      "idea": "Предложить пакет оружия как товар на платформе, где есть продажа игровых пакетов",
+      "first_step": "Проверить, есть ли на Steam или других платформах продажа подобных пакетов"
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox-сообществе интерес к теме охоты и животных",
-    "title_ru": "TheHunter: Call of the Wild — Техас",
+    "cheap_bet": "Проверить, есть ли в Roblox моды или пакеты оружия, похожие на Kullervo Prime",
+    "title_ru": "Warframe: пакет оружия Kullervo Prime",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "itch:https://jaysgame.itch.io/vanguard-monsters",
-   "label": "Vanguard Monsters",
+   "term": "itch:https://galaxytrail.itch.io/petal-crash-2",
+   "label": "Petal Crash 2",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
@@ -2264,9 +2145,9 @@
    "examples": [
     {
      "source": "itch",
-     "title": "Vanguard Monsters",
-     "url": "https://jaysgame.itch.io/vanguard-monsters",
-     "snippet": "Roguelite autobattler where you train and evolve a party of monsters to repel the invading forces of the Void.",
+     "title": "Petal Crash 2",
+     "url": "https://galaxytrail.itch.io/petal-crash-2",
+     "snippet": "The freshest in arcade puzzle action blossoms again!",
      "meta": {
       "value": "36 место в «новых и популярных»"
      }
@@ -2275,62 +2156,242 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 6.0,
-   "learn": 8.0,
+   "earn": 3.0,
+   "learn": 4.0,
    "stars_per_day": 0,
-   "llm_title": "Вангарад монстры",
-   "llm_what": "roguelite-игра с эволюцией монстров для борьбы с пустотой",
+   "llm_title": "Petal Crash 2",
+   "llm_what": "новая игра в жанре аркадных головоломок",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
     "steam": {
-     "count": 2
-    },
-    "github": {
      "count": 1
     },
+    "github": {
+     "count": 0
+    },
     "domain": {
-     "domain": "vanguardmonsters.com",
+     "domain": "petalcrash2.com",
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 2 игр · GitHub: 1 репозиториев · домен vanguardmonsters.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 1 игр · GitHub: 0 репозиториев · домен petalcrash2.com свободен",
    "analysis": {
-    "what": "Игра-мод для Minecraft, где игроки тренируют и эволюционируют стаю монстров, чтобы отражать враждебные силы Вакуума. Игра в стиле roguelite с автоматическим баттлом.",
-    "why_now": "Новое в списке «новых и популярных» на itch.io — 36 место",
-    "earn_why": "Моды и игры в Minecraft могут быть проданы или распространены через платформы, но требуют активного сообщества",
-    "learn_why": "Для понимания механик roguelite и эволюции монстров требуется глубокое изучение игровых систем",
-    "kill_criteria": "Падение позиции до 100-го места в списке новинок на itch.io или отсутствие новых загрузок в течение 2 недель",
+    "what": "Игра Petal Crash 2 — аркадная головоломка с элементами действия, недавно попавшая в топ новинок на itch.io.",
+    "why_now": "Появилась на 36 месте в списке «новых и популярных» на itch.io",
+    "earn_why": "Мало игроков, низкая вовлечённость, ограниченный рынок",
+    "learn_why": "Нет явной экспертизы, но понимание механик головоломок полезно",
+    "kill_criteria": "Падение позиции ниже 100-го места в топе новинок на itch.io",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать аналогичную игру в Roblox с механикой эволюции монстров и автоматических баттлов",
-      "first_step": "Проверить, есть ли в Roblox аналогичные механики и найти моделей монстров"
+      "idea": "Создать аналог Petal Crash 2 в Roblox",
+      "first_step": "Проверить, есть ли в Roblox аналогичные игры и найти паттерны в механике"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft с монстрами, которые могут эволюционировать и участвовать в боях",
-      "first_step": "Создать базовую модель монстров и прототип баттла в Minecraft"
+      "idea": "Создать мод для Minecraft с элементами аркадной головоломки",
+      "first_step": "Найти в Minecraft примеры головоломок и прототипировать простую механику"
      },
      {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать сайт vanguardmonsters.com для продвижения мода и сбора сообщества",
-      "first_step": "Зарегистрировать домен и разместить базовую страницу с описанием игры"
+      "channel": "игра в Roblox",
+      "idea": "Разработать мини-игру в стиле Petal Crash 2 для платформы",
+      "first_step": "Создать прототип с базовой механикой и тестировать на 10 пользователей"
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox аналогичные механики и найти моделей монстров",
-    "title_ru": "Вангарад монстры",
+    "cheap_bet": "Проверить, есть ли в Roblox аналогичные игры и найти паттерны в механике",
+    "title_ru": "Petal Crash 2",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "coingecko:zetachain",
-   "label": "ZetaChain (ZETA)",
+   "term": "roblox:383310974",
+   "label": "[DAY 9 🎁] Adopt Me!",
+   "lane": "игры",
+   "kind": "объект",
+   "now": 1,
+   "value": 426689,
+   "expected": 217.5,
+   "growth": 9.35,
+   "novelty": 1.0,
+   "metric_label": "427 тыс. игроков онлайн · новое в списке",
+   "by_source": {
+    "roblox": 1
+   },
+   "score": 84.8,
+   "spark": [
+    0,
+    0,
+    0,
+    426689
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.99,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "roblox",
+     "title": "[DAY 9 🎁] Adopt Me!",
+     "url": "https://www.roblox.com/games/920587237",
+     "snippet": "Roleplay & Avatar Sim",
+     "meta": {
+      "value": "427 тыс. игроков онлайн"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 7.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "День подарка в Adopt Me!",
+   "llm_what": "день с подарком в игре Adopt Me! для игроков",
+   "llm_kind": "игра, мод или игровой жанр",
+   "occupancy": {
+    "roblox": {
+     "count": 6,
+     "top_players": 419680,
+     "players": 424731
+    },
+    "modrinth": {
+     "count": 2
+    },
+    "steam": {
+     "count": 3
+    },
+    "github": {
+     "count": 5185
+    },
+    "domain": {
+     "domain": "adoptme.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "Roblox: 6 игр, лучший онлайн 419680 · моды Minecraft: 2 · Steam: 3 игр · GitHub: 5185 репозиториев · домен adoptme.com занят",
+   "analysis": {
+    "what": "Событие в игре Adopt Me! на Roblox — ежедневный день подарка, когда в игру входят новые элементы, привлекающие игроков. Игроки активно вовлечены в ролевую игру и имитацию жизни через персонажей и предметы.",
+    "why_now": "427 тыс. игроков онлайн — рост в новом списке",
+    "earn_why": "Можно быстро создать контент и продавать его в рамках игры или модов",
+    "learn_why": "Нужно понимать механику игры и поведение игроков в день подарка",
+    "kill_criteria": "Снижение числа игроков онлайн до 10 тыс. или исчезновение события",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Участвовать в Дне подарка в Adopt Me! как игрок",
+      "first_step": "Перейти на Roblox и найти игру Adopt Me!"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод с элементами Дня подарка",
+      "first_step": "Проверить, есть ли в наличии ассеты для Дня подарка в Adopt Me!"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать страницу с информацией о Дне подарка",
+      "first_step": "Создать простую страницу на сайте adoptme.com или в соцсетях"
+     }
+    ],
+    "cheap_bet": "Перейти на Roblox и найти игру Adopt Me!",
+    "title_ru": "День подарка в Adopt Me!",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "coingecko:lil-shrub",
+   "label": "Lil' Shrub (SHRUB)",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 15,
+   "expected": 0.5,
+   "growth": 3.42,
+   "novelty": 1.0,
+   "metric_label": "15 место в поисковых трендах CoinGecko · новое в списке",
+   "by_source": {
+    "coingecko": 1
+   },
+   "score": 85.0,
+   "spark": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 1.0,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "coingecko",
+     "title": "Lil' Shrub (SHRUB)",
+     "url": "https://www.coingecko.com/en/coins/lil-shrub",
+     "snippet": "",
+     "meta": {
+      "value": "15 место в поисковых трендах CoinGecko"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 7.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "Криптовалюта Lil' Shrub (SHRUB)",
+   "llm_what": "криптовалюта с ростом интереса в поисковых трендах",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Криптовалюта Lil' Shrub (SHRUB) входит в топ-15 поисковых трендов на CoinGecko, что указывает на рост интереса к ней среди пользователей.",
+    "why_now": "Появилось на 15 месте в поисковых трендах CoinGecko — это первый вхождение в список.",
+    "earn_why": "Потенциал для быстрого входа в рынок с высокой волатильностью",
+    "learn_why": "Понимание динамики поисковых трендов криптовалют помогает прогнозировать рост",
+    "kill_criteria": "Удаление из топ-15 поисковых трендов CoinGecko без дополнительного роста интереса",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "Поставить ставку на криптовалюту Lil' Shrub (SHRUB) в условиях её появления в топ-15 поисковых трендов",
+      "first_step": "Проверить текущую цену и объем торгов на CoinGecko"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Создать аналитический отчет о росте интереса к Lil' Shrub (SHRUB) и его позиции в поисковых трендах",
+      "first_step": "Собрать данные о позиции в топе и трафике поиска"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Разработать стратегию входа в рынок с учетом роста поискового интереса",
+      "first_step": "Проанализировать топ-15 криптовалют на CoinGecko"
+     }
+    ],
+    "cheap_bet": "Проверить текущую цену и объем торгов на CoinGecko",
+    "title_ru": "Криптовалюта Lil' Shrub (SHRUB)",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "coingecko:iotex",
+   "label": "IoTeX (IOTX)",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
@@ -2357,8 +2418,8 @@
    "examples": [
     {
      "source": "coingecko",
-     "title": "ZetaChain (ZETA)",
-     "url": "https://www.coingecko.com/en/coins/zetachain",
+     "title": "IoTeX (IOTX)",
+     "url": "https://www.coingecko.com/en/coins/iotex",
      "snippet": "",
      "meta": {
       "value": "13 место в поисковых трендах CoinGecko"
@@ -2371,113 +2432,36 @@
    "earn": 7.0,
    "learn": 5.0,
    "stars_per_day": 0,
-   "llm_title": "ZetaChain (ZETA)",
-   "llm_what": "коин-актив на рынке децентрализованных блокчейнов",
+   "llm_title": "IoTeX (IOTX)",
+   "llm_what": "коин криптовалюты с ростом интереса в поиске",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Интерес к криптовалюте ZetaChain (ZETA) растёт, так как она попала на 13-е место в поисковых трендах на CoinGecko.",
-    "why_now": "Появилось на 13-м месте в поисковых трендах CoinGecko — это первый вхождение в список.",
-    "earn_why": "Можно быстро получить доход, если включить ZETA в стратегию инвестирования с высокой волатильностью.",
-    "learn_why": "Знание о ZetaChain важно для понимания новых блокчейн-платформ и их интеграции в экосистему.",
-    "kill_criteria": "Упадёт на 10-е место в поисковых трендах CoinGecko или исчезнет из списка",
+    "what": "Интерес к криптовалюте IoTeX (IOTX) растёт, она заняла 13-е место в поисковых трендах на CoinGecko.",
+    "why_now": "Новое появление в списке поисковых трендов CoinGecko — первый сигнал роста интереса.",
+    "earn_why": "Можно быстро инвестировать в криптовалюту, если есть доступ к данным и инструментам анализа",
+    "learn_why": "Для понимания рынка криптовалют важно знать динамику поисковых трендов",
+    "kill_criteria": "Потеря позиции в поисковых трендах CoinGecko и отсутствие новых запросов в течение 3 недель",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Поставить ставку на рост цены ZetaChain (ZETA) в ближайшие недели",
-      "first_step": "Проверить исторические данные о цене и объеме торгов на CoinGecko"
+      "idea": "Поставить ставку на рост цены IoTeX в ближайшие недели",
+      "first_step": "Проверить исторические данные и объемы поисковых запросов на CoinGecko"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать позицию в портфеле на ZETA как часть диверсификации криптовалют",
-      "first_step": "Оценить риски и потенциальные доходы по сравнению с другими криптовалютами"
+      "idea": "Создать стратегию для инвестирования в IoTeX на основе трендов поиска",
+      "first_step": "Собрать данные о поисковых запросах и сравнить с другими криптовалютами"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Разработать рекламу или контент, ориентированный на ZETA, для привлечения инвесторов",
-      "first_step": "Проанализировать топ-10 поисковых запросов к ZETA на CoinGecko"
+      "idea": "Оценить потенциал IoTeX как альтернативы в сегменте децентрализованных блокчейнов",
+      "first_step": "Проанализировать поисковые тренды и упоминания в новостях"
      }
     ],
-    "cheap_bet": "Проверить исторические данные о цене и объеме торгов на CoinGecko",
-    "title_ru": "ZetaChain (ZETA)",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "polymarket:561268",
-   "label": "Will Elissa Slotkin win the 2028 US Presidential Election?",
-   "lane": "рынки",
-   "kind": "объект",
-   "now": 1,
-   "value": 639297.938,
-   "expected": 39589.9,
-   "growth": 2.6,
-   "novelty": 1.0,
-   "metric_label": "639 тыс. долларов оборота за сутки · новое в списке",
-   "by_source": {
-    "polymarket": 1
-   },
-   "score": 80.4,
-   "spark": [
-    0,
-    0,
-    0,
-    639297.938
-   ],
-   "parts": {
-    "growth": 0.87,
-    "rank": 1.0,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "polymarket",
-     "title": "Will Elissa Slotkin win the 2028 US Presidential Election?",
-     "url": "https://polymarket.com/market/will-elissa-slotkin-win-the-2028-us-presidential-election",
-     "snippet": "The 2028 US Presidential Election is scheduled to take place on November 7, 2028.\n\nThis market will resolve to the person who wins the 2028 US Presidential Election.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources cal",
-     "meta": {
-      "value": "639 тыс. долларов оборота за сутки"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.9,
-   "fit_domain": "trading",
-   "earn": 7.0,
-   "learn": 5.0,
-   "stars_per_day": 0,
-   "llm_title": "Ставки на победу Элиссы Слоткина в 2028 году",
-   "llm_what": "ставка на победу кандидата в президенты США в 2028 году",
-   "llm_kind": "рыночная возможность",
-   "analysis": {
-    "what": "Люди ставят деньги на то, победит ли Элисса Слоткин на президентских выборах США в 2028 году. Это рынок, где участники прогнозируют результаты выборов, и их ставки отражаются в реальном времени.",
-    "why_now": "Новое в списке — 639 тыс. долларов оборота за сутки",
-    "earn_why": "Можно быстро получить доход, если угадать результат и выиграть ставку",
-    "learn_why": "Знание рынков прогнозирования помогает понимать поведение избирателей",
-    "kill_criteria": "Оборот на рынке снизится до 0 или исчезнет из списка",
-    "stage": "зарождение",
-    "window": "месяцы",
-    "applications": [
-     {
-      "channel": "рыночная ставка",
-      "idea": "Создать ставку на победу Элиссы Слоткин в 2028 году на Polymarket",
-      "first_step": "Открыть аккаунт на Polymarket и найти рынок по вопросу о победе Слоткин"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Анализировать динамику ставок для оценки популярности кандидата",
-      "first_step": "Проверить текущий оборот (639 тыс. долларов в сутки) и тренды в ставках"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Использовать данные ставок для прогноза настроения избирателей",
-      "first_step": "Собрать данные по ставкам и выявить рост или падение интереса к кандидату"
-     }
-    ],
-    "cheap_bet": "Открыть аккаунт на Polymarket и найти рынок по вопросу о победе Слоткин",
-    "title_ru": "Ставки на победу Элиссы Слоткина в 2028 году",
+    "cheap_bet": "Проверить исторические данные и объемы поисковых запросов на CoinGecko",
+    "title_ru": "IoTeX (IOTX)",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -2529,109 +2513,109 @@
    "llm_what": "коин-актив на блокчейне Starknet",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Интерес к криптовалюте Starknet (STRK) растёт, она заняла 12-е место в поисковых трендах на CoinGecko.",
-    "why_now": "Старкнет впервые попал в список поисковых трендов на CoinGecko — это новое появление в тренде.",
+    "what": "Интерес к криптовалюте Starknet (STRK) растёт, так как она заняла 12-е место в поисковых трендах на CoinGecko.",
+    "why_now": "Старкнет занял 12-е место в поисковых трендах на CoinGecko — это первый вхождение в список.",
     "earn_why": "Можно быстро получить доход, если вовлечься в торговлю на рост",
-    "learn_why": "Для понимания рыночной динамики и поведения инвесторов важно знать, как работают поисковые тренды",
-    "kill_criteria": "Старкнет исчезнет из поисковых трендов CoinGecko или цена упадёт на 50% в течение 2 недель",
+    "learn_why": "Для понимания рыночной динамики и поведения инвесторов важно знать основы криптовалют",
+    "kill_criteria": "Старкнет упадёт ниже 100-го места в поисковых трендах CoinGecko или исчезнет из списка",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
       "idea": "Поставить ставку на рост цены STRK в ближайшие недели",
-      "first_step": "Проверить исторические данные о цене и объеме торгов на CoinGecko"
+      "first_step": "Проверить текущий уровень волатильности и объема торгов на CoinGecko"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать позицию в крипто-портфолио с учетом роста интереса к STRK",
-      "first_step": "Оценить риски и доходность по сравнению с другими криптовалютами"
+      "idea": "Создать позицию в крипто-портфолио с участием STRK",
+      "first_step": "Оценить риски и доходность по сравнению с другими криптовалютами в топе"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Разработать рекламу или контент, ориентированный на новую популярность STRK",
-      "first_step": "Проанализировать топ-поисковые запросы в CoinGecko"
+      "idea": "Разработать рекламу или контент, акцентирующий внимание на преимуществах Starknet",
+      "first_step": "Проанализировать топ-поисковые запросы и ключевые фразы, связанные с STRK"
      }
     ],
-    "cheap_bet": "Проверить исторические данные о цене и объеме торгов на CoinGecko",
+    "cheap_bet": "Проверить текущий уровень волатильности и объема торгов на CoinGecko",
     "title_ru": "Старкнет (STRK)",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "polymarket:559653",
-   "label": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
+   "term": "polymarket:561287",
+   "label": "Will Chris Van Hollen win the 2028 US Presidential Election?",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
-   "value": 595630.4123140002,
-   "expected": 39589.9,
-   "growth": 2.51,
+   "value": 316915.88,
+   "expected": 34217.3,
+   "growth": 1.91,
    "novelty": 1.0,
-   "metric_label": "596 тыс. долларов оборота за сутки · новое в списке",
+   "metric_label": "317 тыс. долларов оборота за сутки · новое в списке",
    "by_source": {
     "polymarket": 1
    },
-   "score": 78.9,
+   "score": 72.6,
    "spark": [
     0,
     0,
     0,
-    595630.4123140002
+    316915.88
    ],
    "parts": {
-    "growth": 0.84,
-    "rank": 0.98,
+    "growth": 0.64,
+    "rank": 1.0,
     "novelty": 1.0
    },
    "examples": [
     {
      "source": "polymarket",
-     "title": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
-     "url": "https://polymarket.com/market/will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653",
-     "snippet": "This market will resolve to “Yes” if the named individual wins and accepts the 2028 nomination of the Democratic Party for U.S. president. Otherwise, this market will resolve to “No”.\n\nThe resolution source for this market will be a consensus of official Democratic Party sources.\n\nAny replacement of",
+     "title": "Will Chris Van Hollen win the 2028 US Presidential Election?",
+     "url": "https://polymarket.com/market/will-chris-van-hollen-win-the-2028-us-presidential-election",
+     "snippet": "The 2028 US Presidential Election is scheduled to take place on November 7, 2028.\n\nThis market will resolve to the person who wins the 2028 US Presidential Election.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources cal",
      "meta": {
-      "value": "596 тыс. долларов оборота за сутки"
+      "value": "317 тыс. долларов оборота за сутки"
      }
     }
    ],
    "aliases": [],
    "fit": 0.9,
    "fit_domain": "trading",
-   "earn": 8.0,
+   "earn": 2.0,
    "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "Ставки на победу Алисии Окасио-Кортеz",
-   "llm_what": "ставка на получение кандидатуры в президенты Демократической партии",
+   "llm_title": "Ставки на победу Чриса Ван Холлена в 2028 году",
+   "llm_what": "ставка на победу кандидата в президенты США в 2028 году",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Люди ставят деньги на то, победит ли Алисия Окасио-Кортеz на выборах в 2028 году в демократической партии. Ставки формируют рынок, где каждый может внести деньги, и результат определяется по итогам официальных данных.",
-    "why_now": "Новое в списке — 596 тыс. долларов оборота за сутки",
-    "earn_why": "Можно быстро получить доход, если ставка растёт и становится популярной",
-    "learn_why": "Знание рынка ставок помогает понимать политическую динамику",
-    "kill_criteria": "Оборот за сутки падает до 100 долларов и не растёт в течение 3 дней",
+    "what": "Люди ставят деньги на то, победит ли Чрис Ван Холлен на президентских выборах в 2028 году. Ставки проходят на платформе Polymarket.",
+    "why_now": "Новое в списке — 317 тыс. долларов оборота за сутки",
+    "earn_why": "Рынок не имеет прямого дохода от ставок, только волатильность",
+    "learn_why": "Понимание структуры рынков и поведения участников важно",
+    "kill_criteria": "Оборот ставки упадёт до 0 или исчезнет из списка",
     "stage": "зарождение",
-    "window": "недели",
+    "window": "месяцы",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Создать ставку на победу Алисии Окасио-Кортеz в 2028 году",
-      "first_step": "Открыть ставку на Polymarket и внести 10 долларов"
+      "idea": "Создать ставку на победу Чриса Ван Холлена в 2028 году",
+      "first_step": "Открыть ставку на Polymarket и ввести сумму"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Анализировать динамику ставок для прогноза настроения избирателей",
+      "idea": "Анализировать динамику ставок для прогноза настроения рынка",
       "first_step": "Проверить изменения оборота за последние 24 часа"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать отчёт о ставках для медиа-платформы",
-      "first_step": "Собрать данные с Polymarket за последний день"
+      "idea": "Создать отчёт о ставках, чтобы привлечь внимание к тренду",
+      "first_step": "Собрать данные по обороту и источникам"
      }
     ],
-    "cheap_bet": "Открыть ставку на Polymarket и внести 10 долларов",
-    "title_ru": "Ставки на победу Алисии Окасио-Кортеz",
+    "cheap_bet": "Открыть ставку на Polymarket и ввести сумму",
+    "title_ru": "Ставки на победу Чриса Ван Холлена в 2028 году",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -2642,25 +2626,25 @@
   {
    "term": "vision language action",
    "label": "vision language action",
-   "now": 166,
+   "now": 162,
    "by_source": {
-    "arxiv": 164,
-    "github": 2,
-    "huggingface": 2
+    "arxiv": 161,
+    "github": 1,
+    "huggingface": 4
    },
    "by_kind": {
-    "research": 164,
-    "builder": 2,
+    "research": 161,
+    "builder": 1,
     "talk": 0
    },
-   "expected": 73.56,
-   "growth": 1.163,
-   "acceleration": 0.1,
-   "n_kinds": 2,
-   "builder_weight": 6.5,
-   "stars_per_day": 17.1,
+   "expected": 73.8,
+   "growth": 1.124,
+   "acceleration": 0.092,
+   "n_kinds": 1,
+   "builder_weight": 3.15,
+   "stars_per_day": 7.6,
    "novelty": 0.0,
-   "focus": 0.33,
+   "focus": 0.34,
    "specificity": 0.21,
    "weeks_seen": 10,
    "series": [
@@ -2672,7 +2656,7 @@
     55.78,
     96.2,
     6.07,
-    157.99
+    153.67
    ],
    "series_by_kind": {
     "research": [
@@ -2684,7 +2668,7 @@
      45,
      86,
      0,
-     164
+     161
     ],
     "builder": [
      3,
@@ -2695,7 +2679,7 @@
      4,
      3,
      3,
-     4
+     5
     ],
     "talk": [
      0,
@@ -2724,25 +2708,25 @@
   {
    "term": "language action",
    "label": "language action",
-   "now": 168,
+   "now": 164,
    "by_source": {
-    "arxiv": 166,
-    "github": 2,
-    "huggingface": 2
+    "arxiv": 163,
+    "github": 1,
+    "huggingface": 4
    },
    "by_kind": {
-    "research": 166,
-    "builder": 2,
+    "research": 163,
+    "builder": 1,
     "talk": 0
    },
-   "expected": 76.4,
-   "growth": 1.127,
-   "acceleration": 0.106,
-   "n_kinds": 2,
-   "builder_weight": 6.5,
-   "stars_per_day": 17.1,
+   "expected": 76.65,
+   "growth": 1.087,
+   "acceleration": 0.097,
+   "n_kinds": 1,
+   "builder_weight": 3.15,
+   "stars_per_day": 7.6,
    "novelty": 0.0,
-   "focus": 0.3,
+   "focus": 0.31,
    "specificity": 0.22,
    "weeks_seen": 10,
    "series": [
@@ -2754,7 +2738,7 @@
     56.94,
     98.36,
     6.07,
-    159.89
+    155.57
    ],
    "series_by_kind": {
     "research": [
@@ -2766,7 +2750,7 @@
      46,
      88,
      0,
-     166
+     163
     ],
     "builder": [
      4,
@@ -2777,7 +2761,7 @@
      4,
      3,
      3,
-     4
+     5
     ],
     "talk": [
      0,
@@ -2806,27 +2790,27 @@
   {
    "term": "vision language",
    "label": "vision language",
-   "now": 507,
+   "now": 516,
    "by_source": {
-    "arxiv": 498,
+    "arxiv": 504,
     "biorxiv": 3,
-    "github": 6,
-    "huggingface": 17
+    "github": 9,
+    "huggingface": 18
    },
    "by_kind": {
-    "research": 501,
-    "builder": 6,
+    "research": 507,
+    "builder": 9,
     "talk": 0
    },
-   "expected": 253.76,
-   "growth": 0.996,
-   "acceleration": -0.031,
+   "expected": 254.61,
+   "growth": 1.016,
+   "acceleration": -0.027,
    "n_kinds": 2,
-   "builder_weight": 19.43,
-   "stars_per_day": 51.5,
+   "builder_weight": 28.04,
+   "stars_per_day": 96.5,
    "novelty": 0.0,
    "focus": 0.3,
-   "specificity": 0.66,
+   "specificity": 0.67,
    "weeks_seen": 10,
    "series": [
     261.88,
@@ -2837,7 +2821,7 @@
     231.26,
     393.43,
     20.22,
-    482.54
+    489.47
    ],
    "series_by_kind": {
     "research": [
@@ -2849,7 +2833,7 @@
      191,
      353,
      2,
-     501
+     507
     ],
     "builder": [
      5,
@@ -2860,90 +2844,7 @@
      13,
      18,
      14,
-     23
-    ],
-    "talk": [
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "series_weeks": [
-    "2026-W41",
-    "2026-W42",
-    "2026-W43",
-    "2026-W44",
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "2026-W48",
-    "now"
-   ]
-  },
-  {
-   "term": "vision language model",
-   "label": "vision language models",
-   "now": 308,
-   "by_source": {
-    "arxiv": 300,
-    "biorxiv": 3,
-    "github": 5,
-    "huggingface": 4
-   },
-   "by_kind": {
-    "research": 303,
-    "builder": 5,
-    "talk": 0
-   },
-   "expected": 155.64,
-   "growth": 0.98,
-   "acceleration": -0.08,
-   "n_kinds": 2,
-   "builder_weight": 16.13,
-   "stars_per_day": 42.5,
-   "novelty": 0.0,
-   "focus": 0.23,
-   "specificity": 0.39,
-   "weeks_seen": 10,
-   "series": [
-    151.61,
-    155.1,
-    139.17,
-    126.85,
-    137.97,
-    141.78,
-    258.32,
-    10.11,
-    293.14
-   ],
-   "series_by_kind": {
-    "research": [
-     163,
-     163,
-     132,
-     118,
-     138,
-     121,
-     231,
-     1,
-     303
-    ],
-    "builder": [
-     2,
-     3,
-     6,
-     3,
-     2,
-     1,
-     9,
-     4,
-     9
+     27
     ],
     "talk": [
      1,
@@ -2972,22 +2873,22 @@
   {
    "term": "vlms",
    "label": "vlms",
-   "now": 149,
+   "now": 156,
    "by_source": {
-    "arxiv": 147,
+    "arxiv": 154,
     "github": 2
    },
    "by_kind": {
-    "research": 147,
+    "research": 154,
     "builder": 2,
     "talk": 0
    },
-   "expected": 76.61,
-   "growth": 0.951,
-   "acceleration": -0.289,
+   "expected": 76.87,
+   "growth": 1.012,
+   "acceleration": -0.276,
    "n_kinds": 2,
-   "builder_weight": 4.95,
-   "stars_per_day": 6.7,
+   "builder_weight": 4.7,
+   "stars_per_day": 5.7,
    "novelty": 0.0,
    "focus": 0.15,
    "specificity": 1.0,
@@ -3001,7 +2902,7 @@
     69.73,
     134.03,
     0.0,
-    141.81
+    147.98
    ],
    "series_by_kind": {
     "research": [
@@ -3013,7 +2914,7 @@
      60,
      122,
      0,
-     147
+     154
     ],
     "builder": [
      1,
@@ -3049,28 +2950,116 @@
     "2026-W48",
     "now"
    ]
+  },
+  {
+   "term": "vision language model",
+   "label": "vision language models",
+   "now": 314,
+   "by_source": {
+    "arxiv": 305,
+    "biorxiv": 3,
+    "github": 6,
+    "huggingface": 4
+   },
+   "by_kind": {
+    "research": 308,
+    "builder": 6,
+    "talk": 0
+   },
+   "expected": 156.15,
+   "growth": 1.003,
+   "acceleration": -0.075,
+   "n_kinds": 2,
+   "builder_weight": 20.48,
+   "stars_per_day": 83.9,
+   "novelty": 0.0,
+   "focus": 0.22,
+   "specificity": 0.4,
+   "weeks_seen": 10,
+   "series": [
+    151.61,
+    155.1,
+    139.17,
+    126.85,
+    137.97,
+    141.78,
+    258.32,
+    10.11,
+    297.86
+   ],
+   "series_by_kind": {
+    "research": [
+     163,
+     163,
+     132,
+     118,
+     138,
+     121,
+     231,
+     1,
+     308
+    ],
+    "builder": [
+     2,
+     3,
+     6,
+     3,
+     2,
+     1,
+     9,
+     4,
+     10
+    ],
+    "talk": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "now"
+   ]
   }
  ],
  "rejected": [
   {
-   "term": "configuration management",
-   "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: система управления конфигурациями программ и настроек"
-  },
-  {
    "term": "windows desktop",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: версия операционной системы для работы на ПК"
+   "reason": "технология, метод или инструмент, известно давно: десктопная операционная система Windows"
   },
   {
-   "term": "zeta function",
-   "lane": "наука",
-   "reason": "новые данные или научный проект, известно давно: функция, связывающая числа и распределение простых"
+   "term": "benjamin netanyahu",
+   "lane": "культура и мемы",
+   "reason": "имя, компания или разовая новость, известно давно: политик, премьер-министр Израиля, объект мемов и ставок"
+  },
+  {
+   "term": "abdul el sayed",
+   "lane": "культура и мемы",
+   "reason": "имя, компания или разовая новость, новое: американский политик-кандидат на выборах"
   },
   {
    "term": "Michael Caine",
    "lane": "культура и мемы",
-   "reason": "имя, компания или разовая новость, новое: английский актёр, известный своими классическими ролями"
+   "reason": "имя, компания или разовая новость, новое: английский актёр, известный своими ролями и акцентом"
+  },
+  {
+   "term": "james",
+   "lane": "культура и мемы",
+   "reason": "имя, компания или разовая новость, новое: имя известного человека, связанное с премией TIME"
   }
  ]
 }
