@@ -1577,13 +1577,15 @@
   "first_seen": "2026-11-25",
   "weeks": [
    "2026-W47",
-   "2026-W48"
+   "2026-W48",
+   "2026-W50"
   ],
   "scores": [
    79,
-   79
+   79,
+   84
   ],
-  "lane": "рынки"
+  "lane": "культура и мемы"
  },
  "eye care": {
   "label": "eye care",
@@ -2614,10 +2616,12 @@
   "first_week": "2026-W49",
   "first_seen": "2026-12-05",
   "weeks": [
-   "2026-W49"
+   "2026-W49",
+   "2026-W50"
   ],
   "scores": [
-   50.1
+   50.1,
+   49.1
   ],
   "lane": "наука"
  },
@@ -2770,10 +2774,12 @@
   "first_week": "2026-W49",
   "first_seen": "2026-12-06",
   "weeks": [
-   "2026-W49"
+   "2026-W49",
+   "2026-W50"
   ],
   "scores": [
-   75.6
+   75.6,
+   73.9
   ],
   "lane": "технологии"
  },
@@ -2914,10 +2920,12 @@
   "first_week": "2026-W49",
   "first_seen": "2026-12-07",
   "weeks": [
-   "2026-W49"
+   "2026-W49",
+   "2026-W50"
   ],
   "scores": [
-   81.4
+   81.4,
+   81.3
   ],
   "lane": "технологии"
  },
@@ -3046,10 +3054,12 @@
   "first_week": "2026-W49",
   "first_seen": "2026-12-08",
   "weeks": [
-   "2026-W49"
+   "2026-W49",
+   "2026-W50"
   ],
   "scores": [
-   41.4
+   41.4,
+   40.6
   ],
   "lane": "наука"
  },
@@ -3178,10 +3188,12 @@
   "first_week": "2026-W49",
   "first_seen": "2026-12-09",
   "weeks": [
-   "2026-W49"
+   "2026-W49",
+   "2026-W50"
   ],
   "scores": [
-   75.1
+   75.1,
+   73.7
   ],
   "lane": "технологии"
  },
@@ -3290,6 +3302,150 @@
   ],
   "scores": [
    72.6
+  ],
+  "lane": "рынки"
+ },
+ "post quantum": {
+  "label": "post quantum",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   74.7
+  ],
+  "lane": "технологии"
+ },
+ "trends:brighton vs monaco": {
+  "label": "brighton vs monaco",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:real sociedad vs torreense": {
+  "label": "real sociedad vs torreense",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:the game awards 2026": {
+  "label": "the game awards 2026",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   83.5
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:4738100": {
+  "label": "10 Million Pixels",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://glowtoxgames.itch.io/skinator": {
+  "label": "SKINATOR - Official Demo",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "steam:2453660": {
+  "label": "Hoop Land",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "steam:2828020": {
+  "label": "Citystate Metropolis",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "coingecko:cat-wif-sword-3": {
+  "label": "cat wif sword (SWORDCAT)",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:3215012": {
+  "label": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:pons": {
+  "label": "Pons (PONS)",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   77.7
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:3215014": {
+  "label": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-10",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   68.2
   ],
   "lane": "рынки"
  }
