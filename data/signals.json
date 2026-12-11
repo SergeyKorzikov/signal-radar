@@ -2621,7 +2621,7 @@
   ],
   "scores": [
    50.1,
-   49.1
+   45.9
   ],
   "lane": "наука"
  },
@@ -2925,7 +2925,7 @@
   ],
   "scores": [
    81.4,
-   81.3
+   79.6
   ],
   "lane": "технологии"
  },
@@ -3446,6 +3446,186 @@
   ],
   "scores": [
    68.2
+  ],
+  "lane": "рынки"
+ },
+ "cellgemma": {
+  "label": "cellgemma",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   48.9
+  ],
+  "lane": "наука"
+ },
+ "script gui": {
+  "label": "script gui",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   73.2
+  ],
+  "lane": "технологии"
+ },
+ "standalone build": {
+  "label": "standalone build",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   73.1
+  ],
+  "lane": "технологии"
+ },
+ "offline window tool": {
+  "label": "offline windows tool",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   72.2
+  ],
+  "lane": "технологии"
+ },
+ "trends:milwaukee": {
+  "label": "milwaukee",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "kym:pleccative-numbers": {
+  "label": "Pleccative Numbers",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:sevilla": {
+  "label": "sevilla",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:эльче – севилья": {
+  "label": "эльче – севилья",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:2694490": {
+  "label": "Path of Exile 2",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "steam:4745300": {
+  "label": "Flightline: Airline Sim",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "steam:5478190": {
+  "label": "DeCube",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "coingecko:bitway": {
+  "label": "Bitway (BTW)",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   81.4
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:3215010": {
+  "label": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   76.8
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:561248": {
+  "label": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   75.5
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:predict-fun": {
+  "label": "Predict.fun (PREDICT)",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-11",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   71.1
   ],
   "lane": "рынки"
  }
