@@ -1110,10 +1110,12 @@
   "first_week": "2026-W47",
   "first_seen": "2026-11-22",
   "weeks": [
-   "2026-W47"
+   "2026-W47",
+   "2026-W50"
   ],
   "scores": [
-   71
+   71,
+   88
   ],
   "lane": "культура и мемы"
  },
@@ -2925,7 +2927,7 @@
   ],
   "scores": [
    81.4,
-   79.6
+   85.6
   ],
   "lane": "технологии"
  },
@@ -3433,7 +3435,7 @@
    "2026-W50"
   ],
   "scores": [
-   77.7
+   85.0
   ],
   "lane": "рынки"
  },
@@ -3469,7 +3471,7 @@
    "2026-W50"
   ],
   "scores": [
-   73.2
+   78.7
   ],
   "lane": "технологии"
  },
@@ -3493,7 +3495,7 @@
    "2026-W50"
   ],
   "scores": [
-   72.2
+   72.5
   ],
   "lane": "технологии"
  },
@@ -3626,6 +3628,126 @@
   ],
   "scores": [
    71.1
+  ],
+  "lane": "рынки"
+ },
+ "video restoration": {
+  "label": "video restoration",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-12",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   52.1
+  ],
+  "lane": "наука"
+ },
+ "offline window panel": {
+  "label": "offline windows panel",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-12",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   79.6
+  ],
+  "lane": "технологии"
+ },
+ "trends:what time is the strictly come dancing semi-final starting tonight and why was the schedule changed": {
+  "label": "what time is the strictly come dancing semi-final starting tonight and why was the schedule changed",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-12",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:barcelona x": {
+  "label": "barcelona x",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-12",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "культура и мемы"
+ },
+ "itch:https://coolom-games.itch.io/datingkillmulator": {
+  "label": "Dating Killmulator",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-12",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "steam:4873130": {
+  "label": "MMOS: MMO Simulator",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-12",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "steam:5076320": {
+  "label": "Carpet Daddy",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-12",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "coingecko:avalanche-2": {
+  "label": "Avalanche (AVAX)",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-12",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   77.7
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:561288": {
+  "label": "Will Stephen Miller win the 2028 US Presidential Election?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-12",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   76.3
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:3128768": {
+  "label": "Iran full airspace closure by December 31?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-12",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   65.4
   ],
   "lane": "рынки"
  }
