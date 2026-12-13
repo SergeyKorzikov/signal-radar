@@ -1,10 +1,10 @@
 {
  "week": "2026-W50",
- "start": "2026-12-03T00:00:00+00:00",
- "end": "2026-12-10T00:00:00+00:00",
- "generated_at": "2026-12-12T20:35+00:00",
+ "start": "2026-12-04T00:00:00+00:00",
+ "end": "2026-12-11T00:00:00+00:00",
+ "generated_at": "2026-12-13T19:56+00:00",
  "analyst": "local",
- "summary": "Неделя характеризуется ростом интереса к локальным ИИ-решениям, офлайн-инструментам для игр и мем-явлениям, отражающим культурные тренды (Avengers, Barcelona X, плекативные числа). Важно отслеживать не только технические инновации, но и поведенческие тренды в интернете — особенно в сфере криптовалют, политических прогнозов и игровых модов, где наблюдается высокая вовлечённость и активность пользователей.",
+ "summary": "Сигналы недели объединяются вокруг трёх ключевых тем: технологические инновации (восстановление видео, оффлайн-инструменты, локальные ИИ-модели), фан-мемы и культурные тренды (Avengers, плекативные числа, Jameson Williams, мемы о матчах), а также активные рынки ставок и криптовалют. В первую очередь стоит следить за динамикой оффлайн-инструментов и мем-событий, так как они отражают как потребительские тренды, так и рост интереса к автономным технологиям и ироничным культурным феноменам.",
  "lanes": [
   "наука",
   "технологии",
@@ -14,26 +14,26 @@
  ],
  "stats": {
   "docs": {
-   "arxiv": 5594,
-   "biorxiv": 1424,
-   "github": 3159,
+   "arxiv": 5314,
+   "biorxiv": 1485,
+   "github": 3071,
    "huggingface": 600,
-   "hn": 1791
+   "hn": 1810
   },
-  "candidates": 595,
+  "candidates": 606,
   "history_weeks": 10,
   "items": {
    "wikipedia": 400,
-   "trends": 56,
+   "trends": 58,
    "kym": 16,
    "urban": 10,
-   "roblox": 136,
+   "roblox": 140,
    "steam": 100,
    "itch": 36,
-   "polymarket": 34,
+   "polymarket": 25,
    "coingecko": 15,
    "modrinth": 100,
-   "_themes": 182
+   "_themes": 170
   }
  },
  "main": [
@@ -50,15 +50,15 @@
     "builder": 2,
     "talk": 0
    },
-   "expected": 1.91,
-   "growth": 1.627,
-   "acceleration": 1.032,
+   "expected": 1.86,
+   "growth": 1.655,
+   "acceleration": 1.04,
    "n_kinds": 2,
-   "builder_weight": 4.9,
-   "stars_per_day": 6.9,
+   "builder_weight": 4.86,
+   "stars_per_day": 7.0,
    "novelty": 0.0,
    "focus": 1.0,
-   "specificity": 0.12,
+   "specificity": 0.11,
    "weeks_seen": 11,
    "series": [
     0.0,
@@ -69,7 +69,7 @@
     0.0,
     0.0,
     4.49,
-    7.42
+    7.64
    ],
    "series_by_kind": {
     "research": [
@@ -118,16 +118,16 @@
     "now"
    ],
    "parts": {
-    "growth": 0.627,
-    "acceleration": 0.8,
+    "growth": 0.655,
+    "acceleration": 0.831,
     "diversity": 0.5,
-    "builders": 0.2,
+    "builders": 0.183,
     "media_gap": 0.5,
     "toy_test": 0.2,
     "novelty": 0.0,
     "focus": 1.0
    },
-   "score": 52.1,
+   "score": 52.9,
    "examples": [
     {
      "source": "github",
@@ -135,8 +135,8 @@
      "url": "https://github.com/spydon/open_video_enhancer",
      "snippet": "g flutter macos vhs video-restoration",
      "meta": {
-      "stars": 14,
-      "stars_per_day": 4.8
+      "stars": 20,
+      "stars_per_day": 5.2
      }
     },
     {
@@ -146,7 +146,7 @@
      "snippet": "",
      "meta": {
       "stars": 13,
-      "stars_per_day": 2.1
+      "stars_per_day": 1.8
      }
     },
     {
@@ -205,37 +205,37 @@
      "count": 0
     },
     "github": {
-     "count": 221
+     "count": 220
     },
     "domain": {
      "domain": "videorestoration.com",
      "free": false
     }
    },
-   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 221 репозиториев · домен videorestoration.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 220 репозиториев · домен videorestoration.com занят",
    "analysis": {
-    "what": "Восстановление видео — это технология, которая использует искусственный интеллект для восстановления старых, повреждённых или низкокачественных видеозаписей, таких как фильмы, VHS или домашние видео.",
-    "why_now": "Упоминаний за неделю — 8 (ожидаемо 1.91), рост в 3.1 раза; на GitHub — 221 репозиторий, 6.9 звёзд в день.",
-    "earn_why": "Технология может быть коммерчески применима, особенно для частных пользователей и архивов",
-    "learn_why": "Для понимания фундаментальных принципов восстановления видео важно знать, как работают генеративные модели и проблемы с данными",
-    "kill_criteria": "Нет роста упоминаний в течение 2 недель, отсутствие активных репозиториев на GitHub",
+    "what": "Восстановление видео — это научный проект, направленный на восстановление старых, повреждённых или низкокачественных видеозаписей с помощью генеративных моделей. Технология использует искусственный интеллект для восстановления деталей, устранения шумов и сохранения оригинального характера.",
+    "why_now": "Упоминаний за неделю — 8, в 3.1 раза больше, чем ожидаемых (1.86). На arXiv — 6, на GitHub — 2 репозитория.",
+    "earn_why": "Технология может быть коммерчески применима, особенно для архивов и частных пользователей",
+    "learn_why": "Для понимания фундаментальных принципов видео-восстановления важно знать, как работают генеративные модели и проблемы масштабирования",
+    "kill_criteria": "Нет роста упоминаний в течение 2 недель, или снижение активности на GitHub ниже 5 звёзд в день",
     "stage": "разгон",
     "window": "месяцы",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Разработать и запустить сервис для восстановления видео домашних записей",
+      "idea": "Разработать и запустить сервис для восстановления старых видеозаписей домашних фильмов",
       "first_step": "Создать MVP на основе open-source проекта spydon/open_video_enhancer"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Предоставить обучение по принципам восстановления видео с использованием генеративных моделей",
-      "first_step": "Собрать обзор 3 ключевых arXiv-статей и опубликовать в формате статьи для специалистов"
+      "idea": "Предоставить экспертный обзор технологий восстановления видео для пользователей, интересующихся цифровой архивацией",
+      "first_step": "Собрать и проанализировать 3 последние статьи из arXiv по теме"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Предложить цену на услуги восстановления видео для частных пользователей",
-      "first_step": "Провести опрос 100 пользователей о готовности платить за восстановление"
+      "idea": "Предложить цену на услуги восстановления видео для частных пользователей и архивов",
+      "first_step": "Провести анализ спроса на основе 220 репозиториев на GitHub"
      }
     ],
     "cheap_bet": "Создать MVP на основе open-source проекта spydon/open_video_enhancer",
@@ -245,52 +245,50 @@
    }
   },
   {
-   "term": "qwen4 35b a3b",
-   "label": "qwen4 35b a3b",
-   "now": 114,
+   "term": "lean kernel",
+   "label": "lean kernel",
+   "now": 8,
    "by_source": {
-    "arxiv": 1,
-    "github": 35,
-    "huggingface": 74,
-    "hn": 4
+    "arxiv": 5,
+    "github": 3
    },
    "by_kind": {
-    "research": 1,
-    "builder": 109,
-    "talk": 4
+    "research": 5,
+    "builder": 3,
+    "talk": 0
    },
-   "expected": 13.96,
-   "growth": 2.892,
-   "acceleration": 2.112,
+   "expected": 1.38,
+   "growth": 1.921,
+   "acceleration": 0.951,
    "n_kinds": 2,
-   "builder_weight": 335.92,
-   "stars_per_day": 364.8,
-   "novelty": 0.88,
-   "focus": 0.98,
-   "specificity": 0.84,
-   "weeks_seen": 2,
+   "builder_weight": 13.55,
+   "stars_per_day": 105.7,
+   "novelty": 0.0,
+   "focus": 0.38,
+   "specificity": 0.08,
+   "weeks_seen": 10,
    "series": [
     0.0,
     0.0,
     0.0,
+    2.96,
     0.0,
     0.0,
     0.0,
-    0.0,
-    85.26,
-    102.07
+    3.59,
+    7.64
    ],
    "series_by_kind": {
     "research": [
      0,
      0,
      0,
+     3,
      0,
      0,
      0,
-     0,
-     0,
-     1
+     4,
+     5
     ],
     "builder": [
      0,
@@ -300,8 +298,8 @@
      0,
      0,
      0,
-     95,
-     109
+     0,
+     3
     ],
     "talk": [
      0,
@@ -311,8 +309,8 @@
      0,
      0,
      0,
-     3,
-     4
+     0,
+     0
     ]
    },
    "series_weeks": [
@@ -327,139 +325,107 @@
     "now"
    ],
    "parts": {
-    "growth": 0.913,
-    "acceleration": 1.0,
+    "growth": 0.725,
+    "acceleration": 0.761,
     "diversity": 0.5,
-    "builders": 1.0,
-    "media_gap": 1.0,
+    "builders": 0.415,
+    "media_gap": 0.5,
     "toy_test": 0.35,
-    "novelty": 0.88,
-    "focus": 0.98
+    "novelty": 0.0,
+    "focus": 0.38
    },
-   "score": 85.6,
-   "aliases": [
-    "qwen4 35b",
-    "35b a3b",
-    "qwen4 moe",
-    "qwen4",
-    "a3b uncensored",
-    "35b a3b uncensored"
-   ],
+   "score": 48.7,
    "examples": [
     {
      "source": "github",
-     "title": "ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-     "snippet": "con ios iphone llm local-llm metal mixture-of-experts offline-ai on-device-ai qwen qwen4 swift tensorfold",
+     "title": "richardsondx/lean-canadian-law: Canadian federal law in Lean 4: every Act and regulation as structural data, cross-references checked by the Lean kernel, in English and French.",
+     "url": "https://github.com/richardsondx/lean-canadian-law",
+     "snippet": "",
      "meta": {
-      "stars": 326,
-      "stars_per_day": 77.1
+      "stars": 278,
+      "stars_per_day": 50.6
      }
     },
     {
      "source": "github",
-     "title": "wiseaser/qwen4-35b-on-8gb-vram-80toks: Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.",
-     "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
-     "snippet": "rk gguf llm-inference local-llm moe quantization qwen qwen4 rtx3060 strata",
+     "title": "degrootruben/lean-dutch-law: Every Dutch national regeling in force, as Lean 4 data: the Lean kernel checks 581k tagged cross-references and lists the 1,079 that point nowhere. Not an official version of the law.",
+     "url": "https://github.com/degrootruben/lean-dutch-law",
+     "snippet": "ences dutch-law formal-verification law-as-code lean4 legal-informatics legislation netherlands open-data",
      "meta": {
-      "stars": 420,
-      "stars_per_day": 59.5
-     }
-    },
-    {
-     "source": "huggingface",
-     "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-     "snippet": "4 moe image text to text eval results",
-     "meta": {
-      "likes": 8832
-     }
-    },
-    {
-     "source": "huggingface",
-     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-     "snippet": "",
-     "meta": {
-      "likes": 1906
-     }
-    },
-    {
-     "source": "huggingface",
-     "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-     "snippet": "",
-     "meta": {
-      "likes": 3552
-     }
-    },
-    {
-     "source": "hn",
-     "title": "Qwen4-35B-A3B",
-     "url": "https://news.ycombinator.com/item?id=50755448",
-     "snippet": "",
-     "meta": {
-      "points": 1036
+      "stars": 126,
+      "stars_per_day": 36.1
      }
     },
     {
      "source": "github",
-     "title": "ThinkOffApp/tensorfold-android: Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
-     "url": "https://github.com/ThinkOffApp/tensorfold-android",
+     "title": "microchipgnu/portugalean: Portuguese law in Lean 4: the Constitution and eight codes as structural data, cross-references checked by the Lean kernel",
+     "url": "https://github.com/microchipgnu/portugalean",
      "snippet": "",
      "meta": {
-      "stars": 124,
-      "stars_per_day": 27.8
+      "stars": 58,
+      "stars_per_day": 19.0
      }
     },
     {
-     "source": "hn",
-     "title": "Qwen4 35B A3B – Artificial Analysis",
-     "url": "https://news.ycombinator.com/item?id=50755775",
+     "source": "arxiv",
+     "title": "Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4",
+     "url": "https://arxiv.org/abs/2612.10752v1",
      "snippet": "",
-     "meta": {
-      "points": 32
-     }
+     "meta": {}
     },
     {
-     "source": "hn",
-     "title": "Qwen4-35B-a3B first useful local model on my RTX3060 12 GB VRAM",
-     "url": "https://news.ycombinator.com/item?id=50771219",
+     "source": "arxiv",
+     "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+     "url": "https://arxiv.org/abs/2612.07467v1",
      "snippet": "",
-     "meta": {
-      "points": 10
-     }
+     "meta": {}
+    },
+    {
+     "source": "arxiv",
+     "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+     "url": "https://arxiv.org/abs/2612.08225v1",
+     "snippet": "",
+     "meta": {}
     }
    ],
-   "fit": 0.07,
+   "fit": 0.12,
    "fit_domain": "ai",
    "domains": [
-    "image-text-to-text",
-    "text-generation",
-    "Python"
+    "Lean",
+    "cs.AI",
+    "cs.LG"
    ],
-   "earn": 8.0,
+   "earn": 7.0,
    "learn": 9.0,
-   "lane": "технологии",
+   "lane": "наука",
    "toy": {
-    "comments": 65,
+    "comments": 62,
     "skeptic": 0,
-    "enthusiast": 1,
+    "enthusiast": 2,
     "examples": [
      {
       "side": "энтузиаст",
-      "text": "satisfied enough to have it help me maintain my homelab (that had kind of languished for a few years before I finally had Gemini get it into a bit better state). Important disclaimer, I'm fortunate to have built up a decent set",
-      "url": "https://news.ycombinator.com/item?id=50785864"
+      "text": ". Then you depend on the Lean kernel for proof validation and on trusting it and that’s a different question. Finally the question was also true for ‘non formalized math’ where you always depended on a trusted kernel of mathema",
+      "url": "https://news.ycombinator.com/item?id=50587595"
+     },
+     {
+      "side": "энтузиаст",
+      "text": "The pace of progress is incredible, but the end result is hardly unexpected. We're talking about a theoretical domain that's easily verifiable a",
+      "url": "https://news.ycombinator.com/item?id=50576677"
      }
     ]
    },
    "toy_score": 0.35,
-   "media": 0,
-   "media_gap": 1.0,
-   "llm_title": "Qwen4 35B A3B — локальная нейросеть",
-   "llm_what": "локальная нейросеть для обработки текста и изображений на устройстве",
-   "llm_kind": "технология, метод или инструмент",
+   "media_gap": 0.5,
+   "llm_title": "Формализация законов в Lean",
+   "llm_what": "система формализации законов в виде машинно-читаемых данных на языке Lean 4",
+   "llm_kind": "новые данные или научный проект",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -467,41 +433,41 @@
      "count": 0
     },
     "github": {
-     "count": 914
+     "count": 120
     },
     "domain": {
-     "domain": "qwen435ba3b.com",
-     "free": true
+     "domain": "leankernel.com",
+     "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 914 репозиториев · домен qwen435ba3b.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 120 репозиториев · домен leankernel.com занят",
    "analysis": {
-    "what": "Qwen4 35B A3B — это локальная нейросеть, которая может работать без интернета на устройствах с ограниченной памятью, например, на iPhone или на GPU с 8 ГБ видеопамяти. Она используется для локального выполнения задач, таких как обработка текста и изображений.",
-    "why_now": "Упоминаний за неделю — 114, в 7,4 раза больше, чем ожидалось (13,96)",
-    "earn_why": "Технология может быть использована для создания продуктов, работающих без интернета, что востребовано в отдалённых регионах",
-    "learn_why": "Навыки работы с локальными LLM и оптимизацией на GPU будут востребованы в ближайшие 1–2 года",
-    "kill_criteria": "Появление ошибок в работе на устройствах с 8 ГБ памяти или отсутствие стабильности при обработке изображений",
+    "what": "Формализация законов в виде структурированных данных на языке Lean — это метод, при котором законы (например, канадские, голландские, португальские) представляются как математические структуры, проверяемые компьютером. Такие проекты используют специальный ядро Lean (Lean kernel) для проверки ссылок и логики между нормами.",
+    "why_now": "Упоминаний за неделю — 8, в 3,8 раза больше, чем ожидалось (1,38)",
+    "earn_why": "Можно быстро создать инструмент, который проверяет ссылки в законах — это может быть полезно для юридических компаний",
+    "learn_why": "Для специалистов в области юридической информатики и формальной проверки — это новое направление, где можно стать экспертом",
+    "kill_criteria": "Нет роста упоминаний в течение 3 недель, или отсутствие проверки реальных юридических последствий",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать приложение для локального общения без интернета, используя Qwen4 35B A3B на iPhone",
-      "first_step": "Создать репозиторий на GitHub с примером запуска на iOS с использованием TensorFold"
+      "idea": "Создать платформу для формализации законодательства в странах с открытым доступом к законам",
+      "first_step": "Создать минимальный рабочий пример на основе канадского закона и разместить на GitHub"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Организовать обучение по настройке и использованию локальных нейросетей на GPU",
-      "first_step": "Написать статью о возможности запуска Qwen4 на RTX 3060 с помощью Strata и GGUF"
+      "idea": "Предоставить обучающий материал по использованию Lean для юридических и правовых систем",
+      "first_step": "Написать обзор 3-х существующих проектов (канадский, голландский, португальский) и опубликовать на HN или в блоге"
      },
      {
-      "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, где игроки могут использовать локальную нейросеть для генерации текста и изображений",
-      "first_step": "Проверить, возможно ли интегрировать Qwen4 в движок Minecraft через GGUF-файл"
+      "channel": "рыночная ставка",
+      "idea": "Предложить инструмент для проверки законодательных ссылок в юридических компаниях",
+      "first_step": "Провести анализ 10 законов в стране и выявить 3 кейсы с ошибочными ссылками"
      }
     ],
-    "cheap_bet": "Создать репозиторий на GitHub с примером запуска на iOS с использованием TensorFold",
-    "title_ru": "Qwen4 35B A3B — локальная нейросеть",
+    "cheap_bet": "Создать минимальный рабочий пример на основе канадского закона и разместить на GitHub",
+    "title_ru": "Формализация законов в Lean",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -518,15 +484,15 @@
     "builder": 28,
     "talk": 0
    },
-   "expected": 0.57,
-   "growth": 4.21,
-   "acceleration": 1.191,
+   "expected": 0.55,
+   "growth": 4.225,
+   "acceleration": 1.199,
    "n_kinds": 1,
-   "builder_weight": 121.7,
-   "stars_per_day": 767.6,
+   "builder_weight": 114.35,
+   "stars_per_day": 583.7,
    "novelty": 1.0,
    "focus": 1.0,
-   "specificity": 0.21,
+   "specificity": 0.2,
    "weeks_seen": 1,
    "series": [
     0.0,
@@ -537,7 +503,7 @@
     0.0,
     0.0,
     0.0,
-    25.98
+    26.74
    ],
    "series_by_kind": {
     "research": [
@@ -586,10 +552,10 @@
     "now"
    ],
    "parts": {
-    "growth": 0.987,
-    "acceleration": 0.893,
+    "growth": 0.986,
+    "acceleration": 0.915,
     "diversity": 0.0,
-    "builders": 0.96,
+    "builders": 0.944,
     "media_gap": 1.0,
     "toy_test": 0.2,
     "novelty": 1.0,
@@ -614,7 +580,7 @@
      "snippet": "e-3-companion baldurs-gate baldurs-gate-3 baldurs-gate-3-config-editor baldurs-gate-3-helper baldurs-gate-3-helper-windows baldurs-gate-3-offline baldurs-gate-3-profile-manager baldurs-gate-3-save-editor baldurs-gate-3-tool baldurs-gate-3-windows baldurs-gate-gold-editing baldurs-gate-offline baldurs-gate-party-stat-pr",
      "meta": {
       "stars": 86,
-      "stars_per_day": 27.8
+      "stars_per_day": 21.2
      }
     },
     {
@@ -624,7 +590,7 @@
      "snippet": "s-eschaton-health-ammo-presets guns-eschaton-offline guns-eschaton-patch-notes guns-eschaton-profile guns-eschaton-tool guns-eschaton-windows guns-of-eschaton guns-of-eschaton-companion guns-of-eschaton-config-editor guns-of-eschaton-offline guns-of-eschaton-profile-manager guns-of-eschaton-save-editor guns-of-eschaton",
      "meta": {
       "stars": 86,
-      "stars_per_day": 27.7
+      "stars_per_day": 21.1
      }
     },
     {
@@ -634,7 +600,7 @@
      "snippet": "r extraction-shooter hunger hunger-extraction hunger-extraction-config-editor hunger-extraction-external-map-window hunger-extraction-extract-timers hunger-extraction-helper hunger-extraction-helper-windows hunger-extraction-offline hunger-extraction-profile-manager hunger-extraction-save-editor hunger-extraction-tool ",
      "meta": {
       "stars": 86,
-      "stars_per_day": 27.7
+      "stars_per_day": 21.1
      }
     }
    ],
@@ -644,7 +610,7 @@
     "CSS"
    ],
    "earn": 8.0,
-   "learn": 7.0,
+   "learn": 9.0,
    "lane": "технологии",
    "toy": {
     "comments": 0,
@@ -656,7 +622,7 @@
    "media": 0,
    "media_gap": 1.0,
    "llm_title": "Оффлайн-панель для Windows",
-   "llm_what": "небольшой автономный интерфейс для настройки и управления играми на Windows",
+   "llm_what": "небольшой локальный интерфейс для настройки и управления играми на Windows",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "modrinth": {
@@ -676,10 +642,10 @@
    "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 44 репозиториев · домен offlinewindowspanel.com свободен",
    "analysis": {
     "what": "Оффлайн-панель для Windows — это небольшой инструмент, который позволяет редактировать, сохранять и восстанавливать настройки профилей в играх, работающих на Windows, например, в Baldurs Gate 3 или Guns of Eschaton.",
-    "why_now": "Увеличение упоминаний в 18.5 раз — с 0.57 до 28 за неделю",
+    "why_now": "Увеличение упоминаний в 18.7 раз — с 0.55 до 28 за неделю",
     "earn_why": "Можно быстро создать и продать инструмент, если он решает конкретную задачу в игре",
-    "learn_why": "Знание работы с профилями и настройками в играх — ключ к пониманию функционала",
-    "kill_criteria": "Появление 10+ репозиториев на GitHub с публичными багами, которые мешают работе панели",
+    "learn_why": "Знание работы с профилями и настройками в играх — ключ к быстрому внедрению",
+    "kill_criteria": "Появление 10+ альтернативных инструментов с аналогичной функциональностью на GitHub в течение 2 недель",
     "stage": "разгон",
     "window": "недели",
     "applications": [
@@ -691,12 +657,12 @@
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
       "idea": "Подготовить обзор популярных оффлайн-панелей и их применений в играх",
-      "first_step": "Собрать и проанализировать 5-10 репозиториев на GitHub с оффлайн-панелями"
+      "first_step": "Собрать 5 примеров панелей из GitHub и проанализировать их структуру"
      },
      {
       "channel": "мод или ассет",
       "idea": "Разработать мод для Minecraft, который включает в себя оффлайн-панель для управления настройками",
-      "first_step": "Найти базовые настройки в Minecraft и создать простой интерфейс для их редактирования"
+      "first_step": "Найти базовый код панели и адаптировать его под формат Minecraft"
      }
     ],
     "cheap_bet": "Создать репозиторий на GitHub с базовым функционалом редактирования профилей",
@@ -706,26 +672,29 @@
    }
   },
   {
-   "term": "script gui",
-   "label": "script gui",
-   "now": 32,
+   "term": "qwen4 35b a3b",
+   "label": "qwen4 35b a3b",
+   "now": 115,
    "by_source": {
-    "github": 32
+    "arxiv": 1,
+    "github": 38,
+    "huggingface": 72,
+    "hn": 4
    },
    "by_kind": {
-    "research": 0,
-    "builder": 32,
-    "talk": 0
+    "research": 1,
+    "builder": 110,
+    "talk": 4
    },
-   "expected": 0.78,
-   "growth": 4.213,
-   "acceleration": 1.383,
-   "n_kinds": 1,
-   "builder_weight": 104.98,
-   "stars_per_day": 315.5,
+   "expected": 13.56,
+   "growth": 2.943,
+   "acceleration": 2.123,
+   "n_kinds": 2,
+   "builder_weight": 336.33,
+   "stars_per_day": 379.3,
    "novelty": 0.88,
-   "focus": 1.0,
-   "specificity": 0.38,
+   "focus": 0.98,
+   "specificity": 0.83,
    "weeks_seen": 2,
    "series": [
     0.0,
@@ -735,8 +704,8 @@
     0.0,
     0.0,
     0.0,
-    1.8,
-    29.69
+    85.26,
+    106.02
    ],
    "series_by_kind": {
     "research": [
@@ -748,7 +717,7 @@
      0,
      0,
      0,
-     0
+     1
     ],
     "builder": [
      0,
@@ -758,8 +727,8 @@
      0,
      0,
      0,
-     2,
-     32
+     95,
+     110
     ],
     "talk": [
      0,
@@ -769,8 +738,8 @@
      0,
      0,
      0,
-     0,
-     0
+     3,
+     4
     ]
    },
    "series_weeks": [
@@ -785,72 +754,137 @@
     "now"
    ],
    "parts": {
-    "growth": 0.993,
-    "acceleration": 0.94,
-    "diversity": 0.0,
-    "builders": 0.933,
-    "media_gap": 1.0,
-    "toy_test": 0.2,
+    "growth": 0.894,
+    "acceleration": 1.0,
+    "diversity": 0.5,
+    "builders": 1.0,
+    "media_gap": 0.5,
+    "toy_test": 0.35,
     "novelty": 0.88,
-    "focus": 1.0
+    "focus": 0.98
    },
-   "score": 78.7,
+   "score": 79.2,
    "aliases": [
-    "luau hub"
+    "qwen4 35b",
+    "35b a3b",
+    "qwen4 moe",
+    "qwen4",
+    "a3b uncensored",
+    "35b a3b uncensored"
    ],
    "examples": [
     {
      "source": "github",
-     "title": "Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui: Automates soccer farming with a PC GUI and on-screen match info.",
-     "url": "https://github.com/Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui",
-     "snippet": "egal-script illegal-soccer illegal-soccer-auto illegal-soccer-auto-farm-macro-pc illegal-soccer-auto-farm-macro-pc-s illegal-soccer-autofarm illegal-soccer-roblox illegal-soccer-roblox-script illegal-soccer-script",
+     "title": "ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+     "snippet": "con ios iphone llm local-llm metal mixture-of-experts offline-ai on-device-ai qwen qwen4 swift tensorfold",
      "meta": {
-      "stars": 79,
-      "stars_per_day": 16.6
+      "stars": 378,
+      "stars_per_day": 72.6
      }
     },
     {
      "source": "github",
-     "title": "dhruvil8945/steal-an-anime-pack-script-gui-nodemir: NodeMIR GUI manages anime pack script controls in-game.",
-     "url": "https://github.com/dhruvil8945/steal-an-anime-pack-script-gui-nodemir",
-     "snippet": "l-an-anime-pack steal-an-anime-pack-script steal-an-anime-pack-script-gui steal-an-anime-pack-script-gui-x64 steal-anime steal-anime-pack steal-anime-roblox steal-anime-script steal-script",
+     "title": "wiseaser/qwen4-35b-on-8gb-vram-80toks: Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.",
+     "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
+     "snippet": "rk gguf llm-inference local-llm moe quantization qwen qwen4 rtx3060 strata",
      "meta": {
-      "stars": 79,
-      "stars_per_day": 16.6
+      "stars": 438,
+      "stars_per_day": 54.5
+     }
+    },
+    {
+     "source": "huggingface",
+     "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "snippet": "4 moe image text to text eval results",
+     "meta": {
+      "likes": 9184
      }
     },
     {
      "source": "github",
-     "title": "jr-mask/anime-crusaders-x-script-gui: Anime Crusaders X script GUI keeps game info and controls visible while you play.",
-     "url": "https://github.com/jr-mask/anime-crusaders-x-script-gui",
-     "snippet": "anime-crusaders anime-crusaders-roblox anime-crusaders-script anime-crusaders-x anime-crusaders-x-autofarm anime-crusaders-x-roblox-script anime-crusaders-x-script anime-crusaders-x-script-gui anime-script",
+     "title": "raspy135/Tsuki: Pure-Rust O(1)-VRAM continual RL & self-distillation engine for SmallTide (Qwen4-35B-A3B). Serves by day, learns by night",
+     "url": "https://github.com/raspy135/Tsuki",
+     "snippet": "",
      "meta": {
-      "stars": 78,
-      "stars_per_day": 16.4
+      "stars": 104,
+      "stars_per_day": 33.1
+     }
+    },
+    {
+     "source": "huggingface",
+     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "snippet": "",
+     "meta": {
+      "likes": 2028
+     }
+    },
+    {
+     "source": "huggingface",
+     "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "snippet": "",
+     "meta": {
+      "likes": 3699
+     }
+    },
+    {
+     "source": "hn",
+     "title": "Qwen4-35B-A3B",
+     "url": "https://news.ycombinator.com/item?id=50755448",
+     "snippet": "",
+     "meta": {
+      "points": 1036
+     }
+    },
+    {
+     "source": "hn",
+     "title": "Qwen4 35B A3B – Artificial Analysis",
+     "url": "https://news.ycombinator.com/item?id=50755775",
+     "snippet": "",
+     "meta": {
+      "points": 32
+     }
+    },
+    {
+     "source": "hn",
+     "title": "Qwen4-35B-a3B first useful local model on my RTX3060 12 GB VRAM",
+     "url": "https://news.ycombinator.com/item?id=50771219",
+     "snippet": "",
+     "meta": {
+      "points": 10
      }
     }
    ],
-   "fit": 0.2,
-   "fit_domain": "games",
+   "fit": 0.03,
+   "fit_domain": "ai",
    "domains": [
-    "Lua",
-    "HTML",
-    "C++"
+    "image-text-to-text",
+    "text-generation",
+    "Python"
    ],
    "earn": 8.0,
-   "learn": 7.0,
+   "learn": 9.0,
    "lane": "технологии",
    "toy": {
-    "comments": 0,
+    "comments": 72,
     "skeptic": 0,
-    "enthusiast": 0,
-    "examples": []
+    "enthusiast": 1,
+    "examples": [
+     {
+      "side": "энтузиаст",
+      "text": "satisfied enough to have it help me maintain my homelab (that had kind of languished for a few years before I finally had Gemini get it into a bit better state). Important disclaimer, I'm fortunate to have built up a decent set",
+      "url": "https://news.ycombinator.com/item?id=50785864"
+     }
+    ]
    },
-   "toy_score": 0.2,
-   "media": 0,
-   "media_gap": 1.0,
-   "llm_title": "Графический интерфейс скрипта (Script GUI)",
-   "llm_what": "графический интерфейс для управления скриптами в играх",
+   "toy_score": 0.35,
+   "media": null,
+   "media_gap": 0.5,
+   "llm_title": "Qwen4-35B-A3B для iOS",
+   "llm_what": "локальная нейросеть для iOS на базе Qwen4-35B-A3B",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "roblox": {
@@ -865,41 +899,41 @@
      "count": 0
     },
     "github": {
-     "count": 803
+     "count": 985
     },
     "domain": {
-     "domain": "scriptgui.com",
+     "domain": "qwen435ba3b.com",
      "free": true
     }
    },
-   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 803 репозиториев · домен scriptgui.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 985 репозиториев · домен qwen435ba3b.com свободен",
    "analysis": {
-    "what": "Графический интерфейс скрипта (Script GUI) — инструмент, который позволяет создавать визуальные панели управления для автоматизации игровых процессов, например, для автоматизации выращивания в играх или управления аниме-скриптами.",
-    "why_now": "Упоминаний за неделю — 32, в 18.5 раз больше, чем ожидаемых 0.78.",
-    "earn_why": "Можно быстро создавать автоматизированные скрипты, которые востребованы в играх, особенно в Roblox.",
-    "learn_why": "Знание Script GUI позволяет быстро встраивать автоматизацию в игровые проекты, что востребовано в 2024–2025 гг.",
-    "kill_criteria": "Отсутствие активных разработок в GitHub в течение 2 недель или падение упоминаний до 5.",
+    "what": "Qwen4-35B-A3B — это крупный локальный логический инструмент для iOS и настольных систем, работающий на устройствах с ограниченной памятью, позволяющий запускать крупные языковые модели без облачного доступа. Он используется в проектах для offline-чатов, обработки изображений и текста, а также в инструментах для нейросетевого обучения.",
+    "why_now": "Упоминаний за неделю — 115, что в 7.7 раза выше ожидаемого (13.56), рост на 7.7 раза",
+    "earn_why": "Можно быстро создать приложение или инструмент, использующий Qwen4-35B-A3B, и продавать его как решение для offline-LLM",
+    "learn_why": "Для понимания архитектуры Qwen4-35B-A3B и его работы в условиях ограниченной памяти требуется глубокое знание нейросетей и оптимизации",
+    "kill_criteria": "Появление 10+ серьёзных багов в работе на iOS или 50% отказов при запуске на 8 ГБ ОЗУ",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать готовый инструмент для автоматизации игровых процессов с визуальным интерфейсом",
-      "first_step": "Создать минимально жизнеспособный скрипт на примере автоматизации выращивания в Roblox"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, который использует Script GUI для управления сложными процессами",
-      "first_step": "Найти базовый код и протестировать его в среде Minecraft"
+      "idea": "Создать приложение для iOS, где пользователи могут использовать Qwen4-35B-A3B для offline-чатов и обработки изображений",
+      "first_step": "Создать минимальный рабочий продукт (MVP) на базе TensorFold или Strata с поддержкой iOS"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Предложить обучение созданию Script GUI для игроков и разработчиков",
-      "first_step": "Создать базовый курс с примерами из GitHub"
+      "idea": "Организовать онлайн-курс по настройке и использованию Qwen4-35B-A3B на устройствах с 8 ГБ ОЗУ",
+      "first_step": "Найти 10 активных пользователей на GitHub и Hugging Face, собрать их отзывы и вопросы"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Создать документацию и гайды по запуску Qwen4-35B-A3B на RTX 3060 и других GPU",
+      "first_step": "Собрать примеры из GitHub и Hugging Face, проанализировать их архитектуру и написать обзор"
      }
     ],
-    "cheap_bet": "Создать минимально жизнеспособный скрипт на примере автоматизации выращивания в Roblox",
-    "title_ru": "Графический интерфейс скрипта (Script GUI)",
+    "cheap_bet": "Создать минимальный рабочий продукт (MVP) на базе TensorFold или Strata с поддержкой iOS",
+    "title_ru": "Qwen4-35B-A3B для iOS",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -916,15 +950,15 @@
     "builder": 25,
     "talk": 0
    },
-   "expected": 0.57,
-   "growth": 4.053,
-   "acceleration": 1.158,
+   "expected": 0.55,
+   "growth": 4.068,
+   "acceleration": 1.166,
    "n_kinds": 1,
-   "builder_weight": 102.57,
-   "stars_per_day": 531.8,
+   "builder_weight": 97.45,
+   "stars_per_day": 428.3,
    "novelty": 1.0,
    "focus": 1.0,
-   "specificity": 0.07,
+   "specificity": 0.08,
    "weeks_seen": 1,
    "series": [
     0.0,
@@ -935,7 +969,7 @@
     0.0,
     0.0,
     0.0,
-    23.2
+    23.88
    ],
    "series_by_kind": {
     "research": [
@@ -984,16 +1018,16 @@
     "now"
    ],
    "parts": {
-    "growth": 0.973,
-    "acceleration": 0.86,
+    "growth": 0.972,
+    "acceleration": 0.894,
     "diversity": 0.0,
-    "builders": 0.927,
+    "builders": 0.901,
     "media_gap": 0.5,
     "toy_test": 0.2,
     "novelty": 1.0,
     "focus": 1.0
    },
-   "score": 72.5,
+   "score": 72.6,
    "aliases": [
     "saved locally"
    ],
@@ -1005,7 +1039,7 @@
      "snippet": "iege-callout-companion r6-tools rainbow-six rainbow-six-config-editor rainbow-six-exam-mode rainbow-six-map-flashcards rainbow-six-offline rainbow-six-profile-manager rainbow-six-progress rainbow-six-save-editor rainbow-six-siege rainbow-six-siege-callout-save rainbow-six-siege-callout-save-manager rainbow-six-tool rai",
      "meta": {
       "stars": 86,
-      "stars_per_day": 21.4
+      "stars_per_day": 17.3
      }
     },
     {
@@ -1015,7 +1049,7 @@
      "snippet": "-legends apex-legends-config-editor apex-legends-cross-game-conversion apex-legends-fov-multipliers apex-legends-offline apex-legends-presets apex-legends-profile-manager apex-legends-quick-restore apex-legends-save-editor apex-legends-saved-profiles apex-legends-sensitivity-converter apex-legends-share-link apex-legen",
      "meta": {
       "stars": 86,
-      "stars_per_day": 21.4
+      "stars_per_day": 17.2
      }
     },
     {
@@ -1025,7 +1059,7 @@
      "snippet": "r crew-skills war-thunder war-thunder-build-planner war-thunder-crew-planner war-thunder-crew-planner-windows war-thunder-crew-presets war-thunder-export war-thunder-offline war-thunder-priorities war-thunder-scenario-planner war-thunder-skill-costs war-thunder-stats-calculator war-thunder-tool war-thunder-windows wt-t",
      "meta": {
       "stars": 86,
-      "stars_per_day": 21.4
+      "stars_per_day": 17.2
      }
     }
    ],
@@ -1046,8 +1080,8 @@
    "toy_score": 0.2,
    "media": null,
    "media_gap": 0.5,
-   "llm_title": "Офлайн-инструменты для Windows",
-   "llm_what": "инструмент для настройки и управления игрой без интернета",
+   "llm_title": "Оффлайн-инструменты для игр на Windows",
+   "llm_what": "инструмент для настройки и управления играми на Windows без интернета",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "modrinth": {
@@ -1057,41 +1091,235 @@
      "count": 0
     },
     "github": {
-     "count": 84
+     "count": 85
     },
     "domain": {
      "domain": "offlinewindowstool.com",
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 84 репозиториев · домен offlinewindowstool.com свободен",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 85 репозиториев · домен offlinewindowstool.com свободен",
    "analysis": {
-    "what": "Офлайн-инструменты для Windows — программы, работающие без интернета, которые позволяют настраивать или управлять настройками в играх, например, изменять чувствительность или планировать состав экипажа.",
-    "why_now": "25 упоминаний за неделю при ожидаемых 0.57, рост в 16.6 раза",
+    "what": "Оффлайн-инструменты для настройки и управления играми на Windows — программы, работающие без интернета, которые позволяют редактировать настройки, профили, карты и другие данные в играх, например, чувствительность или состав экипажа.",
+    "why_now": "25 упоминаний за неделю при ожидаемых 0.55, рост в 16.8 раза",
     "earn_why": "Можно быстро создать и продать инструмент, если он решает конкретную задачу (например, настройка чувствительности)",
-    "learn_why": "Знание работы с конфигурационными файлами и настройками игр — ключевое для понимания и разработки таких инструментов",
-    "kill_criteria": "Появление официального аналога от разработчика игры, который предлагает аналогичную функцию в онлайн-режиме",
+    "learn_why": "Знание работы с конфигурациями и локальными файлами — важный навык для игроков и моддеров",
+    "kill_criteria": "Появление официального инструмента от разработчика игры, который заменяет оффлайн-решения",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать инструмент для настройки чувствительности в Apex Legends без интернета",
-      "first_step": "Создать репозиторий на GitHub с базовой версией конвертера и документацией"
+      "idea": "Создать инструмент для редактирования профилей в играх, например, чувствительности в Apex Legends",
+      "first_step": "Создать репозиторий на GitHub с базовым скриптом для редактирования конфигов"
      },
      {
-      "channel": "продукт на основе технологии",
-      "idea": "Разработать планировщик экипажа для War Thunder, работающий без подключения к сети",
-      "first_step": "Найти и адаптировать существующий код из репозиториев, добавить интерфейс и тесты"
+      "channel": "игра в Roblox",
+      "idea": "Интегрировать инструмент в мод для Roblox, позволяющий настраивать параметры игры без интернета",
+      "first_step": "Проверить, есть ли в Roblox-моде возможность работы с локальными конфигурациями"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Подготовить обзор популярных офлайн-инструментов для настройки игр на Windows",
-      "first_step": "Собрать список 5–7 инструментов из GitHub, проанализировать их функции и структуру"
+      "idea": "Предоставить обучающий курс по использованию оффлайн-инструментов для игроков",
+      "first_step": "Собрать 5 примеров инструментов из GitHub и оформить их в виде сравнительной таблицы"
      }
     ],
-    "cheap_bet": "Создать репозиторий на GitHub с базовой версией конвертера и документацией",
-    "title_ru": "Офлайн-инструменты для Windows",
+    "cheap_bet": "Создать репозиторий на GitHub с базовым скриптом для редактирования конфигов",
+    "title_ru": "Оффлайн-инструменты для игр на Windows",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "script gui",
+   "label": "script gui",
+   "now": 31,
+   "by_source": {
+    "github": 31
+   },
+   "by_kind": {
+    "research": 0,
+    "builder": 31,
+    "talk": 0
+   },
+   "expected": 0.76,
+   "growth": 4.187,
+   "acceleration": 1.382,
+   "n_kinds": 1,
+   "builder_weight": 97.71,
+   "stars_per_day": 261.9,
+   "novelty": 0.88,
+   "focus": 1.0,
+   "specificity": 0.4,
+   "weeks_seen": 2,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.8,
+    29.61
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     31
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "now"
+   ],
+   "parts": {
+    "growth": 0.979,
+    "acceleration": 0.965,
+    "diversity": 0.0,
+    "builders": 0.908,
+    "media_gap": 0.5,
+    "toy_test": 0.2,
+    "novelty": 0.88,
+    "focus": 1.0
+   },
+   "score": 72.5,
+   "aliases": [
+    "luau hub"
+   ],
+   "examples": [
+    {
+     "source": "github",
+     "title": "Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui: Automates soccer farming with a PC GUI and on-screen match info.",
+     "url": "https://github.com/Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui",
+     "snippet": "egal-script illegal-soccer illegal-soccer-auto illegal-soccer-auto-farm-macro-pc illegal-soccer-auto-farm-macro-pc-s illegal-soccer-autofarm illegal-soccer-roblox illegal-soccer-roblox-script illegal-soccer-script",
+     "meta": {
+      "stars": 79,
+      "stars_per_day": 13.8
+     }
+    },
+    {
+     "source": "github",
+     "title": "dhruvil8945/steal-an-anime-pack-script-gui-nodemir: NodeMIR GUI manages anime pack script controls in-game.",
+     "url": "https://github.com/dhruvil8945/steal-an-anime-pack-script-gui-nodemir",
+     "snippet": "l-an-anime-pack steal-an-anime-pack-script steal-an-anime-pack-script-gui steal-an-anime-pack-script-gui-x64 steal-anime steal-anime-pack steal-anime-roblox steal-anime-script steal-script",
+     "meta": {
+      "stars": 79,
+      "stars_per_day": 13.8
+     }
+    },
+    {
+     "source": "github",
+     "title": "jr-mask/anime-crusaders-x-script-gui: Anime Crusaders X script GUI keeps game info and controls visible while you play.",
+     "url": "https://github.com/jr-mask/anime-crusaders-x-script-gui",
+     "snippet": "anime-crusaders anime-crusaders-roblox anime-crusaders-script anime-crusaders-x anime-crusaders-x-autofarm anime-crusaders-x-roblox-script anime-crusaders-x-script anime-crusaders-x-script-gui anime-script",
+     "meta": {
+      "stars": 78,
+      "stars_per_day": 13.6
+     }
+    }
+   ],
+   "fit": 0.2,
+   "fit_domain": "games",
+   "domains": [
+    "Lua",
+    "HTML",
+    "C++"
+   ],
+   "earn": 8.0,
+   "learn": 7.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 0,
+    "skeptic": 0,
+    "enthusiast": 0,
+    "examples": []
+   },
+   "toy_score": 0.2,
+   "media": null,
+   "media_gap": 0.5,
+   "llm_title": "Графический интерфейс скрипта (Script GUI)",
+   "llm_what": "графический интерфейс для управления скриптами в играх",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 804
+    },
+    "domain": {
+     "domain": "scriptgui.com",
+     "free": true
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 804 репозиториев · домен scriptgui.com свободен",
+   "analysis": {
+    "what": "Графический интерфейс скрипта (Script GUI) — инструмент, который позволяет встраивать в игры визуальные панели управления, например, для автоматизации действий или отображения игровой информации. Используется в играх, таких как Roblox и Minecraft, для управления скриптами.",
+    "why_now": "31 упоминание за неделю при ожидаемых 0.76, рост в 18.2 раза",
+    "earn_why": "Можно быстро создать и продать готовые GUI-модули для автоматизации в играх",
+    "learn_why": "Знание Script GUI позволяет быстро встраивать автоматизацию в игровые проекты",
+    "kill_criteria": "Отсутствие активных разработок в GitHub в течение 2 недель или снижение упоминаний до 1 за неделю",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Создать готовый инструмент для автоматизации действий в играх с визуальным интерфейсом",
+      "first_step": "Создать минимальный рабочий пример с GUI в Roblox или Minecraft"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Описать принципы работы Script GUI и его применение в автоматизации игровых процессов",
+      "first_step": "Собрать 3 примера из GitHub и проанализировать их структуру"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать мод для Minecraft, в котором GUI используется для управления скриптами",
+      "first_step": "Найти базовый код в GitHub и адаптировать его под Minecraft"
+     }
+    ],
+    "cheap_bet": "Создать минимальный рабочий пример с GUI в Roblox или Minecraft",
+    "title_ru": "Графический интерфейс скрипта (Script GUI)",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1101,21 +1329,21 @@
    "label": "avengers",
    "lane": "культура и мемы",
    "kind": "тема",
-   "now": 4,
+   "now": 5,
    "expected": 0.0,
    "growth": 0.0,
    "novelty": 0.7,
    "hops": 3,
-   "metric_label": "4 объектов на 3 платформах: Polymarket, Google Trends, Википедия",
+   "metric_label": "5 объектов на 3 платформах: Polymarket, Google Trends, Википедия",
    "by_source": {
+    "wikipedia": 3,
     "trends": 1,
-    "polymarket": 1,
-    "wikipedia": 2
+    "polymarket": 1
    },
-   "score": 88,
+   "score": 92,
    "parts": {
     "hops": 0.67,
-    "items": 0.67
+    "items": 0.83
    },
    "examples": [
     {
@@ -1124,16 +1352,7 @@
      "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
      "snippet": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron",
      "meta": {
-      "value": "591 тыс. просмотров Википедии за неделю"
-     }
-    },
-    {
-     "source": "polymarket",
-     "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-     "url": "https://polymarket.com/market/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-     "snippet": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www.boxofficemojo.com/year/2026/?grossesOption=calendarGrosses once data for December 31 is made available. \n\nNote: This market is about the movie's domestic calendar gr",
-     "meta": {
-      "value": "108 тыс. долларов оборота за сутки"
+      "value": "636 тыс. просмотров Википедии за неделю"
      }
     },
     {
@@ -1142,25 +1361,43 @@
      "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
      "snippet": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be a direct sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen M",
      "meta": {
-      "value": "108 тыс. просмотров Википедии за неделю"
+      "value": "126 тыс. просмотров Википедии за неделю"
+     }
+    },
+    {
+     "source": "polymarket",
+     "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+     "url": "https://polymarket.com/market/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+     "snippet": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www.boxofficemojo.com/year/2026/?grossesOption=calendarGrosses once data for December 31 is made available. \n\nNote: This market is about the movie's domestic calendar gr",
+     "meta": {
+      "value": "105 тыс. долларов оборота за сутки"
+     }
+    },
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Endgame",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+     "snippet": "",
+     "meta": {
+      "value": "79 тыс. просмотров Википедии за неделю"
      }
     },
     {
      "source": "trends",
-     "title": "avengers",
-     "url": "https://trends.google.com/trends/explore?q=avengers",
-     "snippet": "Avengers Doomsday sets new Indian advance booking record with Rs 167 crore",
+     "title": "avengers the kang dynasty",
+     "url": "https://trends.google.com/trends/explore?q=avengers%20the%20kang%20dynasty",
+     "snippet": "Avengers: Doomsday Debuts New Battle Footage in a Real Housewives Crossover",
      "meta": {
-      "value": "1000 поисковых запросов за сутки (оценка Google)"
+      "value": "100 поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
    "aliases": [
     "doomsday"
    ],
-   "fit": 0.25,
-   "fit_domain": "trading",
-   "earn": 6.0,
+   "fit": 0.2,
+   "fit_domain": "games",
+   "earn": 7.0,
    "learn": 8.0,
    "stars_per_day": 0,
    "llm_title": "Мем «Avengers»",
@@ -1174,48 +1411,48 @@
      "count": 10
     },
     "github": {
-     "count": 13291
+     "count": 13306
     },
     "domain": {
      "domain": "avengers.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 4 · Steam: 10 игр · GitHub: 13291 репозиториев · домен avengers.com занят",
+   "occupancy_text": "моды Minecraft: 4 · Steam: 10 игр · GitHub: 13306 репозиториев · домен avengers.com занят",
    "analysis": {
-    "what": "Мем «Avengers» — это интернет-явление, связанное с предполагаемыми фильмами о команде «Avengers», включая «Avengers: Doomsday» и «Avengers: Secret Wars». В тренде — не конкретный персонаж, а целая серия фильмов, которые уже обсуждаются как будущие проекты.",
-    "why_now": "На Google Trends — 1000 поисковых запросов в сутки; на Polymarket — рынок на 108 тыс. долларов оборота; в Википедии — 591 тыс. просмотров за неделю для «Doomsday», 108 тыс. — для «Secret Wars».",
-    "earn_why": "Мем имеет высокую вовлеченность, но не прямой доход — только если появится официальный фильм или продукт",
-    "learn_why": "Для понимания контекста мема важно знать, как работают мемы в киноиндустрии и как формируются ожидания",
-    "kill_criteria": "Появление официального анонса фильма «Avengers: Doomsday» от Marvel Studios или отсутствие поисковых запросов на Google Trends в течение 3 дней",
+    "what": "Мем о фильмах «Avengers» — это интернет-явление, связанное с предполагаемыми сиквелами, такими как «Avengers: Doomsday» и «Avengers: Secret Wars», которое активно обсуждается в Википедии, на Google Trends и на Polymarket.",
+    "why_now": "В Википедии за неделю 636 тыс. просмотров за статью о «Doomsday», 126 тыс. — о «Secret Wars», на Polymarket — 105 тыс. долларов оборота за сутки на рынок, где «Doomsday» станет самым прибыльным фильмом 2026 года.",
+    "earn_why": "Мемы с высокой вовлечённостью могут стать основой для контента в играх и модах, где есть активная аудитория",
+    "learn_why": "Знание структуры мемов и их связи с киноиндустрией позволяет быстро адаптировать контент",
+    "kill_criteria": "Падение просмотров в Википедии на 70% и отсутствие новых запросов на Google Trends в течение 7 дней",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать игру в Roblox, где игроки управляют персонажами «Avengers» в сценарии борьбы с Doomsday",
-      "first_step": "Найти 3-5 готовых шаблонов сценариев в YouTube и скопировать их в Roblox-проект"
+      "idea": "Создать игру в Roblox, где игроки участвуют в сценариях с «Avengers: Doomsday» и «Secret Wars»",
+      "first_step": "Найти 3-5 сценариев из мемов и превратить их в игровые уровни"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft с персонажами и сценариями из фильмов «Avengers: Doomsday» и «Secret Wars»",
-      "first_step": "Проверить, есть ли готовые текстуры и модели в Minecraft-сообществе на Reddit или GitHub"
+      "idea": "Создать моды для Minecraft, где персонажи «Avengers» вступают в битву с кибер-врагами",
+      "first_step": "Создать базовый мод с персонажами и сценарием боя в стиле мемов"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с календарем выхода фильмов и прогнозами по сборам",
-      "first_step": "Создать HTML-страницу с данными из Polymarket и Википедии, добавить кнопку «Посмотреть прогноз»"
+      "idea": "Создать простой веб-сайт с календарем фильмов и прогнозами по доходам на основе данных из Polymarket",
+      "first_step": "Создать страницу с топ-фильмами и графиком прогноза по обороту"
      }
     ],
-    "cheap_bet": "Найти 3-5 готовых шаблонов сценариев в YouTube и скопировать их в Roblox-проект",
+    "cheap_bet": "Найти 3-5 сценариев из мемов и превратить их в игровые уровни",
     "title_ru": "Мем «Avengers»",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:what time is the strictly come dancing semi-final starting tonight and why was the schedule changed",
-   "label": "what time is the strictly come dancing semi-final starting tonight and why was the schedule changed",
+   "term": "trends:classificações de coventry city x aston villa",
+   "label": "classificações de coventry city x aston villa",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
@@ -1243,9 +1480,9 @@
    "examples": [
     {
      "source": "trends",
-     "title": "what time is the strictly come dancing semi-final starting tonight and why was the schedule changed",
-     "url": "https://trends.google.com/trends/explore?q=what%20time%20is%20the%20strictly%20come%20dancing%20semi-final%20starting%20tonight%20and%20why%20was%20the%20schedule%20changed",
-     "snippet": "Strictly Come Dancing: the semi-final – live",
+     "title": "classificações de coventry city x aston villa",
+     "url": "https://trends.google.com/trends/explore?q=classificações%20de%20coventry%20city%20x%20aston%20villa",
+     "snippet": "Coventry City 0-6 Aston Villa: Nicolas Jackson scores hat-trick in big Premier League win",
      "meta": {
       "value": "10 тыс. поисковых запросов за сутки (оценка Google)"
      }
@@ -1255,54 +1492,50 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 4.0,
-   "learn": 6.0,
+   "learn": 5.0,
    "stars_per_day": 0,
-   "llm_title": "Время начала полуфинала Strictly и причина смены расписания",
-   "llm_what": "вопрос о времени начала и причинах смены графика полуфинала танцевальной программы",
+   "llm_title": "Результаты матча Коувентри — Астон Вилла",
+   "llm_what": "поисковый запрос о результатах матча между Коувентри Сити и Астон Вилла",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
     "modrinth": {
-     "count": 7
+     "count": 0
     },
     "steam": {
      "count": 0
     },
     "github": {
-     "count": 8
-    },
-    "domain": {
-     "domain": "whattimeisthe.com",
-     "free": false
+     "count": 0
     }
    },
-   "occupancy_text": "моды Minecraft: 7 · Steam: 0 игр · GitHub: 8 репозиториев · домен whattimeisthe.com занят",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев",
    "analysis": {
-    "what": "Пользователи ищут время начала полуфинала телешоу «Strictly Come Dancing» и причину смены расписания. Вопрос стал популярным в интернете, особенно в контексте живого трансляции.",
-    "why_now": "10 тыс. поисковых запросов в сутки (оценка Google)",
-    "earn_why": "Мемы с телешоу не приносят прямого дохода без контента, но могут быть использованы в коммерческих играх или модах",
-    "learn_why": "Понимание культурных трендов в телешоу помогает предсказывать всплески интереса",
-    "kill_criteria": "Снижение поисковых запросов до 1 тыс. в сутки или отсутствие обновлений в течение 3 дней",
+    "what": "Мем о результатах матча между Коувентри и Астон Виллой, в котором Коувентри проиграл 0:6, с упором на гол Николаса Джексона, который забил три гола. В тренде — визуализация или шутки с результатами, часто в стиле «мем-фото» или «мем-текст». ",
+    "why_now": "10 тыс. поисковых запросов в сутки — рост на фоне матча в Премьер-лиге, который прошёл 10 дней назад.",
+    "earn_why": "Мемы с результатами матчей могут быть быстро использованы в контенте, но без прямой коммерции — доход ограничен.",
+    "learn_why": "Понимание структуры мемов после матча помогает в создании контента, но не требует глубоких знаний футбола.",
+    "kill_criteria": "Снижение поисковых запросов до 500 в сутки или исчезновение из Google Trends в течение 3 дней.",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки угадывают время начала полуфинала и получают баллы за правильный ответ",
-      "first_step": "Найти официальный график трансляции и создать простую сцену в Roblox с таймером"
+      "idea": "Создать мини-игру, где игроки выбирают результаты матча и «предсказывают» победу, с визуализацией гола Джексона",
+      "first_step": "Создать простой скрипт в Roblox с текстом и кнопками: «Коувентри 0-6 Астон Вилла»"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где в мире появляется табличка с временем полуфинала",
-      "first_step": "Создать текстовый ассет с временем и вставить его в мод для Minecraft"
+      "idea": "Создать мод в Minecraft с текстом и изображением матча, где игроки видят результаты и голы",
+      "first_step": "Найти или создать текстуру с результатом 0-6 и вставить в Minecraft-мод"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с актуальным временем полуфинала и причиной смены расписания",
-      "first_step": "Зарегистрировать домен whattimeisthe.com и разместить базу данных с актуальными данными"
+      "idea": "Создать простой сайт с визуализацией матча и шутками, где пользователи вводят свои прогнозы",
+      "first_step": "Создать HTML-страницу с текстом и кнопкой «Предсказать результат»"
      }
     ],
-    "cheap_bet": "Найти официальный график трансляции и создать простую сцену в Roblox с таймером",
-    "title_ru": "Время начала полуфинала Strictly и причина смены расписания",
+    "cheap_bet": "Создать простой скрипт в Roblox с текстом и кнопками: «Коувентри 0-6 Астон Вилла»",
+    "title_ru": "Результаты матча Коувентри — Астон Вилла",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1349,7 +1582,7 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 2.0,
-   "learn": 1.0,
+   "learn": 3.0,
    "stars_per_day": 0,
    "llm_title": "Плекативные числа",
    "llm_what": "мемная математическая концепция: числа с вертикальной линией",
@@ -1362,66 +1595,66 @@
      "count": 0
     },
     "github": {
-     "count": 7
+     "count": 8
     },
     "domain": {
      "domain": "pleccativenumbers.com",
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 7 репозиториев · домен pleccativenumbers.com свободен",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 8 репозиториев · домен pleccativenumbers.com свободен",
    "analysis": {
     "what": "Плекативные числа — фантастическая математическая концепция, где числа обозначаются малой вертикальной линией перед ними. Создана как ироничный мем в интернете.",
     "why_now": "16 новая запись в базе мемов",
     "earn_why": "Мем не имеет прямого коммерческого применения",
-    "learn_why": "Нет необходимости в глубоких знаниях математики",
+    "learn_why": "Сложно получить пользу от знания без контекста использования",
     "kill_criteria": "Нет новых записей в базе мемов в течение 3 недель",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки должны распознавать и использовать плекативные числа в условиях логических задач",
-      "first_step": "Найти 1–2 примера использования в контексте математических головоломок"
+      "idea": "Создать мини-игру, где игроки должны распознавать и использовать плекативные числа в вычислениях",
+      "first_step": "Найти 2–3 примера использования в контексте игры и прототипировать сценарий"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где плекативные числа появляются в виде визуальных эффектов при решении задач",
-      "first_step": "Проверить, есть ли в GitHub репозитории с примерами модов для Minecraft"
+      "idea": "Создать мод для Minecraft, где плекативные числа визуально отображаются в блоках",
+      "first_step": "Проверить, есть ли в GitHub репозитории с аналогичными модами и скопировать структуру"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с объяснением и интерактивными примерами использования плекативных чисел",
-      "first_step": "Проверить, что домен pleccativenumbers.com свободен"
+      "idea": "Создать простой веб-сайт с объяснением и интерактивными примерами плекативных чисел",
+      "first_step": "Проверить, что домен pleccativenumbers.com свободен и оформить его"
      }
     ],
-    "cheap_bet": "Найти 1–2 примера использования в контексте математических головоломок",
+    "cheap_bet": "Найти 2–3 примера использования в контексте игры и прототипировать сценарий",
     "title_ru": "Плекативные числа",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:barcelona x",
-   "label": "barcelona x",
+   "term": "trends:jameson williams",
+   "label": "jameson williams",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
-   "value": 5000,
+   "value": 10000,
    "expected": 50.0,
-   "growth": 5.09,
+   "growth": 6.07,
    "novelty": 1.0,
-   "metric_label": "5000 поисковых запросов за сутки (оценка Google) · новое в списке",
+   "metric_label": "10 тыс. поисковых запросов за сутки (оценка Google) · новое в списке",
    "by_source": {
     "trends": 1
    },
-   "score": 84.5,
+   "score": 84.6,
    "spark": [
     0,
     0,
     0,
     0,
-    5000
+    10000
    ],
    "parts": {
     "growth": 1.0,
@@ -1431,73 +1664,73 @@
    "examples": [
     {
      "source": "trends",
-     "title": "barcelona x",
-     "url": "https://trends.google.com/trends/explore?q=barcelona%20x",
-     "snippet": "Málaga x Barcelona: onde assistir ao vivo, horário, palpite e prováveis escalações do jogo de LALIGA",
+     "title": "jameson williams",
+     "url": "https://trends.google.com/trends/explore?q=jameson%20williams",
+     "snippet": "Fantasy football rankings for Week 14: Wide receiver",
      "meta": {
-      "value": "5000 поисковых запросов за сутки (оценка Google)"
+      "value": "10 тыс. поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 4.0,
-   "learn": 3.0,
+   "earn": 6.0,
+   "learn": 8.0,
    "stars_per_day": 0,
-   "llm_title": "Barcelona X",
-   "llm_what": "мем или синтез вирусного события с Барселоной",
+   "llm_title": "Jameson Williams — фан-рейтинг",
+   "llm_what": "фэндом фанатского рейтинга в фантастическом футболе",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
     "modrinth": {
      "count": 0
     },
     "steam": {
-     "count": 1
+     "count": 0
     },
     "github": {
-     "count": 6
+     "count": 1
     },
     "domain": {
-     "domain": "barcelonax.com",
+     "domain": "jamesonwilliams.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 1 игр · GitHub: 6 репозиториев · домен barcelonax.com занят",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 1 репозиториев · домен jamesonwilliams.com занят",
    "analysis": {
-    "what": "Мем «Barcelona X» — это интернет-явление, связанное с футбольным матчем между Барселоной и Малагой, где «X» обозначает неизвестного или неопределённого игрока. В тренде — поисковые запросы о времени, трансляции и прогнозах игры.",
-    "why_now": "5000 поисковых запросов в сутки (оценка Google)",
-    "earn_why": "Мемы с низкой вовлечённостью и нестабильной популярностью не приносят стабильного дохода",
-    "learn_why": "Понимание мемов в спорте помогает в анализе культурных трендов, но не даёт прямого преимущества в бизнесе",
-    "kill_criteria": "Снижение поисковых запросов до 1000 в сутки и исчезновение в Google Trends",
+    "what": "Мем о человеке по имени Jameson Williams, который в интернете стал ассоциироваться с рейтингами в фан-футболе, особенно в контексте оценки вратарей и полевых игроков. Сейчас он популярен как фан-рейтинг в фан-футболе, где пользователи обсуждают его мнение.",
+    "why_now": "10 тыс. поисковых запросов в сутки (оценка Google)",
+    "earn_why": "Мемы с фан-рейтингами могут быть использованы в контенте, но требуют активного участия сообщества",
+    "learn_why": "Понимание структуры фан-рейтингов и их популярности в фан-футболе важно для создания контента",
+    "kill_criteria": "Снижение поисковых запросов до 1 тыс. в сутки или исчезновение в Google Trends",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки выбирают «Barcelona X» как игрока в матче",
-      "first_step": "Найти в Roblox существующие мемы с футбольными персонажами и скопировать их структуру"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где «Barcelona X» — это необычный игрок или объект",
-      "first_step": "Проверить, есть ли в GitHub репозитории с мемами футбольных персонажей в Minecraft"
+      "idea": "Создать мини-игру, где игроки голосуют за лучших игроков по аналогии с рейтингами Jameson Williams",
+      "first_step": "Найти 2–3 примера фан-рейтингов в фан-футболе и перенести их в формат игры"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой сайт с таймлайном, прогнозами и трансляцией матча",
-      "first_step": "Забронировать домен barcelonax.com и создать базовую страницу с информацией о матче"
+      "idea": "Создать простой веб-сайт с рейтингами игроков, похожим на формат, который использует Jameson Williams",
+      "first_step": "Зарегистрировать домен jamesonwilliams.com и создать базу данных с примерами рейтингов"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод для Minecraft, где игроки могут вводить данные о своих фан-рейтингах и видеть их визуализацию",
+      "first_step": "Найти 1–2 готовых шаблона в Minecraft и адаптировать под рейтинговые данные"
      }
     ],
-    "cheap_bet": "Найти в Roblox существующие мемы с футбольными персонажами и скопировать их структуру",
-    "title_ru": "Barcelona X",
+    "cheap_bet": "Найти 2–3 примера фан-рейтингов в фан-футболе и перенести их в формат игры",
+    "title_ru": "Jameson Williams — фан-рейтинг",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "steam:2694490",
-   "label": "Path of Exile 2",
+   "term": "steam:4157840",
+   "label": "Chuzzle 2",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
@@ -1525,8 +1758,8 @@
    "examples": [
     {
      "source": "steam",
-     "title": "Path of Exile 2",
-     "url": "https://store.steampowered.com/app/2694490",
+     "title": "Chuzzle 2",
+     "url": "https://store.steampowered.com/app/4157840",
      "snippet": "",
      "meta": {
       "value": "100 место в популярных новинках"
@@ -1536,55 +1769,55 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 2.0,
-   "learn": 5.0,
+   "earn": 6.0,
+   "learn": 7.0,
    "stars_per_day": 0,
-   "llm_title": "Путь исключений 2",
-   "llm_what": "новая игра в жанре RPG с элементами стратегии и персонажей",
+   "llm_title": "Chuzzle 2",
+   "llm_what": "новая игра-пазл в жанре логических головоломок",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
     "modrinth": {
-     "count": 1
+     "count": 0
     },
     "steam": {
-     "count": 9
+     "count": 1
     },
     "github": {
-     "count": 882
+     "count": 0
     },
     "domain": {
-     "domain": "pathofexile2.com",
-     "free": false
+     "domain": "chuzzle2.com",
+     "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 1 · Steam: 9 игр · GitHub: 882 репозиториев · домен pathofexile2.com занят",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 1 игр · GitHub: 0 репозиториев · домен chuzzle2.com свободен",
    "analysis": {
-    "what": "Новая игра под названием «Путь исключений 2» появилась в списке популярных новинок на Steam. Это новое игровое приложение, которое пока не имеет официального статуса, но уже присутствует в каталоге Steam.",
-    "why_now": "Появилось на 100-м месте в популярных новинках на Steam — это показатель роста визуальной заметности.",
-    "earn_why": "Мало перспектив для прямого дохода — игра не подтверждена, нет активных пользователей",
-    "learn_why": "Механики и концепция игры могут быть полезны для понимания игрового дизайна",
-    "kill_criteria": "Удаление из списка новинок Steam или отсутствие активных пользователей в течение 2 недель",
+    "what": "Игра Chuzzle 2 — новая игра в жанре логических головоломок, которая заняла 100-е место в списке популярных новинок на Steam.",
+    "why_now": "В списке новинок Steam — 100-е место, что указывает на рост внимания к новым играм в категории головоломок.",
+    "earn_why": "Можно быстро создать копию и запустить в Roblox, где есть масса игроков, но без прямой коммерческой поддержки",
+    "learn_why": "Нужно понимать механику головоломок и структуру игрового процесса, что важно для разработки",
+    "kill_criteria": "Удаление из списка новинок Steam или отсутствие новых пользователей в течение 3 недель",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-версию «Пути исключений 2» в Roblox как модульный геймплей",
-      "first_step": "Проверить, есть ли в Roblox аналогичные механики и тематика"
+      "idea": "Создать аналог Chuzzle 2 в Roblox с механикой сбора кубиков и улучшения уровня",
+      "first_step": "Проверить, есть ли в Roblox аналоги похожих игр и найти их структуру"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, вдохновлённый механиками «Пути исключений 2»",
-      "first_step": "Изучить механики игры и найти аналогичные элементы в Minecraft"
+      "idea": "Создать мод для Minecraft, где игроки собирают кубики похоже на Chuzzle 2",
+      "first_step": "Найти базовые механики и визуальные элементы игры для копирования"
      },
      {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с описанием и гайдами по игре",
-      "first_step": "Создать базовую страницу на домене pathofexile2.com"
+      "channel": "игра в Roblox",
+      "idea": "Разработать мини-игру в Roblox, где игроки собирают кубики, чтобы улучшать свои уровни",
+      "first_step": "Создать прототип с базовой механикой сбора и улучшения"
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox аналогичные механики и тематика",
-    "title_ru": "Путь исключений 2",
+    "cheap_bet": "Проверить, есть ли в Roblox аналоги похожих игр и найти их структуру",
+    "title_ru": "Chuzzle 2",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1684,8 +1917,8 @@
    }
   },
   {
-   "term": "steam:4873130",
-   "label": "MMOS: MMO Simulator",
+   "term": "steam:2694490",
+   "label": "Path of Exile 2",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
@@ -1713,8 +1946,8 @@
    "examples": [
     {
      "source": "steam",
-     "title": "MMOS: MMO Simulator",
-     "url": "https://store.steampowered.com/app/4873130",
+     "title": "Path of Exile 2",
+     "url": "https://store.steampowered.com/app/2694490",
      "snippet": "",
      "meta": {
       "value": "99 место в популярных новинках"
@@ -1725,61 +1958,66 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 7.0,
-   "learn": 4.0,
+   "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "MMO-симулятор",
-   "llm_what": "симулятор MMO-игр в стиле онлайн-миров",
+   "llm_title": "Путь исключений 2",
+   "llm_what": "новая игра в жанре RPG с элементами стратегии и персонализации",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
-     "count": 0
+     "count": 1
     },
     "steam": {
-     "count": 4
+     "count": 9
     },
     "github": {
-     "count": 0
+     "count": 919
     },
     "domain": {
-     "domain": "mmosmmosimulator.com",
-     "free": true
+     "domain": "pathofexile2.com",
+     "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 4 игр · GitHub: 0 репозиториев · домен mmosmmosimulator.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 1 · Steam: 9 игр · GitHub: 919 репозиториев · домен pathofexile2.com занят",
    "analysis": {
-    "what": "Игра MMOS: MMO Simulator — симулятор, где игроки создают и управляют своими мирами в стиле MMORPG. Входит в список новинок на Steam.",
-    "why_now": "99-е место в популярных новинках на Steam — показывает рост внимания к новым симуляторам.",
-    "earn_why": "Можно быстро создать и запустить игру в Roblox или мод для Minecraft, где есть активный пользовательский интерес",
-    "learn_why": "Для понимания механик симуляции и MMO-архитектуры нужно изучить базовые принципы, но не требуется глубокая экспертиза",
-    "kill_criteria": "Упадет в топе Steam ниже 100-го места и не появится в новых списках за 2 недели",
-    "stage": "разгон",
+    "what": "Новая игра под названием «Путь исключений 2» появилась в Steam и заняла 99-е место в списке популярных новинок. Это новое продолжение популярного жанра RPG с элементами стратегии и сложной механики.",
+    "why_now": "Появилось в новинках Steam — 99-е место, что указывает на рост внимания в течение недели.",
+    "earn_why": "Можно быстро создать мод или мини-игру, используя существующую механику, и продавать как ассеты.",
+    "learn_why": "Знание механик сложных RPG-игр позволяет быстро адаптировать их в новых проектах.",
+    "kill_criteria": "Удаление из списка новинок Steam или отсутствие новых обновлений в течение 2 недель",
+    "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать аналог MMOS: MMO Simulator в Roblox для игроков, интересующихся симуляцией миросоздания",
-      "first_step": "Проверить, есть ли в Roblox аналоги схожих игр и найти паттерны пользовательского поведения"
+      "idea": "Создать мини-версию «Пути исключений 2» в Roblox с простыми механиками и визуальной стилизацией",
+      "first_step": "Проверить, есть ли в Roblox-сообществе интерес к RPG-играм с элементами стратегии"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, где игроки создают свои миры в стиле MMO",
-      "first_step": "Найти базовые моды, связанные с симуляцией и миром, и протестировать концепцию в тестовой группе"
+      "idea": "Разработать мод для Minecraft, имитирующий механику «Пути исключений 2»",
+      "first_step": "Найти в GitHub репозитории с кодом или концептами, похожими на механику игры"
      },
      {
-      "channel": "игра в Roblox",
-      "idea": "Создать мини-игру в Roblox, где игроки строят и управляют своими серверами",
-      "first_step": "Создать прототип с базовыми функциями: создание, управление, взаимодействие"
+      "channel": "продукт на основе технологии",
+      "idea": "Создать инструмент для генерации сценариев в RPG-играх, используя механику «Пути исключений 2»",
+      "first_step": "Проанализировать открытые репозитории на GitHub, где есть код игры"
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox аналоги схожих игр и найти паттерны пользовательского поведения",
-    "title_ru": "MMO-симулятор",
+    "cheap_bet": "Проверить, есть ли в Roblox-сообществе интерес к RPG-играм с элементами стратегии",
+    "title_ru": "Путь исключений 2",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "steam:5076320",
-   "label": "Carpet Daddy",
+   "term": "steam:4873130",
+   "label": "MMOS: MMO Simulator",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
@@ -1807,8 +2045,8 @@
    "examples": [
     {
      "source": "steam",
-     "title": "Carpet Daddy",
-     "url": "https://store.steampowered.com/app/5076320",
+     "title": "MMOS: MMO Simulator",
+     "url": "https://store.steampowered.com/app/4873130",
      "snippet": "",
      "meta": {
       "value": "98 место в популярных новинках"
@@ -1819,249 +2057,93 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 4.0,
-   "learn": 3.0,
+   "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "Carpet Daddy",
-   "llm_what": "игра про уходящий ковер и рост домашнего хозяйства",
+   "llm_title": "MMO-симулятор",
+   "llm_what": "симулятор MMO-игр в стиле онлайн-миров",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
     "modrinth": {
      "count": 0
     },
     "steam": {
-     "count": 2
+     "count": 4
     },
     "github": {
      "count": 0
     },
     "domain": {
-     "domain": "carpetdaddy.com",
-     "free": false
+     "domain": "mmosmmosimulator.com",
+     "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 2 игр · GitHub: 0 репозиториев · домен carpetdaddy.com занят",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 4 игр · GitHub: 0 репозиториев · домен mmosmmosimulator.com свободен",
    "analysis": {
-    "what": "Carpet Daddy — это игра в стиле Minecraft, где игроки создают и управляют домашними животными, в частности, котами, на основе мода. В тренде — новое появление в списке популярных новинок на Steam.",
-    "why_now": "98-е место в популярных новинках на Steam",
-    "earn_why": "Моды и игры в Minecraft могут привлекать сообщество, но без активного контента и пользовательского вовлечения дохода мало",
-    "learn_why": "Понимание механик и пользовательского поведения в играх с котами может быть полезно, но не является стратегически важным",
-    "kill_criteria": "Удаление из списка популярных новинок на Steam или отсутствие активных пользователей в течение 2 недель",
+    "what": "Игра MMOS: MMO Simulator — симулятор, где игроки создают и управляют своими мирами в стиле MMORPG. Входит в список популярных новинок на Steam.",
+    "why_now": "98-е место в популярных новинках на Steam — показатель роста в новинках, но не в топе.",
+    "earn_why": "Мало игроков, но потенциал в нише симуляций",
+    "learn_why": "Нужно понимать механики симуляции и управление ресурсами",
+    "kill_criteria": "Упадёт на 100-м месте в новинках или исчезнет из списка Steam в течение 2 недель",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать аналогичную игру в Roblox с котами и элементами домашнего ухода",
-      "first_step": "Проверить, есть ли в Roblox моды или игры с подобной тематикой"
+      "idea": "Создать аналог MMOS: MMO Simulator в Roblox для широкой аудитории",
+      "first_step": "Проверить, есть ли в Roblox аналогичные симуляторы и найти паттерны в их дизайне"
      },
      {
-      "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, основанный на концепции Carpet Daddy",
-      "first_step": "Найти базовые ассеты и механики из оригинальной игры"
+      "channel": "игра в Roblox",
+      "idea": "Разработать мод для Minecraft, имитирующий симуляцию MMORPG-мира",
+      "first_step": "Найти в Minecraft моды с элементами симуляции и прототипировать простой сценарий"
      },
      {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать сайт с информацией о моде и его установке",
-      "first_step": "Занять домен carpetdaddy.com и разместить базовую документацию"
+      "channel": "игра в Roblox",
+      "idea": "Создать мини-игру в Roblox, где игроки строят и управляют своими серверами",
+      "first_step": "Создать базовую сцену с элементами управления и распределения ресурсов"
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox моды или игры с подобной тематикой",
-    "title_ru": "Carpet Daddy",
+    "cheap_bet": "Проверить, есть ли в Roblox аналогичные симуляторы и найти паттерны в их дизайне",
+    "title_ru": "MMO-симулятор",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "coingecko:pons",
-   "label": "Pons (PONS)",
+   "term": "polymarket:561277",
+   "label": "Will John N. Kennedy win the 2028 US Presidential Election?",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
-   "value": 15,
-   "expected": 0.5,
-   "growth": 3.42,
+   "value": 839070.87,
+   "expected": 39000.2,
+   "growth": 2.97,
    "novelty": 1.0,
-   "metric_label": "15 место в поисковых трендах CoinGecko · новое в списке",
-   "by_source": {
-    "coingecko": 1
-   },
-   "score": 85.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    15
-   ],
-   "parts": {
-    "growth": 1.0,
-    "rank": 1.0,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "coingecko",
-     "title": "Pons (PONS)",
-     "url": "https://www.coingecko.com/en/coins/pons",
-     "snippet": "",
-     "meta": {
-      "value": "15 место в поисковых трендах CoinGecko"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
-   "earn": 7.0,
-   "learn": 5.0,
-   "stars_per_day": 0,
-   "llm_title": "Криптовалюта PONS",
-   "llm_what": "криптовалюта PONS с ростом интереса в поиске",
-   "llm_kind": "рыночная возможность",
-   "analysis": {
-    "what": "Криптовалюта PONS входит в топ-15 поисковых трендов на CoinGecko, что указывает на рост интереса к ней среди пользователей.",
-    "why_now": "15 место в поисковых трендах CoinGecko",
-    "earn_why": "Можно быстро получить доход, если вовлечься в торговлю с высокой волатильностью",
-    "learn_why": "Для понимания рыночной динамики и поведения инвесторов важно изучать поисковые тренды",
-    "kill_criteria": "Падение позиции ниже 100-го места в поисковых трендах CoinGecko или отсутствие новых запросов в течение 2 недель",
-    "stage": "зарождение",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "рыночная ставка",
-      "idea": "Поставить ставку на рост цены PONS в криптовалютном рынке",
-      "first_step": "Проверить исторические данные и объемы торгов на CoinGecko"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Создать позицию в крипто-портфолио с учетом роста интереса к PONS",
-      "first_step": "Оценить риски и коэффициенты волатильности"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Разработать рекламу или контент, ориентированный на новую популярность PONS",
-      "first_step": "Проанализировать топ-поисковые запросы и ключевые фразы"
-     }
-    ],
-    "cheap_bet": "Проверить исторические данные и объемы торгов на CoinGecko",
-    "title_ru": "Криптовалюта PONS",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "coingecko:avalanche-2",
-   "label": "Avalanche (AVAX)",
-   "lane": "рынки",
-   "kind": "объект",
-   "now": 1,
-   "value": 11,
-   "expected": 0.5,
-   "growth": 3.0,
-   "novelty": 1.0,
-   "metric_label": "11 место в поисковых трендах CoinGecko · новое в списке",
-   "by_source": {
-    "coingecko": 1
-   },
-   "score": 77.7,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    11
-   ],
-   "parts": {
-    "growth": 1.0,
-    "rank": 0.71,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "coingecko",
-     "title": "Avalanche (AVAX)",
-     "url": "https://www.coingecko.com/en/coins/avalanche-2",
-     "snippet": "",
-     "meta": {
-      "value": "11 место в поисковых трендах CoinGecko"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
-   "earn": 7.0,
-   "learn": 6.0,
-   "stars_per_day": 0,
-   "llm_title": "Avalanche (AVAX)",
-   "llm_what": "коин-актив с ростом интереса на рынке криптовалют",
-   "llm_kind": "рыночная возможность",
-   "analysis": {
-    "what": "Интерес к криптовалюте Avalanche (AVAX) растёт, так как она заняла 11-е место в поисковых трендах на CoinGecko.",
-    "why_now": "Avalanche заняла 11-е место в поисковых трендах на CoinGecko — это новое появление в списке.",
-    "earn_why": "Можно быстро использовать данные для поиска перспективных криптовалют",
-    "learn_why": "Для понимания рыночных трендов важно уметь анализировать поисковые запросы",
-    "kill_criteria": "Упадёт на 5 позиций в поисковых трендах или исчезнет из списка",
-    "stage": "зарождение",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "рыночная ставка",
-      "idea": "Поставить ставку на рост цены AVAX в ближайшие недели",
-      "first_step": "Проверить исторические данные и объемы поисковых запросов на CoinGecko"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Создать стратегию для инвестирования в AVAX на основе трендов поиска",
-      "first_step": "Собрать данные о поисковых запросах и сравнить с другими криптовалютами"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Разработать предложение для инвесторов о потенциале AVAX",
-      "first_step": "Проанализировать топ-10 поисковых трендов на CoinGecko"
-     }
-    ],
-    "cheap_bet": "Проверить исторические данные и объемы поисковых запросов на CoinGecko",
-    "title_ru": "Avalanche (AVAX)",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "polymarket:561288",
-   "label": "Will Stephen Miller win the 2028 US Presidential Election?",
-   "lane": "рынки",
-   "kind": "объект",
-   "now": 1,
-   "value": 492380.0,
-   "expected": 40782.3,
-   "growth": 2.23,
-   "novelty": 1.0,
-   "metric_label": "492 тыс. долларов оборота за сутки · новое в списке",
+   "metric_label": "839 тыс. долларов оборота за сутки · новое в списке",
    "by_source": {
     "polymarket": 1
    },
-   "score": 76.3,
+   "score": 84.7,
    "spark": [
     0,
     0,
     0,
     0,
-    492380.0
+    839070.87
    ],
    "parts": {
-    "growth": 0.74,
+    "growth": 0.99,
     "rank": 1.0,
     "novelty": 1.0
    },
    "examples": [
     {
      "source": "polymarket",
-     "title": "Will Stephen Miller win the 2028 US Presidential Election?",
-     "url": "https://polymarket.com/market/will-stephen-miller-win-the-2028-us-presidential-election",
+     "title": "Will John N. Kennedy win the 2028 US Presidential Election?",
+     "url": "https://polymarket.com/market/will-john-n-kennedy-win-the-2028-us-presidential-election",
      "snippet": "The 2028 US Presidential Election is scheduled to take place on November 7, 2028.\n\nThis market will resolve to the person who wins the 2028 US Presidential Election.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources cal",
      "meta": {
-      "value": "492 тыс. долларов оборота за сутки"
+      "value": "839 тыс. долларов оборота за сутки"
      }
     }
    ],
@@ -2072,74 +2154,230 @@
    "learn": 7.0,
    "stars_per_day": 0,
    "llm_title": "Выборы президента США 2028 года",
-   "llm_what": "ставка на победу Стивена Миллера на президентских выборах 2028 года",
+   "llm_what": "ставка на победу Джона Н. Кеннеди на выборах 2028 года",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Прогнозирование результата выборов президента США 2028 года через рынок биржевых контрактов, где участники ставят на победу кандидата Стивена Миллера. Сумма оборота за сутки — 492 тысячи долларов.",
-    "why_now": "Новый рынок с оборотом 492 тыс. долларов в сутки появился в Polymarket — это первое упоминание в данных.",
-    "earn_why": "Можно быстро получить доход, если угадать результат, но рынок пока не имеет фиксированного результата.",
-    "learn_why": "Знание о структуре рынков прогнозирования помогает понимать, как формируются оценки.",
-    "kill_criteria": "Оборот рынка снизится до 0 или исчезнет из-за отсутствия участников.",
+    "what": "Прогноз на результат выборов президента США в 2028 году, где участники ставят деньги на победу определённого кандидата.",
+    "why_now": "Новый рынок с оборотом 839 тыс. долларов в сутки появился в Polymarket.",
+    "earn_why": "Можно быстро получить доход, если угадать результат, но риски высоки из-за неопределённости.",
+    "learn_why": "Знание рыночных механизмов и поведения участников помогает прогнозировать тренды.",
+    "kill_criteria": "Оборот снизится до 0 или рынок будет закрыт без активной торговли.",
     "stage": "зарождение",
     "window": "месяцы",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Создать ставку на победу Стивена Миллера в 2028 году, используя биржевые контракты.",
-      "first_step": "Проверить, есть ли уже ставки на кандидата в Polymarket и определить текущую цену."
+      "idea": "Сделать ставку на победу Джона Н. Кеннеди на выборах 2028 года",
+      "first_step": "Открыть ставку на Polymarket и ввести сумму в 100 долларов"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать анонс или отчёт о текущем обороте рынка с упоминанием 492 тыс. долларов в сутки.",
-      "first_step": "Собрать данные о ставках и дате голосования (7 ноября 2028 года) из описания."
+      "idea": "Анализировать динамику ставок для выявления скрытых предпочтений",
+      "first_step": "Проверить исторические данные по ставкам на кандидатов в Polymarket"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Провести анализ корреляции между оборотом и публичными заявлениями кандидата.",
-      "first_step": "Найти источники, упомянутые в описании (Associated Press, Fox News, NBC)."
+      "idea": "Создать отчёт о вероятностях победы кандидатов на основе оборота",
+      "first_step": "Собрать данные по обороту и количеству ставок за последние 7 дней"
      }
     ],
-    "cheap_bet": "Проверить, есть ли уже ставки на кандидата в Polymarket и определить текущую цену.",
+    "cheap_bet": "Открыть ставку на Polymarket и ввести сумму в 100 долларов",
     "title_ru": "Выборы президента США 2028 года",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "polymarket:3128768",
-   "label": "Iran full airspace closure by December 31?",
+   "term": "coingecko:bitway",
+   "label": "Bitway (BTW)",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
-   "value": 227556.55703900006,
-   "expected": 40782.3,
-   "growth": 1.34,
+   "value": 14,
+   "expected": 0.5,
+   "growth": 3.32,
    "novelty": 1.0,
-   "metric_label": "228 тыс. долларов оборота за сутки · новое в списке",
+   "metric_label": "14 место в поисковых трендах CoinGecko · новое в списке",
    "by_source": {
-    "polymarket": 1
+    "coingecko": 1
    },
-   "score": 65.4,
+   "score": 83.2,
    "spark": [
     0,
     0,
     0,
     0,
-    227556.55703900006
+    14
    ],
    "parts": {
-    "growth": 0.45,
-    "rank": 0.97,
+    "growth": 1.0,
+    "rank": 0.93,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "coingecko",
+     "title": "Bitway (BTW)",
+     "url": "https://www.coingecko.com/en/coins/bitway",
+     "snippet": "",
+     "meta": {
+      "value": "14 место в поисковых трендах CoinGecko"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 6.0,
+   "learn": 7.0,
+   "stars_per_day": 0,
+   "llm_title": "Bitway (BTW)",
+   "llm_what": "коин-актив с ростом интереса в поисковых трендах",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Интерес к криптовалюте Bitway (BTW) растёт, она заняла 14 место в поисковых трендах на CoinGecko.",
+    "why_now": "Bitway заняла 14 место в поисковых трендах CoinGecko — это новое появление в списке.",
+    "earn_why": "Можно быстро использовать данные для торговли или анализа, если есть доступ к данным CoinGecko",
+    "learn_why": "Для понимания рыночных движений важно знать, как работают поисковые тренды в криптовалютах",
+    "kill_criteria": "Упадет на 10-й позиции в поисковых трендах CoinGecko или исчезнет из списка",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "Поставить ставку на рост Bitway (BTW) в криптовалютном рынке",
+      "first_step": "Проверить текущую рыночную капитализацию и объем торгов на CoinGecko"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Создать аналитический отчёт о росте интереса к BTW",
+      "first_step": "Собрать данные о поисковых трендах и объемах поисковых запросов"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Оценить потенциал Bitway как инвестиции в криптовалюту",
+      "first_step": "Проанализировать топ-10 криптовалют на CoinGecko и сравнить с BTW"
+     }
+    ],
+    "cheap_bet": "Проверить текущую рыночную капитализацию и объем торгов на CoinGecko",
+    "title_ru": "Bitway (BTW)",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "coingecko:sui",
+   "label": "Sui (SUI)",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 13,
+   "expected": 0.6,
+   "growth": 3.11,
+   "novelty": 0.75,
+   "metric_label": "13 место в поисковых трендах CoinGecko · рост ×8,6",
+   "by_source": {
+    "coingecko": 1
+   },
+   "score": 75.0,
+   "spark": [
+    0,
+    0,
+    0,
+    1,
+    13
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.86,
+    "novelty": 0.75
+   },
+   "examples": [
+    {
+     "source": "coingecko",
+     "title": "Sui (SUI)",
+     "url": "https://www.coingecko.com/en/coins/sui",
+     "snippet": "",
+     "meta": {
+      "value": "13 место в поисковых трендах CoinGecko"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 7.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "Sui (SUI) — криптовалюта",
+   "llm_what": "коин-актив на блокчейне Sui с ростом интереса",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Sui (SUI) — криптовалюта, которая стала 13-й по популярности в поиске на CoinGecko.",
+    "why_now": "рост в 8,6 раза в поисковых трендах",
+    "earn_why": "возможно быстро получить доход при активной торговле",
+    "learn_why": "нужно понимать динамику криптовалютных трендов и рыночные сигналы",
+    "kill_criteria": "отсутствие роста поисковых запросов в течение 3 дней подряд",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "поставить ставку на рост цены SUI в ближайшие недели",
+      "first_step": "проверить текущий уровень объема торгов и поддержку на графике"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "создать позицию в крипто-портфолио с учетом роста интереса к SUI",
+      "first_step": "оценить риски и коэффициенты волатильности по данным CoinGecko"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "предложить SUI как альтернативу в инвестиционном обзоре",
+      "first_step": "собрать данные о росте поисковых запросов и сравнить с другими криптовалютами"
+     }
+    ],
+    "cheap_bet": "проверить текущий уровень объема торгов и поддержку на графике",
+    "title_ru": "Sui (SUI) — криптовалюта",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "polymarket:2771325",
+   "label": "Will Aston Villa win the 2026-27 English Premier League (EPL) Championship?",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 403014.61,
+   "expected": 39000.2,
+   "growth": 2.04,
+   "novelty": 1.0,
+   "metric_label": "403 тыс. долларов оборота за сутки · новое в списке",
+   "by_source": {
+    "polymarket": 1
+   },
+   "score": 73.1,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    403014.61
+   ],
+   "parts": {
+    "growth": 0.68,
+    "rank": 0.96,
     "novelty": 1.0
    },
    "examples": [
     {
      "source": "polymarket",
-     "title": "Iran full airspace closure by December 31?",
-     "url": "https://polymarket.com/market/iran-full-airspace-closure-by-december-31-20260727170429885",
-     "snippet": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA “general closure” refers to a cancellation or suspension o",
+     "title": "Will Aston Villa win the 2026-27 English Premier League (EPL) Championship?",
+     "url": "https://polymarket.com/market/will-aston-villa-win-the-2026-27-english-premier-league-epl-championship-20260701200428751",
+     "snippet": "This market will resolve according to the team that wins the 2026-27 English Premier League (EPL) Championship.\n\nIf at any point it becomes impossible for a listed team to win the 2026-27 English Premier League (EPL) Championship per the rules of English Premier League (EPL) (e.g., they are eliminat",
      "meta": {
-      "value": "228 тыс. долларов оборота за сутки"
+      "value": "403 тыс. долларов оборота за сутки"
      }
     }
    ],
@@ -2149,36 +2387,36 @@
    "earn": 8.0,
    "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "Закрытие воздушного пространства Ирана",
-   "llm_what": "ставка на полную закрытие воздушного пространства Ирана",
+   "llm_title": "Ставка на победу Астон Виллы в Премьер-лиге",
+   "llm_what": "ставка на победу Астон Виллы в Премьер-лиге 2026–27",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Маркетплейс Polymarket предлагает бет на то, что Иран закроет своё воздушное пространство полностью до 31 декабря. Если закрытие не связано только с погодой, рынок решит в пользу «Да».",
-    "why_now": "В списке 228 тыс. долларов оборота за сутки — новое значение, что указывает на рост интереса.",
-    "earn_why": "Можно быстро получить доход, если рынок движется в сторону «Да»",
-    "learn_why": "Понимание бет-рынков и политических рисков важно для прогнозирования",
-    "kill_criteria": "Рынок перейдёт в «Нет» без объяснений, и оборот за сутки упадёт ниже 100 тыс. долларов",
+    "what": "Люди ставят на то, что Астон Вилла выиграет Премьер-лигу в 2026–27 году. Это рынок, где участники делают ставки на исход матча, и сумма оборота растёт.",
+    "why_now": "Оборот достиг 403 тыс. долларов в сутки — новый уровень в списке.",
+    "earn_why": "Можно быстро получить доход, если ставка растёт и становится популярной",
+    "learn_why": "Знание структуры рынков ставок помогает понимать, как формируются прогнозы",
+    "kill_criteria": "Сумма оборота снизится до 0 или станет невозможным для Астон Виллы выиграть по правилам лиги",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Сделать ставку на закрытие воздушного пространства Ирана до 31 декабря",
-      "first_step": "Проверить актуальность данных о текущем состоянии воздушного пространства Ирана и включить ставку на Polymarket"
+      "idea": "Создать ставку на победу Астон Виллы в Премьер-лиге и отслеживать динамику оборота",
+      "first_step": "Открыть ставку на Polymarket и проверить текущий уровень оборота"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать альтернативную ставку на частичное закрытие воздушного пространства",
-      "first_step": "Определить критерии частичного закрытия и добавить в ставку"
+      "idea": "Создать анонс с прогнозом и привлечь людей, интересующихся футбольными ставками",
+      "first_step": "Найти актуальные новости о Астон Вилле и опубликовать их в соцсетях"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать прогноз на динамику закрытия в зависимости от политических событий",
-      "first_step": "Связать ставку с ключевыми событиями (например, международные конфликты)"
+      "idea": "Создать индикатор, который отслеживает изменения в ставках на Астон Виллу",
+      "first_step": "Собрать данные с Polymarket и построить график оборота за последние 7 дней"
      }
     ],
-    "cheap_bet": "Проверить актуальность данных о текущем состоянии воздушного пространства Ирана и включить ставку на Polymarket",
-    "title_ru": "Закрытие воздушного пространства Ирана",
+    "cheap_bet": "Открыть ставку на Polymarket и проверить текущий уровень оборота",
+    "title_ru": "Ставка на победу Астон Виллы в Премьер-лиге",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -2187,62 +2425,61 @@
  "outside": [],
  "wave": [
   {
-   "term": "vision language action",
-   "label": "vision language action",
-   "now": 149,
+   "term": "gradio",
+   "label": "gradio",
+   "now": 202,
    "by_source": {
-    "arxiv": 143,
-    "github": 5,
-    "huggingface": 1
+    "github": 1,
+    "huggingface": 201
    },
    "by_kind": {
-    "research": 143,
-    "builder": 6,
+    "research": 0,
+    "builder": 202,
     "talk": 0
    },
-   "expected": 83.61,
-   "growth": 0.826,
-   "acceleration": 0.485,
-   "n_kinds": 2,
-   "builder_weight": 16.24,
-   "stars_per_day": 23.5,
-   "novelty": 0.0,
-   "focus": 0.32,
-   "specificity": 0.22,
-   "weeks_seen": 11,
+   "expected": 111.93,
+   "growth": 0.846,
+   "acceleration": -1.009,
+   "n_kinds": 1,
+   "builder_weight": 423.45,
+   "stars_per_day": 1.3,
+   "novelty": 0.5,
+   "focus": 1.0,
+   "specificity": 1.0,
+   "weeks_seen": 5,
    "series": [
-    88.76,
-    66.56,
-    62.9,
-    61.1,
-    53.23,
-    90.34,
-    5.41,
-    148.99,
-    138.26
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    221.62,
+    209.09,
+    362.42,
+    179.5,
+    192.93
    ],
    "series_by_kind": {
     "research": [
-     92,
-     66,
-     58,
-     60,
-     45,
-     86,
      0,
-     161,
-     143
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
     ],
     "builder": [
-     3,
      0,
-     2,
-     2,
-     4,
-     3,
-     3,
-     5,
-     6
+     0,
+     0,
+     0,
+     204,
+     206,
+     201,
+     200,
+     202
     ],
     "talk": [
      0,
@@ -2269,62 +2506,62 @@
    ]
   },
   {
-   "term": "language action",
-   "label": "language action",
-   "now": 152,
+   "term": "image text",
+   "label": "image text",
+   "now": 129,
    "by_source": {
-    "arxiv": 146,
-    "github": 5,
-    "huggingface": 1
+    "arxiv": 20,
+    "github": 2,
+    "huggingface": 107
    },
    "by_kind": {
-    "research": 146,
-    "builder": 6,
+    "research": 20,
+    "builder": 109,
     "talk": 0
    },
-   "expected": 86.02,
-   "growth": 0.814,
-   "acceleration": 0.492,
+   "expected": 75.03,
+   "growth": 0.774,
+   "acceleration": -0.305,
    "n_kinds": 2,
-   "builder_weight": 16.24,
-   "stars_per_day": 23.5,
+   "builder_weight": 333.04,
+   "stars_per_day": 33.1,
    "novelty": 0.0,
-   "focus": 0.29,
-   "specificity": 0.22,
+   "focus": 0.75,
+   "specificity": 0.16,
    "weeks_seen": 11,
    "series": [
-    94.37,
-    71.6,
-    62.9,
-    62.09,
-    54.32,
-    92.37,
-    5.41,
-    150.78,
-    141.04
+    12.15,
+    17.14,
+    18.87,
+    10.84,
+    127.1,
+    122.82,
+    185.72,
+    130.14,
+    123.21
    ],
    "series_by_kind": {
     "research": [
-     98,
-     71,
-     58,
-     60,
-     46,
-     88,
+     13,
+     15,
+     15,
+     10,
+     20,
+     16,
      0,
-     163,
-     146
+     23,
+     20
     ],
     "builder": [
-     3,
      0,
      2,
      3,
-     4,
-     3,
-     3,
-     5,
-     6
+     1,
+     97,
+     105,
+     103,
+     122,
+     109
     ],
     "talk": [
      0,
@@ -2353,25 +2590,25 @@
   {
    "term": "action model",
    "label": "action models",
-   "now": 118,
+   "now": 105,
    "by_source": {
-    "arxiv": 114,
+    "arxiv": 101,
     "github": 4
    },
    "by_kind": {
-    "research": 114,
+    "research": 101,
     "builder": 4,
     "talk": 0
    },
-   "expected": 66.89,
-   "growth": 0.81,
-   "acceleration": 0.427,
+   "expected": 64.98,
+   "growth": 0.684,
+   "acceleration": 0.401,
    "n_kinds": 2,
-   "builder_weight": 10.75,
-   "stars_per_day": 18.0,
+   "builder_weight": 13.05,
+   "stars_per_day": 67.4,
    "novelty": 0.0,
-   "focus": 0.56,
-   "specificity": 0.17,
+   "focus": 0.6,
+   "specificity": 0.16,
    "weeks_seen": 11,
    "series": [
     75.68,
@@ -2382,7 +2619,7 @@
     78.16,
     9.02,
     123.86,
-    109.49
+    100.29
    ],
    "series_by_kind": {
     "research": [
@@ -2394,7 +2631,7 @@
      76,
      0,
      133,
-     114
+     101
     ],
     "builder": [
      3,
@@ -2432,61 +2669,62 @@
    ]
   },
   {
-   "term": "gradio",
-   "label": "gradio",
-   "now": 200,
+   "term": "vision language action",
+   "label": "vision language action",
+   "now": 131,
    "by_source": {
-    "github": 1,
-    "huggingface": 199
+    "arxiv": 126,
+    "github": 4,
+    "huggingface": 1
    },
    "by_kind": {
-    "research": 0,
-    "builder": 200,
+    "research": 126,
+    "builder": 5,
     "talk": 0
    },
-   "expected": 115.21,
-   "growth": 0.79,
-   "acceleration": -1.02,
-   "n_kinds": 1,
-   "builder_weight": 417.18,
-   "stars_per_day": 1.5,
-   "novelty": 0.5,
-   "focus": 1.0,
-   "specificity": 1.0,
-   "weeks_seen": 5,
+   "expected": 81.23,
+   "growth": 0.683,
+   "acceleration": 0.455,
+   "n_kinds": 2,
+   "builder_weight": 13.35,
+   "stars_per_day": 18.2,
+   "novelty": 0.0,
+   "focus": 0.34,
+   "specificity": 0.21,
+   "weeks_seen": 11,
    "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    221.62,
-    209.09,
-    362.42,
-    179.5,
-    185.58
+    88.76,
+    66.56,
+    62.9,
+    61.1,
+    53.23,
+    90.34,
+    5.41,
+    148.99,
+    125.12
    ],
    "series_by_kind": {
     "research": [
+     92,
+     66,
+     58,
+     60,
+     45,
+     86,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
+     161,
+     126
     ],
     "builder": [
+     3,
      0,
-     0,
-     0,
-     0,
-     204,
-     206,
-     201,
-     200,
-     200
+     2,
+     2,
+     4,
+     3,
+     3,
+     5,
+     5
     ],
     "talk": [
      0,
@@ -2513,62 +2751,62 @@
    ]
   },
   {
-   "term": "image text",
-   "label": "image text",
-   "now": 132,
+   "term": "language action",
+   "label": "language action",
+   "now": 134,
    "by_source": {
-    "arxiv": 19,
-    "github": 3,
-    "huggingface": 110
+    "arxiv": 128,
+    "github": 5,
+    "huggingface": 1
    },
    "by_kind": {
-    "research": 19,
-    "builder": 113,
+    "research": 128,
+    "builder": 6,
     "talk": 0
    },
-   "expected": 77.23,
-   "growth": 0.766,
-   "acceleration": -0.306,
+   "expected": 83.57,
+   "growth": 0.675,
+   "acceleration": 0.463,
    "n_kinds": 2,
-   "builder_weight": 345.27,
-   "stars_per_day": 39.5,
+   "builder_weight": 18.35,
+   "stars_per_day": 72.0,
    "novelty": 0.0,
-   "focus": 0.76,
-   "specificity": 0.15,
+   "focus": 0.31,
+   "specificity": 0.21,
    "weeks_seen": 11,
    "series": [
-    12.15,
-    17.14,
-    18.87,
-    10.84,
-    127.1,
-    122.82,
-    185.72,
-    130.14,
-    122.48
+    94.37,
+    71.6,
+    62.9,
+    62.09,
+    54.32,
+    92.37,
+    5.41,
+    150.78,
+    127.98
    ],
    "series_by_kind": {
     "research": [
-     13,
-     15,
-     15,
-     10,
-     20,
-     16,
+     98,
+     71,
+     58,
+     60,
+     46,
+     88,
      0,
-     23,
-     19
+     163,
+     128
     ],
     "builder": [
+     3,
      0,
      2,
      3,
-     1,
-     97,
-     105,
-     103,
-     122,
-     113
+     4,
+     3,
+     3,
+     5,
+     6
     ],
     "talk": [
      0,
@@ -2602,9 +2840,14 @@
    "reason": "технология, метод или инструмент, известно давно: официальная версия операционной системы Windows для устройств"
   },
   {
+   "term": "win32 api",
+   "lane": "технологии",
+   "reason": "технология, метод или инструмент, известно давно: интерфейс программирования для Windows, позволяющий взаимодействовать с системой"
+  },
+  {
    "term": "net framework",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: платформа .NET для разработки и выполнения приложений"
+   "reason": "технология, метод или инструмент, известно давно: платформа .NET для разработки приложений"
   },
   {
    "term": "account needed",
@@ -2612,14 +2855,14 @@
    "reason": "шаблонная фраза или обычное слово, известно давно: сообщение о необходимости регистрации для доступа к сервису"
   },
   {
-   "term": "riemann hypothesis",
-   "lane": "культура и мемы",
-   "reason": "новые данные или научный проект, известно давно: гипотеза в математике о расположении нулей дзета-функции"
-  },
-  {
    "term": "david lisnard",
    "lane": "культура и мемы",
-   "reason": "имя, компания или разовая новость, новое: французский кандидат на президентство"
+   "reason": "имя, компания или разовая новость, известно давно: французский политик, бывший председатель городского совета Канна"
+  },
+  {
+   "term": "Killing of Jacky Jie Cai Liang",
+   "lane": "культура и мемы",
+   "reason": "имя, компания или разовая новость, новое: событие: убийство Джеки Цай Ляньга в метро Нью-Йорка"
   }
  ]
 }

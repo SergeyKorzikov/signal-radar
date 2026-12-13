@@ -1026,10 +1026,12 @@
   "first_week": "2026-W47",
   "first_seen": "2026-11-21",
   "weeks": [
-   "2026-W47"
+   "2026-W47",
+   "2026-W50"
   ],
   "scores": [
-   77.7
+   77.7,
+   75.0
   ],
   "lane": "рынки"
  },
@@ -1115,7 +1117,7 @@
   ],
   "scores": [
    71,
-   88
+   92
   ],
   "lane": "культура и мемы"
  },
@@ -2927,7 +2929,7 @@
   ],
   "scores": [
    81.4,
-   85.6
+   79.2
   ],
   "lane": "технологии"
  },
@@ -3471,7 +3473,7 @@
    "2026-W50"
   ],
   "scores": [
-   78.7
+   72.5
   ],
   "lane": "технологии"
  },
@@ -3495,7 +3497,7 @@
    "2026-W50"
   ],
   "scores": [
-   72.5
+   72.6
   ],
   "lane": "технологии"
  },
@@ -3555,7 +3557,7 @@
    "2026-W50"
   ],
   "scores": [
-   85.0
+   84.7
   ],
   "lane": "игры"
  },
@@ -3591,7 +3593,7 @@
    "2026-W50"
   ],
   "scores": [
-   81.4
+   83.2
   ],
   "lane": "рынки"
  },
@@ -3639,7 +3641,7 @@
    "2026-W50"
   ],
   "scores": [
-   52.1
+   52.9
   ],
   "lane": "наука"
  },
@@ -3699,7 +3701,7 @@
    "2026-W50"
   ],
   "scores": [
-   84.7
+   84.5
   ],
   "lane": "игры"
  },
@@ -3748,6 +3750,78 @@
   ],
   "scores": [
    65.4
+  ],
+  "lane": "рынки"
+ },
+ "lean kernel": {
+  "label": "lean kernel",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-13",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   48.7
+  ],
+  "lane": "наука"
+ },
+ "trends:classificações de coventry city x aston villa": {
+  "label": "classificações de coventry city x aston villa",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-13",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:jameson williams": {
+  "label": "jameson williams",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-13",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:4157840": {
+  "label": "Chuzzle 2",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-13",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "polymarket:561277": {
+  "label": "Will John N. Kennedy win the 2028 US Presidential Election?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-13",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:2771325": {
+  "label": "Will Aston Villa win the 2026-27 English Premier League (EPL) Championship?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-13",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   73.1
   ],
   "lane": "рынки"
  }
