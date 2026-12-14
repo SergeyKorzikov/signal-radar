@@ -2929,7 +2929,7 @@
   ],
   "scores": [
    81.4,
-   79.2
+   79.5
   ],
   "lane": "технологии"
  },
@@ -3449,7 +3449,7 @@
    "2026-W50"
   ],
   "scores": [
-   68.2
+   81.2
   ],
   "lane": "рынки"
  },
@@ -3461,7 +3461,7 @@
    "2026-W50"
   ],
   "scores": [
-   48.9
+   48.3
   ],
   "lane": "наука"
  },
@@ -3605,7 +3605,7 @@
    "2026-W50"
   ],
   "scores": [
-   76.8
+   78.3
   ],
   "lane": "рынки"
  },
@@ -3641,7 +3641,7 @@
    "2026-W50"
   ],
   "scores": [
-   52.9
+   49.3
   ],
   "lane": "наука"
  },
@@ -3653,7 +3653,7 @@
    "2026-W50"
   ],
   "scores": [
-   79.6
+   74.4
   ],
   "lane": "технологии"
  },
@@ -3822,6 +3822,138 @@
   ],
   "scores": [
    73.1
+  ],
+  "lane": "рынки"
+ },
+ "liveness detection": {
+  "label": "liveness detection",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   75.5
+  ],
+  "lane": "технологии"
+ },
+ "cohere transcribe": {
+  "label": "cohere transcribe",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   72.9
+  ],
+  "lane": "технологии"
+ },
+ "trends:hull city": {
+  "label": "hull city",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:benfica - braga": {
+  "label": "benfica - braga",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:benfica vs braga": {
+  "label": "benfica vs braga",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:5533400": {
+  "label": "Dropnauts",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://noshuio.itch.io/minato": {
+  "label": "Minato",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "steam:3585490": {
+  "label": "Standard Procedures",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "steam:4551060": {
+  "label": "Salt and Soil: A Frontier Family Sim",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "polymarket:561242": {
+  "label": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   82.7
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:mira-3": {
+  "label": "Mira (MIRA)",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   81.4
   ],
   "lane": "рынки"
  }
