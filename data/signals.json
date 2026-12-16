@@ -2929,7 +2929,7 @@
   ],
   "scores": [
    81.4,
-   79.5
+   83.0
   ],
   "lane": "технологии"
  },
@@ -3425,7 +3425,7 @@
    "2026-W50"
   ],
   "scores": [
-   84.1
+   84.6
   ],
   "lane": "рынки"
  },
@@ -3653,7 +3653,7 @@
    "2026-W50"
   ],
   "scores": [
-   74.4
+   80.7
   ],
   "lane": "технологии"
  },
@@ -3949,6 +3949,126 @@
   "label": "Mira (MIRA)",
   "first_week": "2026-W50",
   "first_seen": "2026-12-14",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   81.4
+  ],
+  "lane": "рынки"
+ },
+ "id verification": {
+  "label": "id verification",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-16",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   80.1
+  ],
+  "lane": "технологии"
+ },
+ "тема:doomsday": {
+  "label": "doomsday",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-16",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   88
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:meghan, duchess of sussex": {
+  "label": "meghan, duchess of sussex",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-16",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:3045200": {
+  "label": "Beatblock",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-16",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://akilargie.itch.io/my-fiance-is-a-fiend": {
+  "label": "My Fiancé is a Fiend [DEMO]",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-16",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "steam:3793190": {
+  "label": "American Truck Simulator - Road Trip: RAM &amp; Dodge",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-16",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "steam:3216520": {
+  "label": "Sandcastle",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-16",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "polymarket:691340": {
+  "label": "AI bubble burst in 2026?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-16",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:2243300": {
+  "label": "Will Chicago Bulls win the 2027 NBA Finals?",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-16",
+  "weeks": [
+   "2026-W50"
+  ],
+  "scores": [
+   82.7
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:frax-share": {
+  "label": "Frax (prev. FXS) (FRAX)",
+  "first_week": "2026-W50",
+  "first_seen": "2026-12-16",
   "weeks": [
    "2026-W50"
   ],
