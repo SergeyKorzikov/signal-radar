@@ -342,10 +342,12 @@
   "first_week": "2026-W46",
   "first_seen": "2026-11-15",
   "weeks": [
-   "2026-W46"
+   "2026-W46",
+   "2026-W51"
   ],
   "scores": [
-   67
+   67,
+   63
   ],
   "lane": "рынки"
  },
@@ -2925,11 +2927,13 @@
   "first_seen": "2026-12-07",
   "weeks": [
    "2026-W49",
-   "2026-W50"
+   "2026-W50",
+   "2026-W51"
   ],
   "scores": [
    81.4,
-   77.2
+   77.2,
+   71.4
   ],
   "lane": "технологии"
  },
@@ -3650,10 +3654,12 @@
   "first_week": "2026-W50",
   "first_seen": "2026-12-12",
   "weeks": [
-   "2026-W50"
+   "2026-W50",
+   "2026-W51"
   ],
   "scores": [
-   80.7
+   80.7,
+   73.1
   ],
   "lane": "технологии"
  },
@@ -4170,6 +4176,162 @@
   ],
   "scores": [
    69.6
+  ],
+  "lane": "рынки"
+ },
+ "pro tool audio": {
+  "label": "pro tools audio",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   80.2
+  ],
+  "lane": "технологии"
+ },
+ "desktop connector": {
+  "label": "desktop connector",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   71.9
+  ],
+  "lane": "технологии"
+ },
+ "trends:mumbai city vs mohun bagan": {
+  "label": "mumbai city vs mohun bagan",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:कुलदीप यादव": {
+  "label": "कुलदीप यादव",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:நீதிமன்றம்": {
+  "label": "நீதிமன்றம்",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "kym:elvis-pompadour-fetish": {
+  "label": "Elvis Pompadour Fetish",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   81.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:1459800": {
+  "label": "Fakutori",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "steam:5337420": {
+  "label": "Hardpack Rally",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.2
+  ],
+  "lane": "игры"
+ },
+ "itch:https://swordandquill.itch.io/soulblaze": {
+  "label": "Soulblaze",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   83.5
+  ],
+  "lane": "игры"
+ },
+ "roblox:10781159079": {
+  "label": "Siren Head: INVASION",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   82.4
+  ],
+  "lane": "игры"
+ },
+ "polymarket:561992": {
+  "label": "Will Katie Britt win the 2028 Republican presidential nomination?",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:notcoin": {
+  "label": "Notcoin (NOT)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:genlayer": {
+  "label": "GenLayer (GEN)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-17",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   81.4
   ],
   "lane": "рынки"
  }
