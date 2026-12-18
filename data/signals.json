@@ -1115,11 +1115,13 @@
   "first_seen": "2026-11-22",
   "weeks": [
    "2026-W47",
-   "2026-W50"
+   "2026-W50",
+   "2026-W51"
   ],
   "scores": [
    71,
-   92
+   92,
+   96
   ],
   "lane": "культура и мемы"
  },
@@ -3659,7 +3661,7 @@
   ],
   "scores": [
    80.7,
-   73.1
+   71.9
   ],
   "lane": "технологии"
  },
@@ -4187,7 +4189,7 @@
    "2026-W51"
   ],
   "scores": [
-   80.2
+   80.1
   ],
   "lane": "технологии"
  },
@@ -4199,7 +4201,7 @@
    "2026-W51"
   ],
   "scores": [
-   71.9
+   73.4
   ],
   "lane": "технологии"
  },
@@ -4332,6 +4334,150 @@
   ],
   "scores": [
    81.4
+  ],
+  "lane": "рынки"
+ },
+ "game composer": {
+  "label": "game composers",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   72.0
+  ],
+  "lane": "технологии"
+ },
+ "trends:ipva 2027": {
+  "label": "ipva 2027",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:gst": {
+  "label": "gst",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:carlsberg india ipo gmp today": {
+  "label": "carlsberg india ipo gmp today",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:4522670": {
+  "label": "PBA Pro Bowling 2027",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://rosesrot.itch.io/killer-chat": {
+  "label": "Killer Chat! Original Edition",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://dangen-entertainment.itch.io/turretgirls": {
+  "label": "TurretGirls",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.3
+  ],
+  "lane": "игры"
+ },
+ "roblox:10787667405": {
+  "label": "Giftsplosion",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   83.8
+  ],
+  "lane": "игры"
+ },
+ "coingecko:natix-network": {
+  "label": "NATIX Network (NATIX)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:561289": {
+  "label": "Will John McEntee win the 2028 US Presidential Election?",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   69.7
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:559658": {
+  "label": "Will Kamala Harris win the 2028 Democratic presidential nomination?",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   69.1
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:666861": {
+  "label": "Trump out as President before 2027?",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-18",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   66.1
   ],
   "lane": "рынки"
  }
