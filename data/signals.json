@@ -3440,10 +3440,12 @@
   "first_week": "2026-W50",
   "first_seen": "2026-12-10",
   "weeks": [
-   "2026-W50"
+   "2026-W50",
+   "2026-W51"
   ],
   "scores": [
-   85.0
+   85.0,
+   76.8
   ],
   "lane": "рынки"
  },
@@ -3742,10 +3744,12 @@
   "first_week": "2026-W50",
   "first_seen": "2026-12-12",
   "weeks": [
-   "2026-W50"
+   "2026-W50",
+   "2026-W51"
   ],
   "scores": [
-   76.3
+   76.3,
+   76.1
   ],
   "lane": "рынки"
  },
@@ -4189,7 +4193,7 @@
    "2026-W51"
   ],
   "scores": [
-   80.1
+   74.0
   ],
   "lane": "технологии"
  },
@@ -4201,7 +4205,7 @@
    "2026-W51"
   ],
   "scores": [
-   73.4
+   73.1
   ],
   "lane": "технологии"
  },
@@ -4393,7 +4397,7 @@
    "2026-W51"
   ],
   "scores": [
-   85.0
+   84.5
   ],
   "lane": "игры"
  },
@@ -4478,6 +4482,102 @@
   ],
   "scores": [
    66.1
+  ],
+  "lane": "рынки"
+ },
+ "openai skydive": {
+  "label": "openai skydive",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-19",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   77.3
+  ],
+  "lane": "технологии"
+ },
+ "ai model served": {
+  "label": "ai models served",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-19",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   73.1
+  ],
+  "lane": "технологии"
+ },
+ "trends:kusal mendis": {
+  "label": "kusal mendis",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-19",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:sl vs ind": {
+  "label": "sl vs ind",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-19",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:konyaspor - eyüpspor": {
+  "label": "konyaspor - eyüpspor",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-19",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:5489350": {
+  "label": "Galaxy Unwritten",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-19",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.7
+  ],
+  "lane": "игры"
+ },
+ "polymarket:1818700": {
+  "label": "Mark Ruffalo as Hulk?",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-19",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   82.8
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:render-token": {
+  "label": "Render (RENDER)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-19",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   77.7
   ],
   "lane": "рынки"
  }
