@@ -3986,12 +3986,14 @@
   "first_week": "2026-W50",
   "first_seen": "2026-12-16",
   "weeks": [
-   "2026-W50"
+   "2026-W50",
+   "2026-W51"
   ],
   "scores": [
-   88
+   88,
+   92
   ],
-  "lane": "культура и мемы"
+  "lane": "рынки"
  },
  "trends:meghan, duchess of sussex": {
   "label": "meghan, duchess of sussex",
@@ -4493,7 +4495,7 @@
    "2026-W51"
   ],
   "scores": [
-   77.3
+   84.4
   ],
   "lane": "технологии"
  },
@@ -4505,7 +4507,7 @@
    "2026-W51"
   ],
   "scores": [
-   73.1
+   72.6
   ],
   "lane": "технологии"
  },
@@ -4578,6 +4580,90 @@
   ],
   "scores": [
    77.7
+  ],
+  "lane": "рынки"
+ },
+ "trends:gençlerbirliği - çorum": {
+  "label": "gençlerbirliği - çorum",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-20",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:беспилотный летательный аппарат": {
+  "label": "беспилотный летательный аппарат",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-20",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:उत्तर प्रदेश": {
+  "label": "उत्तर प्रदेश",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-20",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "roblox:10701622575": {
+  "label": "[🌟X3 EVENT!] Steal an Anime Pack",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-20",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "steam:3399660": {
+  "label": "Ant Mill Inc",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-20",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "polymarket:2771337": {
+  "label": "Will Newcastle United win the 2026-27 English Premier League (EPL) Championship?",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-20",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:vechain": {
+  "label": "VeChain (VET)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-20",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   81.4
   ],
   "lane": "рынки"
  }
