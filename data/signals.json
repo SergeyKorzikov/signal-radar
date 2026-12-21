@@ -4195,7 +4195,7 @@
    "2026-W51"
   ],
   "scores": [
-   74.0
+   79.8
   ],
   "lane": "технологии"
  },
@@ -4351,7 +4351,7 @@
    "2026-W51"
   ],
   "scores": [
-   72.0
+   78.0
   ],
   "lane": "технологии"
  },
@@ -4495,7 +4495,7 @@
    "2026-W51"
   ],
   "scores": [
-   84.4
+   79.3
   ],
   "lane": "технологии"
  },
@@ -4507,7 +4507,7 @@
    "2026-W51"
   ],
   "scores": [
-   72.6
+   77.8
   ],
   "lane": "технологии"
  },
@@ -4555,7 +4555,7 @@
    "2026-W51"
   ],
   "scores": [
-   84.7
+   84.5
   ],
   "lane": "игры"
  },
@@ -4664,6 +4664,138 @@
   ],
   "scores": [
    81.4
+  ],
+  "lane": "рынки"
+ },
+ "trends:samsunspor - gaziantep fk": {
+  "label": "samsunspor - gaziantep fk",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "kym:new-cartoon-crush-unlocked": {
+  "label": "New Cartoon Crush Unlocked!",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:ığdır fk - vanspor fk": {
+  "label": "ığdır fk - vanspor fk",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:kim mulkey": {
+  "label": "kim mulkey",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:1038080": {
+  "label": "FortressCraft : Phoenix",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://retroarchofficial.itch.io/retroarch": {
+  "label": "RetroArch",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "roblox:10779859122": {
+  "label": "Thrift Off!",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "polymarket:3860600": {
+  "label": "Will Russia announce a new forced mobilization by December 31, 2026?",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:ondo-finance": {
+  "label": "Ondo (ONDO)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:home": {
+  "label": "HOME (HOME)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   81.4
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:peaq-2": {
+  "label": "peaq (PEAQ)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-21",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   71.1
   ],
   "lane": "рынки"
  }
