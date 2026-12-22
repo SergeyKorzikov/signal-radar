@@ -4195,7 +4195,7 @@
    "2026-W51"
   ],
   "scores": [
-   79.8
+   73.9
   ],
   "lane": "технологии"
  },
@@ -4351,7 +4351,7 @@
    "2026-W51"
   ],
   "scores": [
-   78.0
+   78.1
   ],
   "lane": "технологии"
  },
@@ -4483,7 +4483,7 @@
    "2026-W51"
   ],
   "scores": [
-   66.1
+   77.7
   ],
   "lane": "рынки"
  },
@@ -4495,7 +4495,7 @@
    "2026-W51"
   ],
   "scores": [
-   79.3
+   79.5
   ],
   "lane": "технологии"
  },
@@ -4555,7 +4555,7 @@
    "2026-W51"
   ],
   "scores": [
-   84.5
+   84.7
   ],
   "lane": "игры"
  },
@@ -4747,7 +4747,7 @@
    "2026-W51"
   ],
   "scores": [
-   84.5
+   84.7
   ],
   "lane": "игры"
  },
@@ -4796,6 +4796,114 @@
   ],
   "scores": [
    71.1
+  ],
+  "lane": "рынки"
+ },
+ "nsfw mod": {
+  "label": "nsfw mod",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-22",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   80.6
+  ],
+  "lane": "технологии"
+ },
+ "trends:dmc haber": {
+  "label": "dmc haber",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-22",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "kym:ai-saberspark-raised-fist": {
+  "label": "AI Saberspark Raised Fist",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-22",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:sa-w vs indw": {
+  "label": "sa-w vs indw",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-22",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:müge anlı 22 aralık 2026": {
+  "label": "müge anlı 22 aralık 2026",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-22",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "itch:https://ninjadalua.itch.io/exodus-checkmate": {
+  "label": "Exodus Checkmate",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-22",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "modrinth:v4kgcgji": {
+  "label": "Held Item Tweaks",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-22",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "coingecko:fetch-ai": {
+  "label": "Artificial Superintelligence Alliance (FET)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-22",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   83.2
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:initia": {
+  "label": "Initia (INIT)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-22",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   77.7
   ],
   "lane": "рынки"
  }
