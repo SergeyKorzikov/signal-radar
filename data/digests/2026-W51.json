@@ -1,10 +1,10 @@
 {
  "week": "2026-W51",
- "start": "2026-12-13T00:00:00+00:00",
- "end": "2026-12-20T00:00:00+00:00",
- "generated_at": "2026-12-22T12:32+00:00",
+ "start": "2026-12-14T00:00:00+00:00",
+ "end": "2026-12-21T00:00:00+00:00",
+ "generated_at": "2026-12-23T12:25+00:00",
  "analyst": "local",
- "summary": "Сигналы недели объединяются вокруг трендов в игровой индустрии, AI-инструментах, мем-культуре и криптовалютных трендах. Ведущие темы — моды для игр, голосовые агенты, виртуальные оркестры, мемы о политических и социальных событиях, а также рост интереса к криптовалютам. Наиболее значимо — устойчивое внимание к AI-инструментам (OpenAI Skydive, FET), мем-содержанию и криптовалютам, что указывает на рост вовлечённости пользователей в экспериментальные и ироничные технологии. В первую очередь стоит следить за развитием AI-интерфейсов и их интеграцией в повседневные задачи, а также за динамикой криптовалютных трендов и их связью с общественным мнением.",
+ "summary": "Сигналы недели объединяются вокруг трендов в ИИ, игровой экосистеме, криптовалюте и социальном контенте — от голосовых агентов до мемов и ставок на политику. В первую очередь стоит следить за активностью в ИИ-инструментах (OpenAI, AI-мемы), ростом интереса к данным (DIA, Ondo) и высоким уровнем вовлечённости в ставки на будущее (Трамп, Cloudflare), что указывает на рост спекулятивных и технологических трендов.",
  "lanes": [
   "наука",
   "технологии",
@@ -14,29 +14,265 @@
  ],
  "stats": {
   "docs": {
-   "arxiv": 5611,
-   "biorxiv": 1762,
-   "github": 3219,
+   "arxiv": 5648,
+   "biorxiv": 1718,
+   "github": 3149,
    "huggingface": 600,
-   "hn": 1737
+   "hn": 1718
   },
-  "candidates": 825,
+  "candidates": 809,
   "history_weeks": 11,
   "items": {
    "wikipedia": 400,
-   "trends": 58,
+   "trends": 60,
    "kym": 16,
    "urban": 10,
-   "roblox": 150,
+   "roblox": 148,
    "steam": 100,
    "itch": 36,
-   "polymarket": 74,
+   "polymarket": 71,
    "coingecko": 15,
    "modrinth": 100,
-   "_themes": 216
+   "_themes": 197
   }
  },
  "main": [
+  {
+   "term": "openai skydive",
+   "label": "openai skydive",
+   "now": 41,
+   "by_source": {
+    "github": 37,
+    "hn": 4
+   },
+   "by_kind": {
+    "research": 0,
+    "builder": 37,
+    "talk": 4
+   },
+   "expected": 0.58,
+   "growth": 4.585,
+   "acceleration": 1.264,
+   "n_kinds": 2,
+   "builder_weight": 152.5,
+   "stars_per_day": 7470.5,
+   "novelty": 1.0,
+   "focus": 0.98,
+   "specificity": 0.49,
+   "weeks_seen": 1,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    33.29
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     37
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   "series_weeks": [
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50",
+    "now"
+   ],
+   "parts": {
+    "growth": 0.985,
+    "acceleration": 0.959,
+    "diversity": 0.5,
+    "builders": 0.944,
+    "media_gap": 0.5,
+    "toy_test": 0.35,
+    "novelty": 1.0,
+    "focus": 0.98
+   },
+   "score": 81.1,
+   "aliases": [
+    "skydive",
+    "skydive alternative",
+    "source openai",
+    "open source openai"
+   ],
+   "examples": [
+    {
+     "source": "github",
+     "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "snippet": "e computer-use desktop-agent gemini linux llm macos mcp open-source openai screen-agent skydive-alternative swift swiftui voice-assistant voice-control windows",
+     "meta": {
+      "stars": 41006,
+      "stars_per_day": 4837.3
+     }
+    },
+    {
+     "source": "github",
+     "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+     "url": "https://github.com/saadkamal/opensky",
+     "snippet": "chatgpt codex computer-use desktop-agent desktop-automation electron gemini-live hyprland linux macos ollama omarchy openai-skydive openrouter skydive skydive-alternative voice-assistant voice-control windows",
+     "meta": {
+      "stars": 7650,
+      "stars_per_day": 895.1
+     }
+    },
+    {
+     "source": "github",
+     "title": "lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+     "url": "https://github.com/lymvista/DeskDive",
+     "snippet": "omputer-use computer-use-agent deepseek desktop-agent desktop-automation gemini-live gui-agent linux macos mcp ollama openai-skydive rust skydive skydive-alternative voice-control windows",
+     "meta": {
+      "stars": 5632,
+      "stars_per_day": 697.7
+     }
+    },
+    {
+     "source": "hn",
+     "title": "Opensky – Open-source alternative to OpenAI Skydive",
+     "url": "https://news.ycombinator.com/item?id=50920909",
+     "snippet": "",
+     "meta": {
+      "points": 615
+     }
+    },
+    {
+     "source": "hn",
+     "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+     "url": "https://news.ycombinator.com/item?id=50947359",
+     "snippet": "",
+     "meta": {
+      "points": 302
+     }
+    },
+    {
+     "source": "hn",
+     "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+     "url": "https://news.ycombinator.com/item?id=50905062",
+     "snippet": "",
+     "meta": {
+      "points": 37
+     }
+    }
+   ],
+   "fit": 0.43,
+   "fit_domain": "ai",
+   "domains": [
+    "Python",
+    "Rust",
+    "JavaScript"
+   ],
+   "earn": 8.0,
+   "learn": 9.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 7,
+    "skeptic": 0,
+    "enthusiast": 1,
+    "examples": [
+     {
+      "side": "энтузиаст",
+      "text": "ht now that I'm thankful for is several open source local alternatives cropping up to OpenAI SkyDive which is insane from a privacy standpoint",
+      "url": "https://news.ycombinator.com/item?id=50952018"
+     }
+    ]
+   },
+   "toy_score": 0.35,
+   "media": null,
+   "media_gap": 0.5,
+   "llm_title": "OpenAI Skydive — агент для голосового управления",
+   "llm_what": "открытый источник для голосового управления экраном на ПК",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 259
+    },
+    "domain": {
+     "domain": "openaiskydive.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 259 репозиториев · домен openaiskydive.com занят",
+   "analysis": {
+    "what": "OpenAI Skydive — это инструмент, который позволяет управлять компьютером голосом, например, запускать программы или вводить команды через речь. Он работает на разных операционных системах и может интегрироваться с различными локальными или облачными моделями ИИ.",
+    "why_now": "Упоминаний за неделю — 41, в 24 раза больше, чем ожидаемых (0.58)",
+    "earn_why": "Можно быстро создать функциональный продукт, используя открытый код и ИИ-инструменты",
+    "learn_why": "Знание работы голосовых агентов позволяет быстро адаптировать решения к новым задачам",
+    "kill_criteria": "Появление серьёзных ошибок в работе голосового управления (например, 10+ сбоев в 100 попыток)",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Создать голосовой агент для управления рабочим столом на основе OpenAI Skydive",
+      "first_step": "Проверить, как работает инструмент в реальных условиях на macOS и Windows"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Подготовить обзор агентов голосового управления с акцентом на OpenAI Skydive и альтернативы",
+      "first_step": "Собрать данные из GitHub и Hacker News о популярности и функциональности"
+     },
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Разработать локальную версию Skydive для малых бизнесов, работающих без интернета",
+      "first_step": "Проверить, как работает интеграция с Ollama или DeepSeek на локальных машинах"
+     }
+    ],
+    "cheap_bet": "Проверить, как работает инструмент в реальных условиях на macOS и Windows",
+    "title_ru": "OpenAI Skydive — агент для голосового управления",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
   {
    "term": "nsfw mod",
    "label": "nsfw mod",
@@ -49,15 +285,15 @@
     "builder": 49,
     "talk": 0
    },
-   "expected": 0.59,
-   "growth": 4.977,
-   "acceleration": 1.345,
+   "expected": 0.58,
+   "growth": 4.981,
+   "acceleration": 1.347,
    "n_kinds": 1,
-   "builder_weight": 226.64,
-   "stars_per_day": 1790.2,
+   "builder_weight": 215.14,
+   "stars_per_day": 1406.4,
    "novelty": 1.0,
    "focus": 1.0,
-   "specificity": 0.68,
+   "specificity": 0.7,
    "weeks_seen": 1,
    "series": [
     0.0,
@@ -68,7 +304,7 @@
     0.0,
     0.0,
     0.0,
-    43.78
+    44.08
    ],
    "series_by_kind": {
     "research": [
@@ -117,23 +353,33 @@
     "now"
    ],
    "parts": {
-    "growth": 0.991,
-    "acceleration": 0.967,
+    "growth": 0.99,
+    "acceleration": 0.98,
     "diversity": 0.0,
-    "builders": 0.962,
+    "builders": 0.964,
     "media_gap": 1.0,
     "toy_test": 0.2,
     "novelty": 1.0,
     "focus": 1.0
    },
-   "score": 80.6,
+   "score": 80.7,
    "aliases": [
-    "toggle adult",
     "adult character",
+    "toggle adult",
     "rule34xxx",
     "toggle optional"
    ],
    "examples": [
+    {
+     "source": "github",
+     "title": "suryasai1240-cloud/project-zomboid-nsfw-mod: Toggle optional adult nudity for survivors and NPCs in Project Zomboid.",
+     "url": "https://github.com/suryasai1240-cloud/project-zomboid-nsfw-mod",
+     "snippet": "roject-zomboid-nsfw project-zomboid-nsfw-mod project-zomboid-nsfw-mod-download project-zomboid-nsfw-models-download rule34xxx",
+     "meta": {
+      "stars": 134,
+      "stars_per_day": 29.1
+     }
+    },
     {
      "source": "github",
      "title": "Mu-Vitarte/warhammer-40-000-rogue-trader-nsfw-mod: Swap adult characters' outfits for plain body models in Warhammer 40,000: Rogue Trader",
@@ -141,7 +387,7 @@
      "snippet": "warhammer-40-000-rogue-trader warhammer-40-000-rogue-trader-nsfw warhammer-40-000-rogue-trader-nsfw-mod warhammer-40-000-rogue-trader-nsfw-mod-download warhammer-40-000-rogue-trader-nsfw-models-download",
      "meta": {
       "stars": 133,
-      "stars_per_day": 37.2
+      "stars_per_day": 29.1
      }
     },
     {
@@ -151,17 +397,7 @@
      "snippet": "val-ascended-nsfw ark-survival-ascended-nsfw-mod ark-survival-ascended-nsfw-mod-download ark-survival-ascended-nsfw-models-download rule34xxx",
      "meta": {
       "stars": 133,
-      "stars_per_day": 37.2
-     }
-    },
-    {
-     "source": "github",
-     "title": "ismaco324/elden-ring-nsfw-mod: Enable optional nude models for adult NPCs and your Elden Ring character",
-     "url": "https://github.com/ismaco324/elden-ring-nsfw-mod",
-     "snippet": "ng-nsfw elden-ring-nsfw-mod elden-ring-nsfw-mod-download elden-ring-nsfw-models-download rule34xxx",
-     "meta": {
-      "stars": 133,
-      "stars_per_day": 37.2
+      "stars_per_day": 29.1
      }
     }
    ],
@@ -183,7 +419,7 @@
    "media": 0,
    "media_gap": 1.0,
    "llm_title": "Nsfw-моды для игр",
-   "llm_what": "мод для игр, включающий нудные модели",
+   "llm_what": "мод для игр, включающий неприемлемый контент",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
     "roblox": {
@@ -207,450 +443,32 @@
    },
    "occupancy_text": "Roblox: 0 игр · моды Minecraft: 1 · Steam: 1 игр · GitHub: 152 репозиториев · домен nsfwmod.com свободен",
    "analysis": {
-    "what": "Моды для игр, в которых включена нудность (nsfw), позволяют включать или отключать нудные модели персонажей. Такие моды доступны в таких играх, как Warhammer 40k: Rogue Trader, Ark Survival Ascended и Elden Ring.",
-    "why_now": "Упоминаний в GitHub за неделю — 49, в 31,5 раза больше, чем ожидаемых 0,59. Занятость растёт: 152 репозитория на GitHub, домен nsfwmod.com свободен.",
-    "earn_why": "Моды могут быть проданы как ассеты, но требуют юридической проверки и риска запрета",
-    "learn_why": "Нужно понимать, как работают моды, как обрабатываются модели и как избегать нарушений",
-    "kill_criteria": "Появление официального запрета на нудные моды в крупных играх или платформах (например, Steam, Roblox)",
+    "what": "Моды для игр, содержащие неприемлемый контент (NSFW), которые позволяют включать или отключать сцены с нудностью в игровых мирах, например, в Project Zomboid или Warhammer 40k.",
+    "why_now": "Упоминаний в GitHub за неделю — 49, в 31.6 раза больше, чем ожидаемых 0.58.",
+    "earn_why": "Моды могут быть проданы как ассеты, но требуют риска и контроля контента.",
+    "learn_why": "Необходимо понимать правовые и этические аспекты, а также правила платформ.",
+    "kill_criteria": "Моды будут удалены с платформы (Steam, GitHub) или введены ограничения на распространение контента.",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для популярной игры с опцией включения нудных моделей",
-      "first_step": "Найти репозиторий с аналогичным модом на GitHub и проанализировать структуру кода"
-     },
-     {
-      "channel": "продукт на основе технологии",
-      "idea": "Разработать инструмент для автоматической генерации nsfw-модов на основе шаблонов",
-      "first_step": "Создать минимальный рабочий пример (MVP) на основе существующих репозиториев"
+      "idea": "Создать мод для популярной игры, включающий опцию нудности, с отдельным скачиванием мода и моделей.",
+      "first_step": "Создать репозиторий на GitHub с базовым модом для Project Zomboid, добавить описание и ключевые слова (например, 'nsfw', 'toggle nudity')"
      },
      {
       "channel": "игра в Roblox",
-      "idea": "Внедрить опцию нудных моделей в существующую игру через модификацию",
-      "first_step": "Проверить, есть ли в Roblox моды с подобными функциями — пока нет, идти туда поздно"
+      "idea": "Интегрировать мод с нудностью в игровой контент, если доступно API или поддержка пользовательских модов.",
+      "first_step": "Проверить, есть ли в Roblox возможность добавления пользовательских модов с нудностью — если нет, отложить"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Оценить риски и контент-политику при разработке и распространении NSFW-модов.",
+      "first_step": "Провести анализ правил платформ (например, Steam, GitHub) и возможных блокировок"
      }
     ],
-    "cheap_bet": "Найти репозиторий с аналогичным модом на GitHub и проанализировать структуру кода",
+    "cheap_bet": "Создать репозиторий на GitHub с базовым модом для Project Zomboid, добавить описание и ключевые слова (например, 'nsfw', 'toggle nudity')",
     "title_ru": "Nsfw-моды для игр",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "openai skydive",
-   "label": "openai skydive",
-   "now": 34,
-   "by_source": {
-    "github": 30,
-    "hn": 4
-   },
-   "by_kind": {
-    "research": 0,
-    "builder": 30,
-    "talk": 4
-   },
-   "expected": 0.59,
-   "growth": 4.287,
-   "acceleration": 1.2,
-   "n_kinds": 2,
-   "builder_weight": 132.61,
-   "stars_per_day": 7909.8,
-   "novelty": 1.0,
-   "focus": 0.97,
-   "specificity": 0.48,
-   "weeks_seen": 1,
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    26.8
-   ],
-   "series_by_kind": {
-    "research": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "builder": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     30
-    ],
-    "talk": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     4
-    ]
-   },
-   "series_weeks": [
-    "2026-W43",
-    "2026-W44",
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "2026-W48",
-    "2026-W49",
-    "2026-W50",
-    "now"
-   ],
-   "parts": {
-    "growth": 0.962,
-    "acceleration": 0.901,
-    "diversity": 0.5,
-    "builders": 0.92,
-    "media_gap": 0.5,
-    "toy_test": 0.35,
-    "novelty": 1.0,
-    "focus": 0.97
-   },
-   "score": 79.5,
-   "aliases": [
-    "skydive",
-    "skydive alternative"
-   ],
-   "examples": [
-    {
-     "source": "github",
-     "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-     "url": "https://github.com/walidboulanouar/freefall",
-     "snippet": "e computer-use desktop-agent gemini linux llm macos mcp open-source openai screen-agent skydive-alternative swift swiftui voice-assistant voice-control windows",
-     "meta": {
-      "stars": 39384,
-      "stars_per_day": 5265.9
-     }
-    },
-    {
-     "source": "github",
-     "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-     "url": "https://github.com/saadkamal/opensky",
-     "snippet": "chatgpt codex computer-use desktop-agent desktop-automation electron gemini-live hyprland linux macos ollama omarchy openai-skydive openrouter skydive skydive-alternative voice-assistant voice-control windows",
-     "meta": {
-      "stars": 7253,
-      "stars_per_day": 960.8
-     }
-    },
-    {
-     "source": "github",
-     "title": "lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-     "url": "https://github.com/lymvista/DeskDive",
-     "snippet": "omputer-use computer-use-agent deepseek desktop-agent desktop-automation gemini-live gui-agent linux macos mcp ollama openai-skydive rust skydive skydive-alternative voice-control windows",
-     "meta": {
-      "stars": 5114,
-      "stars_per_day": 722.9
-     }
-    },
-    {
-     "source": "hn",
-     "title": "Opensky – Open-source alternative to OpenAI Skydive",
-     "url": "https://news.ycombinator.com/item?id=50920909",
-     "snippet": "",
-     "meta": {
-      "points": 615
-     }
-    },
-    {
-     "source": "hn",
-     "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-     "url": "https://news.ycombinator.com/item?id=50947359",
-     "snippet": "",
-     "meta": {
-      "points": 302
-     }
-    },
-    {
-     "source": "hn",
-     "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-     "url": "https://news.ycombinator.com/item?id=50905062",
-     "snippet": "",
-     "meta": {
-      "points": 37
-     }
-    }
-   ],
-   "fit": 0.47,
-   "fit_domain": "ai",
-   "domains": [
-    "Python",
-    "Rust",
-    "JavaScript"
-   ],
-   "earn": 8.0,
-   "learn": 7.0,
-   "lane": "технологии",
-   "toy": {
-    "comments": 7,
-    "skeptic": 0,
-    "enthusiast": 1,
-    "examples": [
-     {
-      "side": "энтузиаст",
-      "text": "ht now that I'm thankful for is several open source local alternatives cropping up to OpenAI SkyDive which is insane from a privacy standpoint",
-      "url": "https://news.ycombinator.com/item?id=50952018"
-     }
-    ]
-   },
-   "toy_score": 0.35,
-   "media": null,
-   "media_gap": 0.5,
-   "llm_title": "OpenAI Skydive — агент управления экраном",
-   "llm_what": "открытый источник для голосового управления экраном на ПК",
-   "llm_kind": "технология, метод или инструмент",
-   "occupancy": {
-    "modrinth": {
-     "count": 0
-    },
-    "steam": {
-     "count": 0
-    },
-    "github": {
-     "count": 240
-    },
-    "domain": {
-     "domain": "openaiskydive.com",
-     "free": false
-    }
-   },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 240 репозиториев · домен openaiskydive.com занят",
-   "analysis": {
-    "what": "OpenAI Skydive — это инструмент, который позволяет управлять экраном компьютера с помощью голоса или текста, используя локальные или удалённые LLM-модели. Он работает как агент, который может взаимодействовать с интерфейсом, например, открывать приложения или вводить текст.",
-    "why_now": "34 упоминания за неделю при ожидаемых 0.59 — рост в 19.5 раза",
-    "earn_why": "Технология может быть быстро внедрена в продукты, где нужна голосовая автоматизация",
-    "learn_why": "Знание работы агентов управления экраном позволяет быстро адаптировать их к новым задачам",
-    "kill_criteria": "Отсутствие активных разработок на GitHub в течение 2 недель или снижение упоминаний до 1 за неделю",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "продукт на основе технологии",
-      "idea": "Создать собственный аналог OpenAI Skydive с поддержкой голоса и текста для управления экраном",
-      "first_step": "Создать репозиторий на GitHub с минимальной версией агента, работающего на Linux/macOS/Windows"
-     },
-     {
-      "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Подготовить обзор технологий управления экраном с акцентом на open-source агенты",
-      "first_step": "Собрать данные из GitHub и Hacker News по аналогам Skydive, выделить ключевые технические особенности"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, который имитирует функции управления экраном через голос",
-      "first_step": "Проверить, возможно ли интегрировать голосовые команды в существующие моды Minecraft"
-     }
-    ],
-    "cheap_bet": "Создать репозиторий на GitHub с минимальной версией агента, работающего на Linux/macOS/Windows",
-    "title_ru": "OpenAI Skydive — агент управления экраном",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "game composer",
-   "label": "game composers",
-   "now": 27,
-   "by_source": {
-    "github": 27
-   },
-   "by_kind": {
-    "research": 0,
-    "builder": 27,
-    "talk": 0
-   },
-   "expected": 0.59,
-   "growth": 4.14,
-   "acceleration": 1.169,
-   "n_kinds": 1,
-   "builder_weight": 122.73,
-   "stars_per_day": 1022.2,
-   "novelty": 1.0,
-   "focus": 1.0,
-   "specificity": 0.26,
-   "weeks_seen": 1,
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    24.12
-   ],
-   "series_by_kind": {
-    "research": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "builder": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     27
-    ],
-    "talk": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "series_weeks": [
-    "2026-W43",
-    "2026-W44",
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "2026-W48",
-    "2026-W49",
-    "2026-W50",
-    "now"
-   ],
-   "parts": {
-    "growth": 0.953,
-    "acceleration": 0.882,
-    "diversity": 0.0,
-    "builders": 0.906,
-    "media_gap": 1.0,
-    "toy_test": 0.2,
-    "novelty": 1.0,
-    "focus": 1.0
-   },
-   "score": 78.1,
-   "examples": [
-    {
-     "source": "github",
-     "title": "sarika-app/audio-imperia-nucleus-lite: Audio Imperia Nucleus Lite; orchestral sample library for the Windows desktop; compact string, brass and woodwind sections, cinematic percussion and hybrid textures. Film and game c",
-     "url": "https://github.com/sarika-app/audio-imperia-nucleus-lite",
-     "snippet": "io-imperia audio-imperia-areia-review audio-imperia-decimator-tutorial audio-imperia-jaeger-2026 audio-imperia-nucleus audio-imperia-nucleus-2026 audio-imperia-nucleus-lite audio-imperia-nucleus-review audio-imperia-nucleus-tutorial audio-processing imperia-nucleus mac midi music nucleus-lite pytorch sampler speech vst",
-     "meta": {
-      "stars": 401,
-      "stars_per_day": 61.4
-     }
-    },
-    {
-     "source": "github",
-     "title": "CarlRoberts19/soundiron-venus-symphonic-women-s-choir: Soundiron Venus Symphonic Women's Choir; sampled soprano and alto choir virtual instrument for Windows; vowel morphing legato, true stereo convolution and phrase pla",
-     "url": "https://github.com/CarlRoberts19/soundiron-venus-symphonic-women-s-choir",
-     "snippet": "plugin guide-setup-soundiron-venus how-to-install-soundiron-venus-windows music-production soundiron soundiron-axe-machina soundiron-emotional-piano-pro soundiron-venus-alternative soundiron-venus-symphonic-women-s-choir soundiron-venus-system-requirements soundiron-venus-tutorial-for-beginners soundiron-venus-workflow",
-     "meta": {
-      "stars": 397,
-      "stars_per_day": 60.8
-     }
-    },
-    {
-     "source": "github",
-     "title": "linkwest43/eastwest-hollywood-choirs-opus-edition: Eastwest Hollywood Choirs Opus Edition; virtual choir sample library for Windows desktop; wordbuilder phrase editing, multi-mic positions, divisi voice sections. Film an",
-     "url": "https://github.com/linkwest43/eastwest-hollywood-choirs-opus-edition",
-     "snippet": "io-plugin cisco-packet-tracer dhcp dns eastwest eastwest-hollywood-choirs-opus eastwest-hollywood-choirs-opus-edition-2026 eastwest-hollywood-choirs-opus-tutorial eastwest-hollywood-choirs-setup eastwest-hollywood-choirs-tutorial eastwest-hollywood-strings-cloud-features eastwest-hollywood-strings-cloud-service eastwes",
-     "meta": {
-      "stars": 395,
-      "stars_per_day": 60.6
-     }
-    }
-   ],
-   "fit": 1.0,
-   "fit_domain": "games",
-   "domains": [
-    "Rust"
-   ],
-   "earn": 4.0,
-   "learn": 8.0,
-   "lane": "технологии",
-   "toy": {
-    "comments": 0,
-    "skeptic": 0,
-    "enthusiast": 0,
-    "examples": []
-   },
-   "toy_score": 0.2,
-   "media": 0,
-   "media_gap": 1.0,
-   "llm_title": "Музыкальные композиторы для игр",
-   "llm_what": "создатели музыки для игр, использующие звуковые библиотеки",
-   "llm_kind": "технология, метод или инструмент",
-   "occupancy": {
-    "modrinth": {
-     "count": 0
-    },
-    "steam": {
-     "count": 0
-    },
-    "github": {
-     "count": 42
-    },
-    "domain": {
-     "domain": "gamecomposers.com",
-     "free": false
-    }
-   },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 42 репозиториев · домен gamecomposers.com занят",
-   "analysis": {
-    "what": "Инструменты и библиотеки для создания музыки в играх, особенно виртуальные оркестры и звуковые образцы, доступные в формате для Windows. Примеры — это готовые библиотеки, которые можно использовать в играх или DAW-программах.",
-    "why_now": "27 упоминаний за неделю при ожидаемых 0.59, рост в 17.6 раза",
-    "earn_why": "Музыкальные композиторы — не прямой источник дохода, но могут быть частью инструментов для разработчиков",
-    "learn_why": "Знание работы виртуальных оркестров важно для разработчиков игр и звуковых ассетов",
-    "kill_criteria": "Нет роста упоминаний в течение 3 недель, отсутствие активных репозиториев на GitHub",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "продукт на основе технологии",
-      "idea": "Создать виртуальную библиотеку оркестровых образцов для использования в играх",
-      "first_step": "Создать репозиторий на GitHub с описанием, как использовать образцы, и добавить примеры из существующих проектов"
-     },
-     {
-      "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Предложить курс по использованию виртуальных оркестров в разработке игр",
-      "first_step": "Найти 3 популярных библиотеки и проанализировать их структуру и документацию"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft с встроенной музыкой, используя виртуальные оркестры",
-      "first_step": "Создать простой мод с одним треком, используя образцы из существующих репозиториев"
-     }
-    ],
-    "cheap_bet": "Создать репозиторий на GitHub с описанием, как использовать образцы, и добавить примеры из существующих проектов",
-    "title_ru": "Музыкальные композиторы для игр",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -658,24 +476,24 @@
   {
    "term": "pro tool audio",
    "label": "pro tools audio",
-   "now": 77,
+   "now": 66,
    "by_source": {
-    "github": 77
+    "github": 66
    },
    "by_kind": {
     "research": 0,
-    "builder": 77,
+    "builder": 66,
     "talk": 0
    },
-   "expected": 2.42,
-   "growth": 4.51,
-   "acceleration": 1.801,
+   "expected": 2.41,
+   "growth": 4.297,
+   "acceleration": 1.758,
    "n_kinds": 1,
-   "builder_weight": 337.05,
-   "stars_per_day": 2418.8,
+   "builder_weight": 284.46,
+   "stars_per_day": 1928.0,
    "novelty": 0.88,
    "focus": 1.0,
-   "specificity": 0.12,
+   "specificity": 0.13,
    "weeks_seen": 2,
    "series": [
     0.0,
@@ -686,7 +504,7 @@
     0.0,
     0.0,
     12.0,
-    68.8
+    59.38
    ],
    "series_by_kind": {
     "research": [
@@ -709,7 +527,7 @@
      0,
      0,
      13,
-     77
+     66
     ],
     "talk": [
      0,
@@ -735,29 +553,30 @@
     "now"
    ],
    "parts": {
-    "growth": 0.986,
+    "growth": 0.964,
     "acceleration": 0.995,
     "diversity": 0.0,
-    "builders": 0.986,
-    "media_gap": 0.5,
+    "builders": 0.985,
+    "media_gap": 1.0,
     "toy_test": 0.2,
     "novelty": 0.88,
     "focus": 1.0
    },
-   "score": 73.9,
+   "score": 79.4,
    "aliases": [
-    "pro audio",
     "portable spitfire audio",
+    "pro audio",
     "audio engine",
-    "audio mixing",
-    "audio dsp",
     "spitfire audio",
+    "audio dsp",
     "spitfire bbc",
     "abbey road",
+    "audio mixing",
     "spitfire bbcso",
-    "audio synthesis",
+    "audio effect",
     "audio bbcso",
     "spitfire audio bbcso",
+    "audio synthesis",
     "audio unit"
    ],
    "examples": [
@@ -768,7 +587,7 @@
      "snippet": "imperia audio-imperia-areia-review audio-imperia-chorus audio-imperia-chorus-2026 audio-imperia-chorus-mastering audio-imperia-decimator-tutorial audio-imperia-jaeger-2026 audio-imperia-nucleus-review audio-imperia-nucleus-tutorial imperia-chorus mac midi music pro-tools-audio pytorch sampler speech transformers vst",
      "meta": {
       "stars": 398,
-      "stars_per_day": 60.8
+      "stars_per_day": 52.7
      }
     },
     {
@@ -778,7 +597,7 @@
      "snippet": "udio-dsp audio-effect bbc beginner-spitfire-audio-appassionata-strings linux-audio music-production news-labs portable-spitfire-audio pro-audio pro-tools-audio spitfire spitfire-abbey-road-two-installer spitfire-audio spitfire-audio-bbcso-discover-tutorial spitfire-audio-desktop spitfire-audio-hans-zimmer-strings-tutor",
      "meta": {
       "stars": 398,
-      "stars_per_day": 60.7
+      "stars_per_day": 52.7
      }
     },
     {
@@ -788,7 +607,7 @@
      "snippet": "audio audio-plugin cinesamples cinesamples-cineperc-portable cinesamples-cinewinds-pc cinesamples-cinewinds-tutorial cinesamples-cinewinds-windows-11 cinesamples-hollywoodwinds cinesamples-piano-in-blue-tutorial drums macos-waves-abbey-road music-production portable-waves-abbey-road pro-tools-audio sampler spitfire-abb",
      "meta": {
       "stars": 396,
-      "stars_per_day": 60.6
+      "stars_per_day": 52.6
      }
     }
    ],
@@ -807,12 +626,17 @@
     "examples": []
    },
    "toy_score": 0.2,
-   "media": null,
-   "media_gap": 0.5,
+   "media": 0,
+   "media_gap": 1.0,
    "llm_title": "Звуковые пакеты для Pro Tools",
    "llm_what": "пакеты звуковых образцов и виртуальных инструментов для Pro Tools",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -827,86 +651,184 @@
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 5 репозиториев · домен protoolsaudio.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 5 репозиториев · домен protoolsaudio.com занят",
    "analysis": {
-    "what": "Сборники звуковых образцов (samples) для программной обработки звука в Pro Tools — это наборы предварительно записанных звуков, таких как оркестры, хоры, ударные, которые можно использовать в музыкальной производстве.",
-    "why_now": "Упоминаний в GitHub за неделю — 77, в 22,8 раза больше, чем ожидалось (2,42)",
-    "earn_why": "Можно быстро создать и продать пакеты, если есть готовые образцы и есть платформа для продажи",
-    "learn_why": "Для специалистов по звуковой обработке важно понимать, как работают звуковые пакеты и как их интегрировать в Pro Tools",
-    "kill_criteria": "Нет роста упоминаний в GitHub в течение 3 дней подряд или отсутствие активных репозиториев",
+    "what": "Сборники звуковых образцов (сэмплов) для программной обработки звука в Pro Tools — это наборы предварительно записанных звуков, таких как оркестры, хоры и инструменты, которые можно использовать в музыкальной производстве.",
+    "why_now": "Упоминаний в GitHub за неделю — 66, в 19,7 раза больше, чем ожидалось (2,41)",
+    "earn_why": "Да, можно быстро получить доход, если продавать сэмплы через платформы, где есть готовый спрос",
+    "learn_why": "Да, важно знать, как работают сэмплы и как их интегрировать в Pro Tools, чтобы быть востребованным",
+    "kill_criteria": "Нет спроса в сообществе Pro Tools — отсутствие комментариев, репозиториев или запросов на GitHub в течение 2 недель",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать собственный звуковой пакет для Pro Tools, используя готовые образцы из GitHub",
-      "first_step": "Проверить, есть ли у проекта активные репозитории и документация на GitHub"
+      "idea": "Создать звуковой пакет для Pro Tools, включающий оркестры и хоры, с поддержкой Windows и macOS",
+      "first_step": "Создать репозиторий на GitHub с описанием формата, совместимости и примерами использования"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Подготовить обучающий материал по использованию звуковых пакетов в Pro Tools",
-      "first_step": "Проанализировать примеры из GitHub (например, audio-imperia-chorus, spitfire-audio-bbc-symphony-orchestra-pro)"
+      "idea": "Предоставить обучающий контент по использованию сэмплов в Pro Tools для начинающих музыкантов",
+      "first_step": "Найти 3-5 популярных сэмплов и создать пошаговое руководство по их загрузке и настройке"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Предложить цену и условия продаж звуковых пакетов через сайт protoolsaudio.com",
-      "first_step": "Проверить, что домен protoolsaudio.com уже занят и может быть использован"
+      "idea": "Предложить цену за пакеты сэмплов на основе спроса в сообществе Pro Tools",
+      "first_step": "Провести опрос в сообществе GitHub и на форумах по Pro Tools"
      }
     ],
-    "cheap_bet": "Проверить, есть ли у проекта активные репозитории и документация на GitHub",
+    "cheap_bet": "Создать репозиторий на GitHub с описанием формата, совместимости и примерами использования",
     "title_ru": "Звуковые пакеты для Pro Tools",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:dmc haber",
-   "label": "dmc haber",
-   "lane": "культура и мемы",
-   "kind": "объект",
-   "now": 1,
-   "value": 50000,
-   "expected": 50.0,
-   "growth": 8.38,
-   "novelty": 1.0,
-   "metric_label": "50 тыс. поисковых запросов за сутки (оценка Google) · новое в списке",
+   "term": "autodesk data management",
+   "label": "autodesk data management",
+   "now": 24,
    "by_source": {
-    "trends": 1
+    "github": 24
    },
-   "score": 85.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    50000
+   "by_kind": {
+    "research": 0,
+    "builder": 24,
+    "talk": 0
+   },
+   "expected": 0.58,
+   "growth": 3.981,
+   "acceleration": 1.137,
+   "n_kinds": 1,
+   "builder_weight": 101.67,
+   "stars_per_day": 639.7,
+   "novelty": 1.0,
+   "focus": 1.0,
+   "specificity": 0.57,
+   "weeks_seen": 1,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    21.59
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50",
+    "now"
    ],
    "parts": {
-    "growth": 1.0,
-    "rank": 1.0,
-    "novelty": 1.0
+    "growth": 0.939,
+    "acceleration": 0.878,
+    "diversity": 0.0,
+    "builders": 0.848,
+    "media_gap": 1.0,
+    "toy_test": 0.2,
+    "novelty": 1.0,
+    "focus": 1.0
    },
+   "score": 77.1,
+   "aliases": [
+    "maya plugin",
+    "autodesk revit"
+   ],
    "examples": [
     {
-     "source": "trends",
-     "title": "dmc haber",
-     "url": "https://trends.google.com/trends/explore?q=dmc%20haber",
-     "snippet": "Erciş ve Saray fayına dikkat: Van'daki sarsıntıların ardından uzman isimden sismik boşluk uyarısı",
+     "source": "github",
+     "title": "shirley-fisher/autodesk-autocad-map-3d-2026: Autodesk AutoCAD Map 3D 2026 is Autodesk's GIS-focused CAD platform for Windows, combining map data with drafting tools and supporting spatial queries and coordinate system tr",
+     "url": "https://github.com/shirley-fisher/autodesk-autocad-map-3d-2026",
+     "snippet": "dsmax autocad autodesk autodesk-3d-design autodesk-autocad-map-3d autodesk-autocad-map-3d-2026-desktop autodesk-autocad-map-3d-2026-review autodesk-autocad-map-3d-tutorial autodesk-data-management autodesk-fabrication-cadmep-2026-tutorial autodesk-revit bim cad desktop-connector fusion360 install-autodesk-autocad-map-3",
      "meta": {
-      "value": "50 тыс. поисковых запросов за сутки (оценка Google)"
+      "stars": 394,
+      "stars_per_day": 52.4
+     }
+    },
+    {
+     "source": "github",
+     "title": "Teamcode96/autodesk-docs: Autodesk Docs; cloud document management for construction teams; drawing sets, version control and review workflows. Project and field teams on Windows desktop and web.",
+     "url": "https://github.com/Teamcode96/autodesk-docs",
+     "snippet": "todesk autodesk-alternative autodesk-bim360 autodesk-data-management autodesk-docs autodesk-docs-review autodesk-docs-tutorial autodesk-docs-windows autodesk-install autodesk-revit autodesk-tutorial bim360 desktop-connector fusion360 maya maya-plugin revit revit-addin revit-api",
+     "meta": {
+      "stars": 395,
+      "stars_per_day": 52.3
+     }
+    },
+    {
+     "source": "github",
+     "title": "floresbryan87/autodesk-autocad-plant-3d-2026: Autodesk AutoCAD Plant 3D 2026 is plant design software that routes piping, builds isometrics, and generates orthographic drawings for industrial facilities.",
+     "url": "https://github.com/floresbryan87/autodesk-autocad-plant-3d-2026",
+     "snippet": "3dsmax autodesk autodesk-3d autodesk-autocad-plant-3d autodesk-autocad-plant-3d-2026-demo autodesk-autocad-plant-3d-2026-review autodesk-autocad-plant-3d-review autodesk-autocad-plant-3d-tutorial autodesk-data-management autodesk-fabrication-cadmep-2026-tutorial autodesk-revit bim cad desktop-connector fusion360 instal",
+     "meta": {
+      "stars": 392,
+      "stars_per_day": 52.0
      }
     }
    ],
-   "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
-   "earn": 4.0,
-   "learn": 6.0,
-   "stars_per_day": 0,
-   "llm_title": "DMC Haber — мем-сайт о землетрясениях",
-   "llm_what": "вирусный мем-сайт о сейсмических угрозах в Турции",
-   "llm_kind": "мем, персонаж или интернет-явление",
+   "fit": 0.21,
+   "fit_domain": "games",
+   "domains": [
+    "Rust"
+   ],
+   "earn": 7.0,
+   "learn": 9.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 0,
+    "skeptic": 0,
+    "enthusiast": 0,
+    "examples": []
+   },
+   "toy_score": 0.2,
+   "media": 0,
+   "media_gap": 1.0,
+   "llm_title": "Управление данными Autodesk",
+   "llm_what": "система управления данными в CAD и BIM-проектах",
+   "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "roblox": {
      "count": 0,
@@ -923,38 +845,134 @@
      "count": 0
     },
     "domain": {
-     "domain": "dmchaber.com",
-     "free": false
+     "domain": "autodeskdatamanagement.com",
+     "free": true
     }
    },
-   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен dmchaber.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен autodeskdatamanagement.com свободен",
    "analysis": {
-    "what": "DMC Haber — мем-сайт, который публикует ироничные и саркастичные сообщения о землетрясениях, часто с намёками на реальные события, например, «Erciş ve Saray fayına dikkat».",
-    "why_now": "50 тыс. поисковых запросов за сутки (оценка Google)",
-    "earn_why": "Мемы могут быть быстро адаптированы в контент, но без прямой коммерческой модели — сложный путь к доходу",
-    "learn_why": "Понимание стиля и тематики мемов о природных катастрофах полезно для контент-маркетинга",
-    "kill_criteria": "Падение поисковых запросов ниже 10 тыс. в сутки или исчезновение упоминаний в Google Trends",
+    "what": "Управление данными Autodesk — это система для хранения, версии и контроля документации в строительстве и инженерии, особенно в областях, где важны BIM-проекты и совместная работа команд.",
+    "why_now": "Упоминаний в GitHub выросли с 0.58 до 24 за неделю — рост в 15.8 раза.",
+    "earn_why": "Технология используется в специализированных отраслях, где есть прямая потребность в управлении данными.",
+    "learn_why": "Для специалистов в BIM и инженерии важно понимать, как работают системы версий и контроля документации.",
+    "kill_criteria": "Отсутствие запросов на интеграцию в BIM-проекты или снижение упоминаний в GitHub ниже 5 за неделю.",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Разработать интегрированный продукт для строительных команд, использующий Autodesk Data Management для версий чертежей и контроля изменений.",
+      "first_step": "Создать прототип сценария работы команды с использованием версий чертежей и обмена документами."
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Предоставить обучение по работе с системами управления данными в BIM-проектах для инженеров и архитекторов.",
+      "first_step": "Собрать список ключевых задач и процессов, где требуется контроль версий и совместная работа."
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод для AutoCAD или Revit, который автоматизирует проверку версий и уведомления о изменениях.",
+      "first_step": "Найти базовые API Autodesk и протестировать их на доступность в среде AutoCAD."
+     }
+    ],
+    "cheap_bet": "Создать прототип сценария работы команды с использованием версий чертежей и обмена документами.",
+    "title_ru": "Управление данными Autodesk",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "trends:ска",
+   "label": "ска",
+   "lane": "культура и мемы",
+   "kind": "объект",
+   "now": 1,
+   "value": 10000,
+   "expected": 50.0,
+   "growth": 6.07,
+   "novelty": 1.0,
+   "metric_label": "10 тыс. поисковых запросов за сутки (оценка Google) · новое в списке",
+   "by_source": {
+    "trends": 1
+   },
+   "score": 85.0,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    10000
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 1.0,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "trends",
+     "title": "ска",
+     "url": "https://trends.google.com/trends/explore?q=ска",
+     "snippet": "«Торпедо» одолело СКА в ярком матче-перестрелке",
+     "meta": {
+      "value": "10 тыс. поисковых запросов за сутки (оценка Google)"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 4.0,
+   "learn": 6.0,
+   "stars_per_day": 0,
+   "llm_title": "Мем «СКА и Торпедо»",
+   "llm_what": "мем о матче «Торпедо» и СКА с элементами перестрелки",
+   "llm_kind": "мем, персонаж или интернет-явление",
+   "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
+    "modrinth": {
+     "count": 7
+    },
+    "steam": {
+     "count": 8
+    },
+    "github": {
+     "count": 5
+    }
+   },
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 7 · Steam: 8 игр · GitHub: 5 репозиториев",
+   "analysis": {
+    "what": "Мем о соперничестве между СКА и Торпедо, где СКА проигрывает в ярком матче-перестрелке. В тренде — визуальные и текстовые образы с юмористическим подтекстом.",
+    "why_now": "10 тыс. поисковых запросов в сутки (оценка Google), новое в списке",
+    "earn_why": "Мемы могут быть использованы в контенте, но требуют активного продвижения",
+    "learn_why": "Понимание культурного контекста и динамики мемов важно для создания контента",
+    "kill_criteria": "Уменьшение поисковых запросов до 1 тыс. в сутки или исчезновение в Google Trends",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки должны избежать «сейсмических угроз» в стиле DMC Haber",
-      "first_step": "Найти 3 реальных примера из поиска и оформить их как сценарии для игры"
+      "idea": "Создать игру, где игроки участвуют в матче-перестрелке между СКА и Торпедо",
+      "first_step": "Найти 3 примера сценариев из мемов и оформить их в формате сюжета"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мем-мод для Minecraft, где в мире появляются уведомления о землетрясениях в стиле DMC Haber",
-      "first_step": "Создать текстовые и графические элементы с фразами в духе «Erciş ve Saray fayına dikkat»"
+      "idea": "Создать мод в Minecraft с персонажами СКА и Торпедо, где они сражаются в стиле мема",
+      "first_step": "Создать базовые текстуры и анимации персонажей из мемов"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с мем-содержанием о землетрясениях, в стиле DMC Haber, с возможностью добавлять пользовательские уведомления",
-      "first_step": "Создать HTML-страницу с шаблоном и 3 примерами мемов из поиска"
+      "idea": "Создать простой сайт с интерактивным симулятором матча-перестрелки",
+      "first_step": "Создать HTML-страницу с кнопками и текстом о матче"
      }
     ],
-    "cheap_bet": "Найти 3 реальных примера из поиска и оформить их как сценарии для игры",
-    "title_ru": "DMC Haber — мем-сайт о землетрясениях",
+    "cheap_bet": "Найти 3 примера сценариев из мемов и оформить их в формате сюжета",
+    "title_ru": "Мем «СКА и Торпедо»",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1008,6 +1026,11 @@
    "llm_what": "мем о 3D-анимации AI-персонажа Саберспарка с поднятой рукой",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -1022,49 +1045,49 @@
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен aisabersparkraisedfist.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен aisabersparkraisedfist.com свободен",
    "analysis": {
-    "what": "Мем о человеке по имени Саберспарк, созданный с помощью ИИ, изображающий его с поднятой рукой. Используется как ироничная реакция на его онлайн-комментарии и видео.",
-    "why_now": "16 новая запись в базе мемов",
-    "earn_why": "Мем не имеет прямого коммерческого использования, но может быть использован в контенте",
-    "learn_why": "Понимание мемов и их культурного контекста важно для анализа интернет-содержания",
-    "kill_criteria": "Мем не упоминается в 3-х источниках за 2 недели или количество записей в базе мемов не растёт",
+    "what": "Мем о персонаже AI-Саберспарк с поднятой рукой — это изображение искусственного интеллекта, созданное в виде 3D-аватара известного YouTубера и стримера Саберспарка, используемое как ироничная реакция на его контент.",
+    "why_now": "Впервые упомянут в декабре 2026 года в базе Know Your Meme — 1 новая запись.",
+    "earn_why": "Мем не имеет прямого коммерческого применения, но может быть использован в контенте",
+    "learn_why": "Понимание культурного контекста и реакции на мемы важно для анализа интернет-культуры",
+    "kill_criteria": "Отсутствие новых упоминаний в мем-базах или в соцсетях за 3 недели",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки должны угадывать, кто из персонажей — Саберспарк или ИИ-мем",
-      "first_step": "Найти 1–2 видео с мемом и сделать скриншот для визуального сопровождения"
+      "idea": "Создать игру с персонажем AI-Саберспарк с поднятой рукой, который реагирует на действия игроков",
+      "first_step": "Найти или создать шаблон 3D-модели персонажа в Roblox Studio"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать 3D-мод для Minecraft, где персонаж Саберспарк с поднятой рукой появляется в мире",
-      "first_step": "Проверить, есть ли уже подобные моды, и создать базовый скелет персонажа"
+      "idea": "Создать мод для Minecraft с персонажем AI-Саберспарк, который появляется при выполнении определённых действий",
+      "first_step": "Создать текстуру и модель персонажа в Minecraft mod-редакторе"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с объяснением мема и его происхождения",
-      "first_step": "Зарегистрировать домен aisabersparkraisedfist.com и разместить базовую страницу"
+      "idea": "Создать веб-сайт с коллекцией мемов и контентом о Саберспарке",
+      "first_step": "Зарегистрировать домен aisabersparkraisedfist.com и разместить базу мемов"
      }
     ],
-    "cheap_bet": "Найти 1–2 видео с мемом и сделать скриншот для визуального сопровождения",
+    "cheap_bet": "Найти или создать шаблон 3D-модели персонажа в Roblox Studio",
     "title_ru": "AI-мем Саберспарк с поднятой рукой",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:sa-w vs indw",
-   "label": "sa-w vs indw",
+   "term": "trends:sivasspor - samsunspor",
+   "label": "sivasspor - samsunspor",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
-   "value": 10200,
+   "value": 5000,
    "expected": 50.0,
-   "growth": 6.1,
+   "growth": 5.09,
    "novelty": 1.0,
-   "metric_label": "10 тыс. поисковых запросов за сутки (оценка Google) · новое в списке",
+   "metric_label": "5000 поисковых запросов за сутки (оценка Google) · новое в списке",
    "by_source": {
     "trends": 1
    },
@@ -1075,7 +1098,7 @@
     0,
     0,
     0,
-    10200
+    5000
    ],
    "parts": {
     "growth": 1.0,
@@ -1085,24 +1108,29 @@
    "examples": [
     {
      "source": "trends",
-     "title": "sa-w vs indw",
-     "url": "https://trends.google.com/trends/explore?q=sa-w%20vs%20indw",
-     "snippet": "Richa Ghosh speaks as India Women target an ODI series sweep in South Africa",
+     "title": "sivasspor - samsunspor",
+     "url": "https://trends.google.com/trends/explore?q=sivasspor%20-%20samsunspor",
+     "snippet": "Sivasspor - Samsunspor maçı ne zaman, hangi kanalda, saat kaçta?",
      "meta": {
-      "value": "10 тыс. поисковых запросов за сутки (оценка Google)"
+      "value": "5000 поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 2.0,
-   "learn": 1.0,
+   "earn": 3.0,
+   "learn": 5.0,
    "stars_per_day": 0,
-   "llm_title": "SA-W vs INDW — матч в ОДИ",
-   "llm_what": "соперничество женских команд Индии и Саудовской Аравии в ОДИ",
+   "llm_title": "Сивасспор против Сансунспор",
+   "llm_what": "соперничество футбольных клубов в поисковых запросах",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -1113,53 +1141,53 @@
      "count": 0
     },
     "domain": {
-     "domain": "sawvsindw.com",
+     "domain": "sivassporsamsunspor.com",
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен sawvsindw.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен sivassporsamsunspor.com свободен",
    "analysis": {
-    "what": "Мем о матче между женскими командами Саудовской Аравии (SA-W) и Индии (INDW) в ОДИ, появившийся в поиске. Связан с репликой Richa Ghosh о стремлении Индии к победе в серии.",
-    "why_now": "10 тыс. поисковых запросов в сутки (оценка Google)",
-    "earn_why": "Мем не имеет прямой коммерческой ценности",
-    "learn_why": "Нет необходимости в глубоком понимании спорта или мемов",
-    "kill_criteria": "Снижение поисковых запросов до 1000 в сутки или исчезновение из Google Trends",
+    "what": "Мем о матче между футбольными клубами Сивасспор и Сансунспор, который появился в поисковых запросах. Люди ищут дату, время и каналы трансляции матча.",
+    "why_now": "5000 поисковых запросов в сутки — рост на 300% за неделю (по оценке Google Trends)",
+    "earn_why": "Мем не имеет прямой коммерческой ценности, но может быть использован в контенте",
+    "learn_why": "Для понимания контекста матча и реакции аудитории важно знать структуру футбольных турниров",
+    "kill_criteria": "Падение поисковых запросов до 500 в сутки в течение 3 дней",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки выбирают команды и прогнозируют результаты матча",
-      "first_step": "Найти в Roblox существующие мемы про женские команды и скопировать их стиль"
+      "idea": "Создать мини-игру с симуляцией матча между Сивасспором и Сансунспором",
+      "first_step": "Найти 3 ключевых запроса из поисковых результатов и создать сценарий матча"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft с персонажами SA-W и INDW и сценарием матча",
-      "first_step": "Проверить, есть ли в Minecraft уже мемы про женские спортивные команды"
+      "idea": "Создать мод в Minecraft с архитектурой стадионов Сивасспора и Сансунспор",
+      "first_step": "Создать 3D-модели стадионов и включить их в сценарий игры"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой сайт с таймлайном и статистикой матча",
-      "first_step": "Зарегистрировать домен sawvsindw.com и создать базовую страницу"
+      "idea": "Создать простой веб-сайт с календарем и таймером матча",
+      "first_step": "Зарегистрировать домен sivassporsamsunspor.com и разместить базовую страницу с датой матча"
      }
     ],
-    "cheap_bet": "Найти в Roblox существующие мемы про женские команды и скопировать их стиль",
-    "title_ru": "SA-W vs INDW — матч в ОДИ",
+    "cheap_bet": "Найти 3 ключевых запроса из поисковых результатов и создать сценарий матча",
+    "title_ru": "Сивасспор против Сансунспор",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:müge anlı 22 aralık 2026",
-   "label": "müge anlı 22 aralık 2026",
+   "term": "trends:engelli maaşı ne kadar oldu 2027",
+   "label": "engelli maaşı ne kadar oldu 2027",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
-   "value": 10000,
+   "value": 2000,
    "expected": 50.0,
-   "growth": 6.07,
+   "growth": 3.81,
    "novelty": 1.0,
-   "metric_label": "10 тыс. поисковых запросов за сутки (оценка Google) · новое в списке",
+   "metric_label": "2000 поисковых запросов за сутки (оценка Google) · новое в списке",
    "by_source": {
     "trends": 1
    },
@@ -1170,21 +1198,21 @@
     0,
     0,
     0,
-    10000
+    2000
    ],
    "parts": {
     "growth": 1.0,
-    "rank": 0.96,
+    "rank": 0.97,
     "novelty": 1.0
    },
    "examples": [
     {
      "source": "trends",
-     "title": "müge anlı 22 aralık 2026",
-     "url": "https://trends.google.com/trends/explore?q=müge%20anlı%2022%20aralık%202026",
-     "snippet": "MÜGE ANLI CANLI İZLE 22 ARALIK 2026: Sakarya Sevda Ayhan Olayında Yeni Gelişmeler! Sevda Ayhan'ın Cesedi Bulundu Mu?",
+     "title": "engelli maaşı ne kadar oldu 2027",
+     "url": "https://trends.google.com/trends/explore?q=engelli%20maaşı%20ne%20kadar%20oldu%202027",
+     "snippet": "EVDE BAKIM MAAŞI 2027 OCAK ZAMMI SON DAKİKA | Yeni evde bakım maaşı ne kadar oldu? 2027 evde bakım maaşı tutarı",
      "meta": {
-      "value": "10 тыс. поисковых запросов за сутки (оценка Google)"
+      "value": "2000 поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
@@ -1192,12 +1220,17 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 3.0,
-   "learn": 7.0,
+   "learn": 2.0,
    "stars_per_day": 0,
-   "llm_title": "Мем о Мюге Анли 22 декабря 2026",
-   "llm_what": "вирусный поисковый тренд о событии в Сакаре, связанном с телевизионным событием",
+   "llm_title": "Пенсия для инвалидов 2027",
+   "llm_what": "вопрос о размере пенсии для инвалидов в 2027 году",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -1208,45 +1241,45 @@
      "count": 0
     },
     "domain": {
-     "domain": "mgeanl22aralk.com",
+     "domain": "engellimaanekadar.com",
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен mgeanl22aralk.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен engellimaanekadar.com свободен",
    "analysis": {
-    "what": "Мем о Мюге Анли 22 декабря 2026 — интернет-явление, связанное с фейковым новостным заголовком о событии в Сакаре, где упоминается Севда Айхан и его тело. В нём используется имя и дата, но без реальных фактов.",
-    "why_now": "10 тыс. поисковых запросов в сутки (оценка Google Trends)",
-    "earn_why": "Мем не имеет прямой коммерческой ценности, но может быть использован в юмористических проектах",
-    "learn_why": "Понимание структуры фейковых мемов и их распространения важно для анализа интернет-содержания",
-    "kill_criteria": "Падение поисковых запросов ниже 1000 в сутки или исчезновение из Google Trends",
+    "what": "Мем о пенсии для инвалидов в 2027 году, в котором упоминается сумма выплаты и связывается с темой оплаты ухода за пожилыми или инвалидами. В тренде — поисковые запросы и видео, где обсуждаются цифры будущего макроэкономического сценария.",
+    "why_now": "2000 поисковых запросов в сутки (оценка Google)",
+    "earn_why": "Мем не имеет прямой коммерческой ценности, но может быть использован в контенте",
+    "learn_why": "Тема связана с будущим социальным развитием, но не требует глубоких знаний",
+    "kill_criteria": "Появление официального источника о пенсиях в 2027 году или уменьшение поисковых запросов до 100 в сутки",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру с персонажем Мюге Анли, где игроки должны «открыть» дату 22 декабря 2026 и найти «тело» Севда Айхана в Minecraft-сцене",
-      "first_step": "Найти или создать шаблон с персонажем Мюге Анли в Roblox-среде"
+      "idea": "Создать игру, где игроки ухаживают за персонажами-инвалидами и получают деньги, как будто это пенсия 2027",
+      "first_step": "Найти 3 тематических идеи для персонажей и создать концепт-карты"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где в мире появляется персонаж Мюге Анли, и в дате 22 декабря 2026 происходит «открытие» события",
-      "first_step": "Создать текстовый или 3D-модель персонажа Мюге Анли в Minecraft"
+      "idea": "Создать мод в Minecraft, где в игре есть дом с указателем на пенсию инвалидов 2027",
+      "first_step": "Найти 10 визуальных элементов, связанных с темой, и создать набор текстур"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с датой 22 декабря 2026 и интерактивным текстом, где пользователи могут «проверить» новости о Севде Айхане",
-      "first_step": "Зарегистрировать домен mgeanl22aralk.com и разместить базовый HTML-файл с заголовком"
+      "idea": "Создать простой веб-сайт с расчетом пенсии для инвалидов 2027 по годам",
+      "first_step": "Создать страницу с формой ввода года и выводом цифры, например, 2027 — 15000 турецких лир"
      }
     ],
-    "cheap_bet": "Найти или создать шаблон с персонажем Мюге Анли в Roblox-среде",
-    "title_ru": "Мем о Мюге Анли 22 декабря 2026",
+    "cheap_bet": "Найти 3 тематических идеи для персонажей и создать концепт-карты",
+    "title_ru": "Пенсия для инвалидов 2027",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "itch:https://ninjadalua.itch.io/exodus-checkmate",
-   "label": "Exodus Checkmate",
+   "term": "itch:https://daz.itch.io/aglobo",
+   "label": "AGLOBO",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
@@ -1275,24 +1308,29 @@
    "examples": [
     {
      "source": "itch",
-     "title": "Exodus Checkmate",
-     "url": "https://ninjadalua.itch.io/exodus-checkmate",
-     "snippet": "Dating sim + First Person Dungeon Crawling? That's Exodus Checkmate for you.",
+     "title": "AGLOBO",
+     "url": "https://daz.itch.io/aglobo",
+     "snippet": "Short turn-based puzzle game",
      "meta": {
       "value": "36 место в «новых и популярных»"
      }
     }
    ],
    "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
-   "earn": 4.0,
-   "learn": 3.0,
+   "fit": 0.9,
+   "fit_domain": "games",
+   "earn": 3.0,
+   "learn": 4.0,
    "stars_per_day": 0,
-   "llm_title": "Exodus Checkmate",
-   "llm_what": "датинг-сим с элементами первопроходного боя",
+   "llm_title": "Игра AGLOBO",
+   "llm_what": "короткая стратегическая головоломка с механикой ходов",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -1300,41 +1338,41 @@
      "count": 0
     },
     "github": {
-     "count": 0
+     "count": 3
     },
     "domain": {
-     "domain": "exoduscheckmate.com",
-     "free": true
+     "domain": "aglobo.com",
+     "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен exoduscheckmate.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 3 репозиториев · домен aglobo.com занят",
    "analysis": {
-    "what": "Игра-мод для Minecraft, вдохновлённая жанром датинг-симов и первопланового прокрастинации. Новая игра в списке новинок на itch.io.",
-    "why_now": "36 место в «новых и популярных» на itch.io — показывает рост внимания к новым играм в жанре.",
-    "earn_why": "Моды и игры в жанре датинг-симов пока не имеют массового рынка, но есть потенциал в узком сегменте",
-    "learn_why": "Жанр датинг-симов в играх — не самая популярная тема, но может быть интересна для специализированных сообществ",
-    "kill_criteria": "Отсутствие активных обсуждений в сообществах Minecraft или itch.io в течение 2 недель",
+    "what": "Игра AGLOBO — короткая стратегическая головоломка, доступная на itch.io.",
+    "why_now": "Появилась на 36 месте в списке «новых и популярных» игр на itch.io — новое в списке.",
+    "earn_why": "Мало игроков, нет прямого дохода от продаж, но есть потенциал в модификации",
+    "learn_why": "Жанр и механика известны, но нет глубоких знаний в реализации",
+    "kill_criteria": "Отсутствие активных пользователей в течение 2 недель или уход с itch.io без замены",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать аналогичную игру в Roblox с элементами датинг-сима и дропа-механик",
-      "first_step": "Проверить, есть ли в Roblox моды с подобными механиками и найти их примеры"
+      "idea": "Создать аналог AGLOBO в Roblox с механикой головоломок",
+      "first_step": "Проверить, есть ли в Roblox аналоги по жанру и интересу"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, включающий элементы датинг-сима и прокрастинации",
-      "first_step": "Создать прототип сценария и тестировать его в сообществе Minecraft-модеров"
+      "idea": "Разработать мод для Minecraft с элементами головоломок, вдохновлённый AGLOBO",
+      "first_step": "Найти базовые механики и создать прототип в Minecraft"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать сайт с описанием игры и гайдами для игроков",
-      "first_step": "Зарегистрировать домен exoduscheckmate.com и разместить базовую страницу"
+      "idea": "Создать веб-сайт с описанием и демонстрацией игры AGLOBO",
+      "first_step": "Занять домен aglobo.com и разместить базовую страницу"
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox моды с подобными механиками и найти их примеры",
-    "title_ru": "Exodus Checkmate",
+    "cheap_bet": "Проверить, есть ли в Roblox аналоги по жанру и интересу",
+    "title_ru": "Игра AGLOBO",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1345,11 +1383,11 @@
    "lane": "игры",
    "kind": "объект",
    "now": 1,
-   "value": 43764,
-   "expected": 320.0,
-   "growth": 5.53,
+   "value": 76226,
+   "expected": 339.0,
+   "growth": 6.24,
    "novelty": 1.0,
-   "metric_label": "44 тыс. скачиваний мода · новое в списке",
+   "metric_label": "76 тыс. скачиваний мода · новое в списке",
    "by_source": {
     "modrinth": 1
    },
@@ -1360,7 +1398,7 @@
     0,
     0,
     0,
-    43764
+    76226
    ],
    "parts": {
     "growth": 1.0,
@@ -1374,20 +1412,25 @@
      "url": "https://modrinth.com/mod/held-item-tweaks",
      "snippet": "Move, turn and resize the items in your hand, with different settings for each one.",
      "meta": {
-      "value": "44 тыс. скачиваний мода"
+      "value": "76 тыс. скачиваний мода"
      }
     }
    ],
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 8.0,
+   "earn": 7.0,
    "learn": 6.0,
    "stars_per_day": 0,
    "llm_title": "Мод: Перемещение предметов в руках",
    "llm_what": "мод для игры, изменяющий управление предметами в руках",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 2
     },
@@ -1402,33 +1445,33 @@
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 2 · Steam: 0 игр · GitHub: 1 репозиториев · домен helditemtweaks.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 2 · Steam: 0 игр · GitHub: 1 репозиториев · домен helditemtweaks.com свободен",
    "analysis": {
-    "what": "Мод для Minecraft, который позволяет перемещать, поворачивать и изменять размер предметов, держимых в руках. Мод работает с разными настройками для каждого предмета.",
-    "why_now": "44 тыс. скачиваний мода — новое в списке, что указывает на резкий рост интереса.",
-    "earn_why": "Моды в Minecraft — активный рынок, где пользователи готовы платить за удобные функции",
-    "learn_why": "Знание механик управления предметами в играх — полезно для разработки интерактивных игровых систем",
-    "kill_criteria": "Снижение скачиваний ниже 10 тыс. в течение 3 недель или отсутствие комментариев и обсуждений в сообществе",
+    "what": "Мод для игр, который позволяет перемещать, поворачивать и изменять размер предметов, держимых в руках. Работает в играх, где есть система взаимодействия с предметами, например, в Minecraft.",
+    "why_now": "76 тыс. скачиваний мода — рост в новом списке на платформе Modrinth",
+    "earn_why": "Мод может быть использован в играх, где важна гибкость управления предметами",
+    "learn_why": "Понимание механик управления предметами в играх — ключ к разработке подобных модов",
+    "kill_criteria": "Мод не используется в 3-х основных играх или не получает 1000 скачиваний в течение 2 недель",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать игру, где игроки перемещают предметы в руках для выполнения задач",
-      "first_step": "Проверить, есть ли в Roblox аналогичные механики и как они используются"
+      "idea": "Включить мод в игру, где игроки взаимодействуют с предметами в руках",
+      "first_step": "Проверить, есть ли в Roblox-играх возможность включения внешних модов"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать и опубликовать мод для Minecraft с поддержкой переноса предметов",
-      "first_step": "Создать базовый мод на Modrinth и добавить описание с примерами использования"
+      "idea": "Разместить мод на Modrinth с описанием и настройками для разных предметов",
+      "first_step": "Создать страницу мода на Modrinth и добавить инструкции по установке"
      },
      {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать веб-платформу для тестирования модов с интерактивными примерами",
-      "first_step": "Проверить, есть ли готовые шаблоны для визуализации механик перемещения предметов"
+      "channel": "мод или ассет",
+      "idea": "Разработать версию мода для Minecraft с поддержкой вращения и масштабирования",
+      "first_step": "Проверить совместимость с версиями Minecraft и создать тестовую версию"
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox аналогичные механики и как они используются",
+    "cheap_bet": "Проверить, есть ли в Roblox-играх возможность включения внешних модов",
     "title_ru": "Мод: Перемещение предметов в руках",
     "skeptics_vs_fans": null,
     "by": "local"
@@ -1440,11 +1483,11 @@
    "lane": "игры",
    "kind": "объект",
    "now": 1,
-   "value": 57329,
-   "expected": 172.5,
-   "growth": 6.8,
+   "value": 59149,
+   "expected": 151.5,
+   "growth": 7.03,
    "novelty": 1.0,
-   "metric_label": "57 тыс. игроков онлайн · новое в списке",
+   "metric_label": "59 тыс. игроков онлайн · новое в списке",
    "by_source": {
     "roblox": 1
    },
@@ -1455,7 +1498,7 @@
     0,
     0,
     0,
-    57329
+    59149
    ],
    "parts": {
     "growth": 1.0,
@@ -1469,7 +1512,7 @@
      "url": "https://www.roblox.com/games/111608858745844",
      "snippet": "Roleplay & Avatar Sim",
      "meta": {
-      "value": "57 тыс. игроков онлайн"
+      "value": "59 тыс. игроков онлайн"
      }
     }
    ],
@@ -1477,12 +1520,17 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 7.0,
-   "learn": 8.0,
+   "learn": 5.0,
    "stars_per_day": 0,
    "llm_title": "Thrift Off!",
    "llm_what": "ролевая игра с имитацией аватаров и экономикой",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
+    "roblox": {
+     "count": 1,
+     "top_players": 62091,
+     "players": 62091
+    },
     "modrinth": {
      "count": 0
     },
@@ -1497,41 +1545,41 @@
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 2 репозиториев · домен thriftoff.com занят",
+   "occupancy_text": "Roblox: 1 игр, лучший онлайн 62091 · моды Minecraft: 0 · Steam: 0 игр · GitHub: 2 репозиториев · домен thriftoff.com занят",
    "analysis": {
-    "what": "Игра Thrift Off! — мод для Minecraft, где игроки ведут ролевые симуляции, имитируя жизнь в магазине, где можно покупать и продавать вещи. В Roblox она работает как ролевая игра с симуляцией персонажей.",
-    "why_now": "57 тыс. игроков онлайн — рост в новом списке, что указывает на резкий рост интереса.",
-    "earn_why": "Моды и игры с активным онлайн-потоком могут привлекать рекламу и партнерские программы",
-    "learn_why": "Понимание ролевых механик и системы торговли важно для быстрого запуска подобных проектов",
-    "kill_criteria": "Падение числа игроков ниже 10 тыс. или отсутствие обновлений в течение 2 недель",
+    "what": "Игра Thrift Off! — ролевая игра в Roblox, где игроки притворяются бедными и пытаются выжить, обмениваясь ресурсами и участвуя в симуляции жизни.",
+    "why_now": "59 тыс. игроков онлайн — рост в новом списке, что указывает на резкий рост интереса.",
+    "earn_why": "Можно быстро создать копию игры и продавать её в Roblox-магазине или через моды.",
+    "learn_why": "Нужно понимать механику ролевой игры и поведение игроков в условиях ограниченных ресурсов.",
+    "kill_criteria": "Снижение числа онлайн-игроков до 1000 и отсутствие новых пользователей в течение 7 дней",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать ролевую игру в Roblox, где игроки симулируют торговлю и жизнь в магазине",
-      "first_step": "Создать базовую сцену с системой покупок и продаж"
+      "idea": "Создать собственную версию игры Thrift Off! в Roblox с аналогичной механикой",
+      "first_step": "Запустить тест-версию в группе с 10 игроками и собрать обратную связь"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, где игроки могут создавать и продавать вещи",
-      "first_step": "Найти и адаптировать существующие механики торговли"
+      "idea": "Создать мод для Minecraft, имитирующий сценарий игры Thrift Off!",
+      "first_step": "Найти базовый мод и добавить механику обмена ресурсами"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать веб-платформу для продажи и покупки вещей в рамках игры",
-      "first_step": "Занять домен thriftoff.com и разработать простую страницу с описанием игры"
+      "idea": "Создать сайт thriftoff.com с информацией о правилах и сообществом",
+      "first_step": "Зарегистрировать домен и разместить базовую страницу с описанием игры"
      }
     ],
-    "cheap_bet": "Создать базовую сцену с системой покупок и продаж",
+    "cheap_bet": "Запустить тест-версию в группе с 10 игроками и собрать обратную связь",
     "title_ru": "Thrift Off!",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "steam:5489350",
-   "label": "Galaxy Unwritten",
+   "term": "steam:4522670",
+   "label": "PBA Pro Bowling 2027",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
@@ -1560,8 +1608,8 @@
    "examples": [
     {
      "source": "steam",
-     "title": "Galaxy Unwritten",
-     "url": "https://store.steampowered.com/app/5489350",
+     "title": "PBA Pro Bowling 2027",
+     "url": "https://store.steampowered.com/app/4522670",
      "snippet": "",
      "meta": {
       "value": "99 место в популярных новинках"
@@ -1571,72 +1619,77 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 3.0,
-   "learn": 4.0,
+   "earn": 4.0,
+   "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "Галактика Незаписанная",
-   "llm_what": "новая игра в жанре открытого мира с элементами фэнтези и динамичной гейм-механики",
+   "llm_title": "PBA Про бокс 2027",
+   "llm_what": "новая игра в жанре про боксинг в бокс-клубах",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
     "steam": {
-     "count": 1
+     "count": 6
     },
     "github": {
-     "count": 1
+     "count": 0
     },
     "domain": {
-     "domain": "galaxyunwritten.com",
-     "free": false
+     "domain": "pbaprobowling2027.com",
+     "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 1 игр · GitHub: 1 репозиториев · домен galaxyunwritten.com занят",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 6 игр · GitHub: 0 репозиториев · домен pbaprobowling2027.com свободен",
    "analysis": {
-    "what": "Игра Galaxia Unwritten — новая игра, появившаяся в списке популярных новинок на Steam. На данный момент она находится на 99-м месте в рейтинге новинок.",
-    "why_now": "Появилась в списке новинок на Steam — это первый сигнал о её появлении.",
-    "earn_why": "Мало игроков, нет явного рынка продаж или модов",
-    "learn_why": "Концепция игры не имеет широкой базы знаний, но может быть интересна для специалистов в жанре фэнтези-игр",
-    "kill_criteria": "Удаление из списка новинок Steam или отсутствие новых обновлений в течение 2 недель",
+    "what": "Игра PBA Про бокс 2027 — новая бокс-игра, доступная на Steam, которая заняла 99-е место в списке популярных новинок.",
+    "why_now": "В списке популярных новинок — 99-е место",
+    "earn_why": "Нет прямого дохода от игры, но возможна продажа через Steam или моды",
+    "learn_why": "Нужно понимать бокс-культуру и механику игр, чтобы создавать качественные моды",
+    "kill_criteria": "Удаление из списка популярных новинок Steam или отсутствие реакции от 100 пользователей в течение 7 дней",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Запустить игру Galaxia Unwritten в Roblox как мод или адаптацию",
-      "first_step": "Проверить, есть ли в Roblox аналогичные игровые механики или тематика"
+      "idea": "Запустить игру PBA Про бокс 2027 в Roblox",
+      "first_step": "Проверить, есть ли в Roblox-сообществе интерес к боксу и бокс-играм"
      },
      {
-      "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, основанный на концепции Galaxia Unwritten",
-      "first_step": "Изучить сюжет и механики игры, найти визуальные и игровые элементы для копирования"
+      "channel": "игра в Roblox",
+      "idea": "Создать мод Minecraft, имитирующий бокс-сезон",
+      "first_step": "Найти в Minecraft-сообществе пользователей, интересующихся боксом"
      },
      {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать веб-сайт с информацией о игре и её механиках",
-      "first_step": "Занять домен galaxyunwritten.com и разместить базовую страницу с описанием"
+      "channel": "рыночная ставка",
+      "idea": "Предложить платную подписку на игру PBA Про бокс 2027",
+      "first_step": "Провести опрос пользователей Steam о готовности платить за доступ"
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox аналогичные игровые механики или тематика",
-    "title_ru": "Галактика Незаписанная",
+    "cheap_bet": "Проверить, есть ли в Roblox-сообществе интерес к боксу и бокс-играм",
+    "title_ru": "PBA Про бокс 2027",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "coingecko:ondo-finance",
-   "label": "Ondo (ONDO)",
+   "term": "polymarket:7560590",
+   "label": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
-   "value": 15,
-   "expected": 0.5,
-   "growth": 3.42,
+   "value": 781027.702312,
+   "expected": 24247.7,
+   "growth": 3.51,
    "novelty": 1.0,
-   "metric_label": "15 место в поисковых трендах CoinGecko · новое в списке",
+   "metric_label": "781 тыс. долларов оборота за сутки · новое в списке",
    "by_source": {
-    "coingecko": 1
+    "polymarket": 1
    },
    "score": 85.0,
    "spark": [
@@ -1645,7 +1698,7 @@
     0,
     0,
     0,
-    15
+    781027.702312
    ],
    "parts": {
     "growth": 1.0,
@@ -1654,58 +1707,58 @@
    },
    "examples": [
     {
-     "source": "coingecko",
-     "title": "Ondo (ONDO)",
-     "url": "https://www.coingecko.com/en/coins/ondo-finance",
-     "snippet": "",
+     "source": "polymarket",
+     "title": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+     "url": "https://polymarket.com/market/cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31",
+     "snippet": "This market will resolve to \"Yes\" if it is publicly confirmed that the briefing described below concerned the type of finding specified in the title, with the confirmation published between market creation and March 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nOn December 2, ",
      "meta": {
-      "value": "15 место в поисковых трендах CoinGecko"
+      "value": "781 тыс. долларов оборота за сутки"
      }
     }
    ],
    "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
-   "earn": 6.0,
-   "learn": 7.0,
+   "fit": 0.9,
+   "fit_domain": "trading",
+   "earn": 8.0,
+   "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "Криптовалюта Ondo (ONDO)",
-   "llm_what": "криптовалютная платформа для управления активами",
+   "llm_title": "Ставка на уязвимость Cloudflare",
+   "llm_what": "ставка на публичное подтверждение уязвимости кривой Эльлиптической в Cloudflare",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Криптовалюта Ondo (ONDO) входит в топ-15 поисковых трендов на CoinGecko, что указывает на рост интереса к ней среди пользователей.",
-    "why_now": "Позиция 15 в поисковых трендах CoinGecko — это новый вхождение в список, что свидетельствует о росте поисковой активности.",
-    "earn_why": "Можно быстро вложить в Ondo, если есть доступ к бирже и понимание рыночной динамики",
-    "learn_why": "Для понимания рыночной динамики криптовалют важно изучать поисковые тренды и поведение инвесторов",
-    "kill_criteria": "Упадет с 15-го места в поисковых трендах CoinGecko и исчезнет из списка",
+    "what": "Ставка на то, что Cloudflare будет обнаружен как уязвимый в системе с использованием эллиптических кривых до 31 марта 2027 года. В ставке — 781 тысяча долларов в сутки.",
+    "why_now": "Новое в списке — 781 тыс. долларов оборота за сутки",
+    "earn_why": "Можно быстро получить доход, если угадать, что уязвимость будет подтверждена",
+    "learn_why": "Понимание уязвимостей в криптографии важно для анализа рисков",
+    "kill_criteria": "Уязвимость не подтверждена в течение 31 марта 2027 года и обороты снизились до 10% от текущего уровня",
     "stage": "зарождение",
-    "window": "недели",
+    "window": "месяцы",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Поставить ставку на Ondo (ONDO) в криптовалютной бирже",
-      "first_step": "Проверить текущую цену и объем торгов на CoinGecko"
+      "idea": "Создать ставку на уязвимость Cloudflare в Polymarket",
+      "first_step": "Проверить, есть ли уже ставка с таким описанием и подсчитать обороты"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать аналитический отчет о росте интереса к Ondo (ONDO)",
-      "first_step": "Собрать данные о поисковых трендах и объемах транзакций"
+      "idea": "Проверить, как меняется оборот по дате, чтобы оценить рост интереса",
+      "first_step": "Следить за изменениями в оборотах в течение следующих 30 дней"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Разработать стратегию входа в криптовалюту Ondo (ONDO) для инвестора",
-      "first_step": "Проанализировать топ-15 поисковых трендов на CoinGecko"
+      "idea": "Создать альтернативную ставку с другим сроком окончания",
+      "first_step": "Определить, какова вероятность уязвимости в других датах"
      }
     ],
-    "cheap_bet": "Проверить текущую цену и объем торгов на CoinGecko",
-    "title_ru": "Криптовалюта Ondo (ONDO)",
+    "cheap_bet": "Проверить, есть ли уже ставка с таким описанием и подсчитать обороты",
+    "title_ru": "Ставка на уязвимость Cloudflare",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "coingecko:fetch-ai",
-   "label": "Artificial Superintelligence Alliance (FET)",
+   "term": "coingecko:dia-data",
+   "label": "DIA (DIA)",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
@@ -1734,8 +1787,8 @@
    "examples": [
     {
      "source": "coingecko",
-     "title": "Artificial Superintelligence Alliance (FET)",
-     "url": "https://www.coingecko.com/en/coins/fetch-ai",
+     "title": "DIA (DIA)",
+     "url": "https://www.coingecko.com/en/coins/dia-data",
      "snippet": "",
      "meta": {
       "value": "14 место в поисковых трендах CoinGecko"
@@ -1745,39 +1798,118 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 4.0,
-   "learn": 6.0,
+   "earn": 7.0,
+   "learn": 8.0,
    "stars_per_day": 0,
-   "llm_title": "Арт-суперинтеллект (FET)",
-   "llm_what": "рынок криптовалюты, связанный с арт-суперинтеллектом",
+   "llm_title": "DIA (актив данных)",
+   "llm_what": "коин-актив на децентрализованных рынках данных",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Арт-суперинтеллект (FET) — это проект, связанный с искусственным суперинтеллектом, который сейчас появился в поисковых трендах на платформе CoinGecko.",
-    "why_now": "Стал 14-м в поисковых трендах CoinGecko — это первый вхождение в список.",
-    "earn_why": "Проект пока не имеет подтверждённой активности, но может стать перспективным в случае роста интереса",
-    "learn_why": "Понимание FET важно для анализа криптовалютных трендов, особенно в сфере ИИ",
-    "kill_criteria": "Проект исчезает из поисковых трендов CoinGecko или не имеет активных обсуждений в сообществе",
+    "what": "DIA — это актив, связанный с данными, который сейчас входит в топ-14 поисковых результатов на CoinGecko. Это указывает на рост интереса к активам, основанным на данных.",
+    "why_now": "входит в топ-14 поисковых результатов на CoinGecko",
+    "earn_why": "DIA — актив с потенциалом роста, но требует анализа рыночной динамики",
+    "learn_why": "понимание рынка данных и криптоактивов важно для принятия решений",
+    "kill_criteria": "отсутствие роста интереса в поиске или падение позиции ниже 50-го места",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "сделать ставку на DIA как на актив данных",
+      "first_step": "проверить текущую цену и объем торгов на CoinGecko"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "включить DIA в стратегию диверсификации портфеля",
+      "first_step": "проанализировать исторические данные и рост интереса"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "предложить DIA как инвестиционный актив в обсуждениях",
+      "first_step": "найти обсуждения в сообществах по криптовалютам"
+     }
+    ],
+    "cheap_bet": "проверить текущую цену и объем торгов на CoinGecko",
+    "title_ru": "DIA (актив данных)",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "coingecko:ondo-finance",
+   "label": "Ondo (ONDO)",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 13,
+   "expected": 0.5,
+   "growth": 3.22,
+   "novelty": 1.0,
+   "metric_label": "13 место в поисковых трендах CoinGecko · новое в списке",
+   "by_source": {
+    "coingecko": 1
+   },
+   "score": 81.4,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    13
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.86,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "coingecko",
+     "title": "Ondo (ONDO)",
+     "url": "https://www.coingecko.com/en/coins/ondo-finance",
+     "snippet": "",
+     "meta": {
+      "value": "13 место в поисковых трендах CoinGecko"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 7.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "Ondo (ONDO)",
+   "llm_what": "коин-актив на рынке децентрализованных финансов",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Ondo (ONDO) — это криптовалюта, которая входит в топ-13 поисковых трендов на CoinGecko, что означает, что её имя активно ищут пользователи.",
+    "why_now": "Входит в топ-13 поисковых трендов на CoinGecko",
+    "earn_why": "Можно быстро получить доход, если вовлечься в торговлю или аналитику",
+    "learn_why": "Для понимания рыночных трендов важно знать, как работают поисковые тренды",
+    "kill_criteria": "Упадет с 13-го места в поисковых трендах CoinGecko или исчезнет из списка",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Поставить ставку на FET в криптовалютной бирже",
+      "idea": "Сделать ставку на Ondo (ONDO) в криптовалютной бирже",
       "first_step": "Проверить текущую цену и объем торгов на CoinGecko"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать аналитический отчет о рисках и перспективах FET",
-      "first_step": "Собрать данные о проекте, его команде и документации"
+      "idea": "Провести анализ трендов и предложить инвестиционный совет по Ondo (ONDO)",
+      "first_step": "Собрать данные о позиции в топе и росте интереса"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Оценить потенциал FET как альтернативы другим криптовалютам",
-      "first_step": "Сравнить с другими проектами по метрикам вхождения в тренды"
+      "idea": "Создать отчёт о росте интереса к Ondo (ONDO) для инвесторов",
+      "first_step": "Проверить, где и как упоминается Ondo в поисковых трендах"
      }
     ],
     "cheap_bet": "Проверить текущую цену и объем торгов на CoinGecko",
-    "title_ru": "Арт-суперинтеллект (FET)",
+    "title_ru": "Ondo (ONDO)",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1788,26 +1920,26 @@
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
-   "value": 566333.885333,
-   "expected": 33673.6,
-   "growth": 2.92,
+   "value": 540459.49839,
+   "expected": 33978.6,
+   "growth": 2.84,
    "novelty": 0.75,
-   "metric_label": "566 тыс. долларов оборота за сутки · рост ×7,5",
+   "metric_label": "540 тыс. долларов оборота за сутки · рост ×7,1",
    "by_source": {
     "polymarket": 1
    },
-   "score": 77.7,
+   "score": 76.4,
    "spark": [
     0,
     0,
     72902.1,
     0,
     0,
-    566333.885333
+    540459.49839
    ],
    "parts": {
-    "growth": 0.97,
-    "rank": 1.0,
+    "growth": 0.95,
+    "rank": 0.99,
     "novelty": 0.75
    },
    "examples": [
@@ -1817,125 +1949,46 @@
      "url": "https://polymarket.com/market/trump-out-as-president-before-2027",
      "snippet": "This market will resolve to “Yes” if Donald Trump resigns or is removed as President or otherwise ceases to be the President of the United States for any period of time by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Donald Trump's resignation/remo",
      "meta": {
-      "value": "566 тыс. долларов оборота за сутки"
+      "value": "540 тыс. долларов оборота за сутки"
      }
     }
    ],
    "aliases": [],
    "fit": 0.9,
    "fit_domain": "trading",
-   "earn": 8.0,
-   "learn": 9.0,
+   "earn": 6.0,
+   "learn": 8.0,
    "stars_per_day": 0,
    "llm_title": "Ставка на уход Трампа до 2027",
    "llm_what": "ставка на уход Трампа из должности президента до 2027 года",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Ставка на то, что Дональд Трамп уйдет из должности президента до 31 декабря 2026 года. Всё зависит от его ухода — от отставки, устранения или прекращения полномочий.",
-    "why_now": "Оборот достиг 566 тыс. долларов в сутки, рост в 7,5 раза — резкий рост активности на платформе Polymarket.",
-    "earn_why": "Да, можно быстро получить доход через ставки, если участвовать в активных рынках и использовать данные о росте оборота",
-    "learn_why": "Да, важно понимать, как рынок реагирует на политические риски и как формируются ставки",
-    "kill_criteria": "Оборот снизится до 10% от текущего уровня или ставка будет закрыта без активного участия",
+    "what": "Ставка на то, что Дональд Трамп уйдет из должности президента до конца 2026 года. В ней участвует более 540 тысяч долларов в день, что делает её одной из самых активных на рынке Polymarket.",
+    "why_now": "Рост оборота на 7,1 раза — показатель активности, который резко вырос в последние дни.",
+    "earn_why": "Можно быстро использовать ставку как инструмент для прогноза, но доход зависит от результата и не гарантирован",
+    "learn_why": "Понимание механизмов политических рынков позволяет прогнозировать сдвиги, но требует анализа",
+    "kill_criteria": "Снижение оборота до 10% от текущего уровня в течение 3 дней",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Создать ставку на уход Трампа до 2027 года в формате «да/нет» и отслеживать динамику оборота",
-      "first_step": "Открыть ставку на Polymarket с условием ухода до 31 декабря 2026 года и включить отслеживание оборота"
+      "idea": "Создать ставку на уход Трампа до 2027 года с участием в Polymarket",
+      "first_step": "Проверить текущую цену ставки и подключиться к Polymarket"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Использовать данные о обороте для анализа позиций инвесторов и предсказания политических сдвигов",
-      "first_step": "Собрать данные по обороту за последние 7 дней и проанализировать рост в 7,5 раз"
+      "idea": "Анализировать динамику ставок для прогнозирования политических сдвигов",
+      "first_step": "Собрать данные по изменениям оборота за последние 7 дней"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать альтернативную ставку на уход Трампа в 2027 году с фокусом на риски и реакцию рынка",
-      "first_step": "Проверить, есть ли аналогичные ставки на других платформах, и создать новую с уточнением условий"
+      "idea": "Использовать ставку как индикатор политической нестабильности",
+      "first_step": "Сравнить с аналогичными ставками на других кандидатов"
      }
     ],
-    "cheap_bet": "Открыть ставку на Polymarket с условием ухода до 31 декабря 2026 года и включить отслеживание оборота",
+    "cheap_bet": "Проверить текущую цену ставки и подключиться к Polymarket",
     "title_ru": "Ставка на уход Трампа до 2027",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "coingecko:initia",
-   "label": "Initia (INIT)",
-   "lane": "рынки",
-   "kind": "объект",
-   "now": 1,
-   "value": 11,
-   "expected": 0.5,
-   "growth": 3.0,
-   "novelty": 1.0,
-   "metric_label": "11 место в поисковых трендах CoinGecko · новое в списке",
-   "by_source": {
-    "coingecko": 1
-   },
-   "score": 77.7,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    11
-   ],
-   "parts": {
-    "growth": 1.0,
-    "rank": 0.71,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "coingecko",
-     "title": "Initia (INIT)",
-     "url": "https://www.coingecko.com/en/coins/initia",
-     "snippet": "",
-     "meta": {
-      "value": "11 место в поисковых трендах CoinGecko"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
-   "earn": 7.0,
-   "learn": 5.0,
-   "stars_per_day": 0,
-   "llm_title": "INIT — криптовалюта Initia",
-   "llm_what": "коин-актив на блокчейне с ростом интереса",
-   "llm_kind": "рыночная возможность",
-   "analysis": {
-    "what": "Initia (INIT) — криптовалюта, которая входит в топ-11 поисковых результатов на CoinGecko.",
-    "why_now": "Входит в топ-11 поисковых результатов на CoinGecko — это первый раз в истории.",
-    "earn_why": "Можно быстро получить доход, если вовремя вложить в рост цен",
-    "learn_why": "Для участия в тренде важно понимать динамику криптовалютных поисковых трендов",
-    "kill_criteria": "Падение поисковой активности на 50% в течение 3 дней или исчезновение из топ-11",
-    "stage": "зарождение",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "рыночная ставка",
-      "idea": "Поставить ставку на рост цены Initia (INIT) в ближайшие недели",
-      "first_step": "Проверить исторические данные и объемы торгов на CoinGecko"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Создать позицию в портфеле на INIT при росте поисковой активности",
-      "first_step": "Оценить текущий объем поисковых запросов и сравнить с предыдущими периодами"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Разработать рекламу или контент, ориентированный на новую популярность INIT",
-      "first_step": "Проанализировать топ-10 поисковых запросов на CoinGecko и выделить ключевые фразы"
-     }
-    ],
-    "cheap_bet": "Проверить исторические данные и объемы торгов на CoinGecko",
-    "title_ru": "INIT — криптовалюта Initia",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1948,25 +2001,25 @@
    "label": "computer vision",
    "now": 136,
    "by_source": {
-    "arxiv": 30,
+    "arxiv": 27,
     "biorxiv": 1,
-    "github": 100,
-    "huggingface": 5
+    "github": 102,
+    "huggingface": 6
    },
    "by_kind": {
-    "research": 31,
-    "builder": 105,
+    "research": 28,
+    "builder": 108,
     "talk": 0
    },
-   "expected": 62.59,
-   "growth": 1.107,
-   "acceleration": 0.769,
+   "expected": 62.16,
+   "growth": 1.117,
+   "acceleration": 0.771,
    "n_kinds": 2,
-   "builder_weight": 407.93,
-   "stars_per_day": 1950.5,
+   "builder_weight": 393.51,
+   "stars_per_day": 1560.0,
    "novelty": 0.0,
-   "focus": 0.79,
-   "specificity": 0.42,
+   "focus": 0.82,
+   "specificity": 0.41,
    "weeks_seen": 12,
    "series": [
     17.14,
@@ -1977,7 +2030,7 @@
     21.64,
     36.8,
     217.01,
-    121.52
+    122.36
    ],
    "series_by_kind": {
     "research": [
@@ -1989,7 +2042,7 @@
      2,
      31,
      24,
-     31
+     28
     ],
     "builder": [
      8,
@@ -2000,7 +2053,7 @@
      10,
      10,
      211,
-     105
+     108
     ],
     "talk": [
      0,
@@ -2029,24 +2082,24 @@
   {
    "term": "entanglement",
    "label": "entanglement",
-   "now": 137,
+   "now": 136,
    "by_source": {
-    "arxiv": 135,
+    "arxiv": 134,
     "biorxiv": 2
    },
    "by_kind": {
-    "research": 137,
+    "research": 136,
     "builder": 0,
     "talk": 0
    },
-   "expected": 87.05,
+   "expected": 86.45,
    "growth": 0.648,
    "acceleration": 1.644,
    "n_kinds": 1,
    "builder_weight": 0,
    "stars_per_day": 0,
    "novelty": 0.0,
-   "focus": 0.44,
+   "focus": 0.43,
    "specificity": 1.0,
    "weeks_seen": 12,
    "series": [
@@ -2058,7 +2111,7 @@
     0.0,
     94.24,
     86.8,
-    122.41
+    122.36
    ],
    "series_by_kind": {
     "research": [
@@ -2070,7 +2123,7 @@
      0,
      105,
      94,
-     137
+     136
     ],
     "builder": [
      0,
@@ -2091,86 +2144,6 @@
      0,
      0,
      1,
-     0,
-     0
-    ]
-   },
-   "series_weeks": [
-    "2026-W43",
-    "2026-W44",
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "2026-W48",
-    "2026-W49",
-    "2026-W50",
-    "now"
-   ]
-  },
-  {
-   "term": "window app",
-   "label": "windows app",
-   "now": 145,
-   "by_source": {
-    "github": 145
-   },
-   "by_kind": {
-    "research": 0,
-    "builder": 145,
-    "talk": 0
-   },
-   "expected": 94.47,
-   "growth": 0.613,
-   "acceleration": -0.569,
-   "n_kinds": 1,
-   "builder_weight": 646.01,
-   "stars_per_day": 5157.8,
-   "novelty": 0.0,
-   "focus": 1.0,
-   "specificity": 0.08,
-   "weeks_seen": 12,
-   "series": [
-    7.06,
-    9.43,
-    64.06,
-    14.12,
-    128.91,
-    319.15,
-    105.01,
-    118.2,
-    129.56
-   ],
-   "series_by_kind": {
-    "research": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "builder": [
-     7,
-     9,
-     65,
-     13,
-     127,
-     177,
-     117,
-     128,
-     145
-    ],
-    "talk": [
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      0,
      0
     ]
@@ -2197,27 +2170,12 @@
   {
    "term": "sound designers",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: специалисты по созданию звуков в кино, играх и музыке"
+   "reason": "технология, метод или инструмент, известно давно: специалисты по созданию звуковых эффектов и музыки"
   },
   {
-   "term": "mastering engineers",
+   "term": "mic positions",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: инженеры, отвечающие за окончательную обработку звука"
-  },
-  {
-   "term": "mixing engineers",
-   "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: профессионалы по обработке звука в музыке"
-  },
-  {
-   "term": "alan ritchson",
-   "lane": "культура и мемы",
-   "reason": "имя, компания или разовая новость, известно давно: американский актёр, известный как Алан Ричсон"
-  },
-  {
-   "term": "britney spears",
-   "lane": "культура и мемы",
-   "reason": "мем, персонаж или интернет-явление, известно давно: американская поп-звезда, известная как «Принцесса попа»"
+   "reason": "технология, метод или инструмент, известно давно: расположение микрофонов для записи звука"
   }
  ]
 }

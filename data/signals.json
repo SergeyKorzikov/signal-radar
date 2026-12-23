@@ -4195,7 +4195,7 @@
    "2026-W51"
   ],
   "scores": [
-   73.9
+   79.4
   ],
   "lane": "технологии"
  },
@@ -4399,7 +4399,7 @@
    "2026-W51"
   ],
   "scores": [
-   84.5
+   84.7
   ],
   "lane": "игры"
  },
@@ -4483,7 +4483,7 @@
    "2026-W51"
   ],
   "scores": [
-   77.7
+   76.4
   ],
   "lane": "рынки"
  },
@@ -4495,7 +4495,7 @@
    "2026-W51"
   ],
   "scores": [
-   79.5
+   81.1
   ],
   "lane": "технологии"
  },
@@ -4771,7 +4771,7 @@
    "2026-W51"
   ],
   "scores": [
-   85.0
+   81.4
   ],
   "lane": "рынки"
  },
@@ -4807,7 +4807,7 @@
    "2026-W51"
   ],
   "scores": [
-   80.6
+   80.7
   ],
   "lane": "технологии"
  },
@@ -4904,6 +4904,90 @@
   ],
   "scores": [
    77.7
+  ],
+  "lane": "рынки"
+ },
+ "autodesk data management": {
+  "label": "autodesk data management",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-23",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   77.1
+  ],
+  "lane": "технологии"
+ },
+ "trends:ска": {
+  "label": "ска",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-23",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:sivasspor - samsunspor": {
+  "label": "sivasspor - samsunspor",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-23",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:engelli maaşı ne kadar oldu 2027": {
+  "label": "engelli maaşı ne kadar oldu 2027",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-23",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "itch:https://daz.itch.io/aglobo": {
+  "label": "AGLOBO",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-23",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "polymarket:7560590": {
+  "label": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-23",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:dia-data": {
+  "label": "DIA (DIA)",
+  "first_week": "2026-W51",
+  "first_seen": "2026-12-23",
+  "weeks": [
+   "2026-W51"
+  ],
+  "scores": [
+   83.2
   ],
   "lane": "рынки"
  }
