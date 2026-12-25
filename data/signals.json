@@ -343,10 +343,12 @@
   "first_seen": "2026-11-15",
   "weeks": [
    "2026-W46",
-   "2026-W51"
+   "2026-W51",
+   "2026-W52"
   ],
   "scores": [
    67,
+   63,
    63
   ],
   "lane": "рынки"
@@ -3040,10 +3042,12 @@
   "first_week": "2026-W49",
   "first_seen": "2026-12-07",
   "weeks": [
-   "2026-W49"
+   "2026-W49",
+   "2026-W52"
   ],
   "scores": [
-   85.0
+   85.0,
+   66.9
   ],
   "lane": "рынки"
  },
@@ -4480,10 +4484,12 @@
   "first_week": "2026-W51",
   "first_seen": "2026-12-18",
   "weeks": [
-   "2026-W51"
+   "2026-W51",
+   "2026-W52"
   ],
   "scores": [
-   76.4
+   76.4,
+   61.9
   ],
   "lane": "рынки"
  },
@@ -4828,10 +4834,12 @@
   "first_week": "2026-W51",
   "first_seen": "2026-12-22",
   "weeks": [
-   "2026-W51"
+   "2026-W51",
+   "2026-W52"
   ],
   "scores": [
-   85.0
+   85.0,
+   67.9
   ],
   "lane": "культура и мемы"
  },
@@ -4988,6 +4996,150 @@
   ],
   "scores": [
    83.2
+  ],
+  "lane": "рынки"
+ },
+ "decentralized application": {
+  "label": "decentralized applications",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   82.8
+  ],
+  "lane": "технологии"
+ },
+ "skydive": {
+  "label": "skydive",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   73.7
+  ],
+  "lane": "технологии"
+ },
+ "universal audio": {
+  "label": "universal audio",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   73.4
+  ],
+  "lane": "технологии"
+ },
+ "arturia pigment tutorial": {
+  "label": "arturia pigments tutorial",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   72.1
+  ],
+  "lane": "технологии"
+ },
+ "trends:taşıt": {
+  "label": "taşıt",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:kamulaştırma": {
+  "label": "kamulaştırma",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:mateta man utd january move": {
+  "label": "mateta man utd january move",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "roblox:3808081382": {
+  "label": "The Strongest Battlegrounds",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://bokedaidu.itch.io/where-the-demon-lurks": {
+  "label": "Where The Demon Lurks",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://triplejumpgames.itch.io/atomcraft": {
+  "label": "Atomcraft",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   83.5
+  ],
+  "lane": "игры"
+ },
+ "itch:https://noisybear.itch.io/early-shift": {
+  "label": "Early Shift",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   82.8
+  ],
+  "lane": "игры"
+ },
+ "тема:solana": {
+  "label": "solana",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-25",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   67
   ],
   "lane": "рынки"
  }
