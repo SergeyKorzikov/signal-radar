@@ -5007,7 +5007,7 @@
    "2026-W52"
   ],
   "scores": [
-   82.8
+   82.6
   ],
   "lane": "технологии"
  },
@@ -5031,7 +5031,7 @@
    "2026-W52"
   ],
   "scores": [
-   73.4
+   78.7
   ],
   "lane": "технологии"
  },
@@ -5043,7 +5043,7 @@
    "2026-W52"
   ],
   "scores": [
-   72.1
+   72.3
   ],
   "lane": "технологии"
  },
@@ -5091,7 +5091,7 @@
    "2026-W52"
   ],
   "scores": [
-   85.0
+   84.8
   ],
   "lane": "игры"
  },
@@ -5140,6 +5140,138 @@
   ],
   "scores": [
    67
+  ],
+  "lane": "рынки"
+ },
+ "muse glimmer": {
+  "label": "muse glimmer",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   75.7
+  ],
+  "lane": "технологии"
+ },
+ "trends:what time does walmart open today": {
+  "label": "what time does walmart open today",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:situação de inundação próxima ao rio quaraí": {
+  "label": "situação de inundação próxima ao rio quaraí",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "wikipedia:frankie_valli": {
+  "label": "Frankie Valli",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   67.7
+  ],
+  "lane": "культура и мемы"
+ },
+ "roblox:994732206": {
+  "label": "[FREE 🎁] Blox Fruits",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://hereisremina.itch.io/chilling-devotion": {
+  "label": "Chilling Devotion (Day 1-2 Update!)",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://forwardinstinct.itch.io/keepsake-county": {
+  "label": "Keepsake County",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.3
+  ],
+  "lane": "игры"
+ },
+ "coingecko:skyai": {
+  "label": "SkyAI (SKYAI)",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   79.5
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:1107582": {
+  "label": "US strike on Cuba by December 31?",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   78.2
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:679020": {
+  "label": "Will Éric Zemmour win the 2027 French presidential election?",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   76.6
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:1107878": {
+  "label": "Will the U.S. invade Cuba in 2026?",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-26",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   72.2
   ],
   "lane": "рынки"
  }
