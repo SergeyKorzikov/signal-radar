@@ -3991,13 +3991,15 @@
   "first_seen": "2026-12-16",
   "weeks": [
    "2026-W50",
-   "2026-W51"
+   "2026-W51",
+   "2026-W52"
   ],
   "scores": [
    88,
-   92
+   92,
+   84
   ],
-  "lane": "рынки"
+  "lane": "культура и мемы"
  },
  "trends:meghan, duchess of sussex": {
   "label": "meghan, duchess of sussex",
@@ -5007,7 +5009,7 @@
    "2026-W52"
   ],
   "scores": [
-   82.6
+   74.7
   ],
   "lane": "технологии"
  },
@@ -5043,7 +5045,7 @@
    "2026-W52"
   ],
   "scores": [
-   72.3
+   71.5
   ],
   "lane": "технологии"
  },
@@ -5151,7 +5153,7 @@
    "2026-W52"
   ],
   "scores": [
-   75.7
+   75.2
   ],
   "lane": "технологии"
  },
@@ -5211,7 +5213,7 @@
    "2026-W52"
   ],
   "scores": [
-   85.0
+   84.3
   ],
   "lane": "игры"
  },
@@ -5272,6 +5274,114 @@
   ],
   "scores": [
    72.2
+  ],
+  "lane": "рынки"
+ },
+ "curl example": {
+  "label": "curl examples",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-27",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   72.5
+  ],
+  "lane": "технологии"
+ },
+ "trends:casa": {
+  "label": "casa",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-27",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:बांग्लादेश": {
+  "label": "बांग्लादेश",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-27",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:melissa vargas": {
+  "label": "melissa vargas",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-27",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "itch:https://zefrost.itch.io/sprout-valley": {
+  "label": "Sprout Valley",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-27",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "coingecko:magma-finance": {
+  "label": "Magma Finance (MAGMA)",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-27",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:tau-fa": {
+  "label": "TAU FA (TAUFA)",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-27",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   83.2
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:559688": {
+  "label": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-27",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   72.3
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:kaspa": {
+  "label": "Kaspa (KAS)",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-27",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   64.7
   ],
   "lane": "рынки"
  }
