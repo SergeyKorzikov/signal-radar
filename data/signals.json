@@ -5009,7 +5009,7 @@
    "2026-W52"
   ],
   "scores": [
-   74.7
+   80.8
   ],
   "lane": "технологии"
  },
@@ -5045,7 +5045,7 @@
    "2026-W52"
   ],
   "scores": [
-   71.5
+   71.4
   ],
   "lane": "технологии"
  },
@@ -5285,7 +5285,7 @@
    "2026-W52"
   ],
   "scores": [
-   72.5
+   72.1
   ],
   "lane": "технологии"
  },
@@ -5382,6 +5382,126 @@
   ],
   "scores": [
    64.7
+  ],
+  "lane": "рынки"
+ },
+ "blood lang": {
+  "label": "blood lang",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-28",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   71.7
+  ],
+  "lane": "технологии"
+ },
+ "trends:ösym": {
+  "label": "ösym",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-28",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:uyarı": {
+  "label": "uyarı",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-28",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:bangladesh": {
+  "label": "bangladesh",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-28",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   83.7
+  ],
+  "lane": "культура и мемы"
+ },
+ "kym:evil-gotham-chess": {
+  "label": "Evil Gotham Chess",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-28",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   81.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:5793160": {
+  "label": "Frutiger Sportsplex",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-28",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://jokupelle.itch.io/ages-of-conflict": {
+  "label": "Ages of Conflict: World War Simulator",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-28",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "polymarket:679055": {
+  "label": "Will Karim Bouamrane win the 2027 French presidential election?",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-28",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:559661": {
+  "label": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-28",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   73.0
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:7987396": {
+  "label": "Will Trump veto the chip export bill?",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-28",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   69.9
   ],
   "lane": "рынки"
  }
