@@ -5009,7 +5009,7 @@
    "2026-W52"
   ],
   "scores": [
-   80.8
+   74.6
   ],
   "lane": "технологии"
  },
@@ -5045,7 +5045,7 @@
    "2026-W52"
   ],
   "scores": [
-   71.4
+   71.9
   ],
   "lane": "технологии"
  },
@@ -5285,7 +5285,7 @@
    "2026-W52"
   ],
   "scores": [
-   72.1
+   74.8
   ],
   "lane": "технологии"
  },
@@ -5393,7 +5393,7 @@
    "2026-W52"
   ],
   "scores": [
-   71.7
+   72.9
   ],
   "lane": "технологии"
  },
@@ -5502,6 +5502,102 @@
   ],
   "scores": [
    69.9
+  ],
+  "lane": "рынки"
+ },
+ "trends:snow storm weather forecast": {
+  "label": "snow storm weather forecast",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-29",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:vestel": {
+  "label": "vestel",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-29",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:toboágua insano-beach park": {
+  "label": "toboágua insano-beach park",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-29",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "roblox:601130232": {
+  "label": "Bee Swarm Simulator",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-29",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.8
+  ],
+  "lane": "игры"
+ },
+ "roblox:5750914919": {
+  "label": "Fisch🎄[✨MERRYLIGHT]",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-29",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "игры"
+ },
+ "coingecko:impossible-cloud-network-token": {
+  "label": "Impossible Cloud Network Token (ICNT)",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-29",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   79.5
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:aero": {
+  "label": "Aero (AERO)",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-29",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   77.7
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:559680": {
+  "label": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
+  "first_week": "2026-W52",
+  "first_seen": "2026-12-29",
+  "weeks": [
+   "2026-W52"
+  ],
+  "scores": [
+   76.6
   ],
   "lane": "рынки"
  }

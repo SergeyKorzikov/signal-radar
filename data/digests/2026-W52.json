@@ -1,10 +1,10 @@
 {
  "week": "2026-W52",
- "start": "2026-12-19T00:00:00+00:00",
- "end": "2026-12-26T00:00:00+00:00",
- "generated_at": "2026-12-28T14:00+00:00",
+ "start": "2026-12-20T00:00:00+00:00",
+ "end": "2026-12-27T00:00:00+00:00",
+ "generated_at": "2026-12-29T13:15+00:00",
  "analyst": "local",
- "summary": "Сигналы недели объединяются вокруг трендов в сфере технологий (DApps, Blood, API), криптовалют и ставок на политические события, а также вирусных мемов, отражающих социальную и культурную напряжённость. В первую очередь стоит следить за активностью в крипто-платформах (Magma Finance), ставках на выборы и политику, а также за ростом интереса к инструментам разработки и ИИ-интерфейсам, что может указывать на сдвиг в технологических приоритетах.",
+ "summary": "Сигналы недели объединяются вокруг тем, связанных с технологиями (DApps, curl, Blood), игровыми и мемными трендами, а также криптовалютными и политическими ставками. В первую очередь стоит следить за ростом интереса к криптовалютным активам (AERO, Magma Finance, ICNT) и мемами, отражающими социальные и культурные тренды, что может сигнализировать о смене волатильности и поведения пользователей.",
  "lanes": [
   "наука",
   "технологии",
@@ -14,50 +14,50 @@
  ],
  "stats": {
   "docs": {
-   "arxiv": 4456,
-   "biorxiv": 1183,
-   "github": 3475,
+   "arxiv": 4844,
+   "biorxiv": 1121,
+   "github": 3499,
    "huggingface": 600,
-   "hn": 1786
+   "hn": 1807
   },
-  "candidates": 757,
+  "candidates": 789,
   "history_weeks": 12,
   "items": {
    "wikipedia": 400,
    "trends": 60,
    "kym": 16,
    "urban": 10,
-   "roblox": 144,
+   "roblox": 142,
    "steam": 100,
    "itch": 36,
-   "polymarket": 35,
+   "polymarket": 33,
    "coingecko": 15,
    "modrinth": 100,
-   "_themes": 184
+   "_themes": 170
   }
  },
  "main": [
   {
-   "term": "decentralized application",
-   "label": "decentralized applications",
-   "now": 41,
+   "term": "curl example",
+   "label": "curl examples",
+   "now": 53,
    "by_source": {
-    "github": 41
+    "github": 53
    },
    "by_kind": {
     "research": 0,
-    "builder": 41,
+    "builder": 53,
     "talk": 0
    },
-   "expected": 0.5,
-   "growth": 4.805,
-   "acceleration": 1.334,
+   "expected": 0.52,
+   "growth": 5.151,
+   "acceleration": 1.4,
    "n_kinds": 1,
-   "builder_weight": 222.1,
-   "stars_per_day": 3355.8,
+   "builder_weight": 193.11,
+   "stars_per_day": 706.0,
    "novelty": 1.0,
    "focus": 1.0,
-   "specificity": 0.61,
+   "specificity": 0.91,
    "weeks_seen": 1,
    "series": [
     0.0,
@@ -68,7 +68,7 @@
     0.0,
     0.0,
     0.0,
-    42.21
+    52.66
    ],
    "series_by_kind": {
     "research": [
@@ -91,7 +91,7 @@
      0,
      0,
      0,
-     41
+     53
     ],
     "talk": [
      0,
@@ -118,74 +118,85 @@
    ],
    "parts": {
     "growth": 1.0,
-    "acceleration": 0.945,
+    "acceleration": 0.958,
     "diversity": 0.0,
-    "builders": 0.988,
-    "media_gap": 0.998,
+    "builders": 0.976,
+    "media_gap": 0.5,
     "toy_test": 0.2,
     "novelty": 1.0,
     "focus": 1.0
    },
-   "score": 80.8,
+   "score": 74.8,
    "aliases": [
-    "sound waves",
-    "wuthering waves",
-    "waveshare",
-    "epaper",
-    "cryptography",
-    "wuwa"
+    "ready python",
+    "copy ready python",
+    "copy ready",
+    "token pricing",
+    "context limits",
+    "chat completions",
+    "parallel tool calls",
+    "api examples",
+    "model id",
+    "pdf analysis",
+    "llm api",
+    "abliterated llm",
+    "nanogpt",
+    "openai compatible",
+    "reasoning model",
+    "golang",
+    "nodejs"
    ],
    "examples": [
     {
      "source": "github",
-     "title": "Ritukowalski/waves-diamond-bundle: Waves Diamond Bundle is an audio processing plugin collection for mixing and mastering on Windows. Includes dynamic range control, noise reduction restoration and bass enhancement tools",
-     "url": "https://github.com/Ritukowalski/waves-diamond-bundle",
-     "snippet": "ner-waves-diamond-bundle cryptography decentralized-applications diamond-bundle music setup-waves-diamond-bundle smart-contracts sound-waves water-wave-animation waves waves-diamond waves-diamond-bundle-basics waves-diamond-bundle-course waves-diamond-bundle-install waves-diamond-bundle-tutorial waveshare web-audio wut",
+     "title": "DeepfakeShield-Online/deepfake-image-detector: Deepfake image detection API for spotting possible face swaps in JPEG, PNG and WebP photos. Python and cURL examples for DeepFakeShield.",
+     "url": "https://github.com/DeepfakeShield-Online/deepfake-image-detector",
+     "snippet": "ion deepfake-detector deepfake-image-detection deepfakeshield face-swap-detection image-forensics python rest-api",
      "meta": {
-      "stars": 466,
-      "stars_per_day": 83.7
+      "stars": 138,
+      "stars_per_day": 23.6
      }
     },
     {
      "source": "github",
-     "title": "Pxie67/waves-puigchild-670: For mixing engineers, Waves Puigchild 670 is the stereo compressor plugin that replicates the Fairchild 670 tube limiter for vintage bus compression.",
-     "url": "https://github.com/Pxie67/waves-puigchild-670",
-     "snippet": "beginner-puigchild-670 cryptography decentralized-applications epaper music puigchild-670 setup-waves-puigchild-670 sound-waves waves waves-puigchild waves-puigchild-670-basics waves-puigchild-670-course waves-puigchild-670-install waves-puigchild-670-release waves-puigchild-670-tutorial waveshare wavespeed web-audio w",
+     "title": "uhysejitareco/kimi-k3-1-pro-abliterated-lyber-api: Kimi K3.1 Pro Abliterated (Lyber) API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cURL examples.",
+     "url": "https://github.com/uhysejitareco/kimi-k3-1-pro-abliterated-lyber-api",
+     "snippet": "llm api-examples chat-completions curl golang kimi-k3-1-pro kimi-k3-1-pro-abliterated-lyber kimi-k3-1-pro-abliterated-lyber-api llm-api long-context lyber moonshot-ai nanogpt nodejs openai-compatible python reasoning-model structured-output tool-calling typescript",
      "meta": {
-      "stars": 463,
-      "stars_per_day": 83.2
+      "stars": 54,
+      "stars_per_day": 16.0
      }
     },
     {
      "source": "github",
-     "title": "hawkscripthub/waves-abbey-road-reverb-plates: Models vintage EMI plate reverb decay and resonance for mixing and mastering with Waves Abbey Road Reverb Plates.",
-     "url": "https://github.com/hawkscripthub/waves-abbey-road-reverb-plates",
-     "snippet": "graphy dartlang decentralized-applications epaper music ok-ww ozw smart-contracts sound-waves waves waves-abbey-road-reverb waves-abbey-road-reverb-tutorial waves-abbey-road-saturator-tutorial waves-abbey-road-vinyl-tutorial waveshare web-audio wuthering-waves wuthering-waves-hack wuwa",
+     "title": "uhysejitareco/abliterated-large-flash-v2-api: Abliterated Large Flash v2 API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cURL examples.",
+     "url": "https://github.com/uhysejitareco/abliterated-large-flash-v2-api",
+     "snippet": "large-flash-v2 abliterated-large-flash-v2-api abliterated-llm abliterated-model abliteration-ai api-examples chat-completions curl golang llm-api long-context nanogpt nodejs openai-compatible parallel-tool-calls python reasoning-model tool-calling typescript vision-language-model",
      "meta": {
-      "stars": 461,
-      "stars_per_day": 82.9
+      "stars": 54,
+      "stars_per_day": 15.8
      }
     }
    ],
    "fit": 0.0,
    "fit_domain": "",
    "domains": [
-    "Rust"
+    "Python"
    ],
-   "earn": 4.0,
-   "learn": 8.0,
+   "earn": 8.0,
+   "learn": 9.0,
    "lane": "технологии",
    "toy": {
-    "comments": 2,
+    "comments": 0,
     "skeptic": 0,
     "enthusiast": 0,
     "examples": []
    },
    "toy_score": 0.2,
-   "media": 1,
-   "media_gap": 0.998,
-   "llm_title": "Децентрализованные приложения (DApps)",
-   "llm_what": "приложения, работающие без централизованного сервера",
+   "media": null,
+   "media_gap": 0.5,
+   "llm_title": "Примеры использования curl",
+   "llm_what": "примеры использования библиотеки или API в языке C++",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "roblox": {
@@ -200,62 +211,66 @@
      "count": 0
     },
     "github": {
-     "count": 4688
+     "count": 517
+    },
+    "domain": {
+     "domain": "curlexamples.com",
+     "free": true
     }
    },
-   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 4688 репозиториев",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 517 репозиториев · домен curlexamples.com свободен",
    "analysis": {
-    "what": "Децентрализованные приложения (DApps) — это программные продукты, работающие без централизованного управления, часто использующие блокчейн. В примерах они упоминаются в контексте аудиопроцессоров, но в реальных репозиториях — как часть технических терминов, связанных с криптовалютами и смарт-контрактами.",
-    "why_now": "Упоминаний в GitHub за неделю — 41, при ожидаемых 0.5, рост в 28 раз; звёзд в день — 3355.8.",
-    "earn_why": "DApps в текущем состоянии — не прибыльный продукт без крипто-интеграции. Большинство репозиториев — технические, не имеющие прямого рынка.",
-    "learn_why": "Для понимания DApps важно знать блокчейн, смарт-контракты и криптовалюты. Это требует 2–3 лет изучения.",
-    "kill_criteria": "Появление 10+ репозиториев с DApp-кодом, не связанных с криптовалютами или смарт-контрактами, и отсутствие активных обсуждений в сообществе.",
+    "what": "Примеры использования команды curl для вызова API — набор кода, который позволяет отправлять запросы к сервисам, например, к LLM-моделям или детекторам фейковых изображений.",
+    "why_now": "Упоминаний за неделю — 53, в 35.5 раза больше, чем ожидаемых (0.52)",
+    "earn_why": "Можно быстро создавать и тестировать API-интеграции, особенно в LLM-сфере",
+    "learn_why": "Знание curl-запросов позволяет быстро работать с API-сервисами, что важно в разработке ИИ-приложений",
+    "kill_criteria": "Появление 10+ репозиториев с отсутствием curl-примеров или отсутствие активных коммитов в течение 2 недель",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать DApp-платформу для управления цифровыми активами с использованием смарт-контрактов",
-      "first_step": "Найти 3 репозитория на GitHub с DApp-кодом и проанализировать структуру смарт-контрактов"
+      "idea": "Создать инструмент для быстрого тестирования API-сервисов с помощью curl",
+      "first_step": "Создать репозиторий на GitHub с примерами curl-запросов к LLM-моделям и детекторам фейковых изображений"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Написать обзор DApps и их роли в крипто-экосистеме для начинающих",
-      "first_step": "Собрать 5 примеров DApp-репозиториев с GitHub и выделить общие паттерны"
+      "idea": "Подготовить обучающий материал по использованию curl для работы с API-моделями",
+      "first_step": "Собрать 5–10 актуальных примеров из GitHub и оформить в виде пошагового гайд-документа"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать NFT-мод, основанный на DApp-логике (например, цифровой аудиопроцессор)",
-      "first_step": "Создать концепт NFT-моды с встроенной DApp-логикой и проверить на GitHub"
+      "idea": "Разработать мод для Minecraft, который использует curl для проверки фейковых изображений",
+      "first_step": "Проверить, возможно ли интегрировать curl-запросы в Minecraft-мод с помощью библиотеки, например, в Python-модулях"
      }
     ],
-    "cheap_bet": "Найти 3 репозитория на GitHub с DApp-кодом и проанализировать структуру смарт-контрактов",
-    "title_ru": "Децентрализованные приложения (DApps)",
+    "cheap_bet": "Создать репозиторий на GitHub с примерами curl-запросов к LLM-моделям и детекторам фейковых изображений",
+    "title_ru": "Примеры использования curl",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "curl example",
-   "label": "curl examples",
-   "now": 28,
+   "term": "decentralized application",
+   "label": "decentralized applications",
+   "now": 38,
    "by_source": {
-    "github": 28
+    "github": 38
    },
    "by_kind": {
     "research": 0,
-    "builder": 28,
+    "builder": 38,
     "talk": 0
    },
-   "expected": 0.5,
-   "growth": 4.271,
-   "acceleration": 1.221,
+   "expected": 0.52,
+   "growth": 4.681,
+   "acceleration": 1.301,
    "n_kinds": 1,
-   "builder_weight": 103.9,
-   "stars_per_day": 401.0,
+   "builder_weight": 202.99,
+   "stars_per_day": 2882.3,
    "novelty": 1.0,
    "focus": 1.0,
-   "specificity": 0.85,
+   "specificity": 0.58,
    "weeks_seen": 1,
    "series": [
     0.0,
@@ -266,7 +281,7 @@
     0.0,
     0.0,
     0.0,
-    28.82
+    37.76
    ],
    "series_by_kind": {
     "research": [
@@ -289,7 +304,7 @@
      0,
      0,
      0,
-     28
+     38
     ],
     "talk": [
      0,
@@ -316,67 +331,65 @@
    ],
    "parts": {
     "growth": 0.994,
-    "acceleration": 0.877,
+    "acceleration": 0.935,
     "diversity": 0.0,
-    "builders": 0.84,
+    "builders": 0.988,
     "media_gap": 0.5,
     "toy_test": 0.2,
     "novelty": 1.0,
     "focus": 1.0
    },
-   "score": 72.1,
+   "score": 74.6,
    "aliases": [
-    "ready python",
-    "copy ready python",
-    "copy ready",
-    "token pricing",
-    "context limits",
-    "api examples",
-    "model id",
-    "nanogpt"
+    "sound waves",
+    "wuthering waves",
+    "cryptography",
+    "epaper",
+    "wuwa",
+    "wavespeed"
    ],
    "examples": [
     {
      "source": "github",
-     "title": "DeepfakeShield-Online/deepfake-image-detector: Deepfake image detection API for spotting possible face swaps in JPEG, PNG and WebP photos. Python and cURL examples for DeepFakeShield.",
-     "url": "https://github.com/DeepfakeShield-Online/deepfake-image-detector",
-     "snippet": "ion deepfake-detector deepfake-image-detection deepfakeshield face-swap-detection image-forensics python rest-api",
+     "title": "hawkscripthub/waves-abbey-road-reverb-plates: Models vintage EMI plate reverb decay and resonance for mixing and mastering with Waves Abbey Road Reverb Plates.",
+     "url": "https://github.com/hawkscripthub/waves-abbey-road-reverb-plates",
+     "snippet": "graphy dartlang decentralized-applications epaper music ok-ww ozw smart-contracts sound-waves waves waves-abbey-road-reverb waves-abbey-road-reverb-tutorial waves-abbey-road-saturator-tutorial waves-abbey-road-vinyl-tutorial waveshare web-audio wuthering-waves wuthering-waves-hack wuwa",
      "meta": {
-      "stars": 134,
-      "stars_per_day": 27.5
+      "stars": 511,
+      "stars_per_day": 78.2
      }
     },
     {
      "source": "github",
-     "title": "uhysejitareco/kimi-k3-1-pro-abliterated-yetalabs-api: Kimi K3.1 Pro Abliterated (YetaLabs) API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cURL examples.",
-     "url": "https://github.com/uhysejitareco/kimi-k3-1-pro-abliterated-yetalabs-api",
-     "snippet": "llm api-examples chat-completions curl golang kimi-k3-1-pro kimi-k3-1-pro-abliterated-yetalabs kimi-k3-1-pro-abliterated-yetalabs-api llm-api moonshot-ai nanogpt nodejs openai-compatible python reasoning-model structured-output tool-calling typescript vision-language-model yetalabs",
+     "title": "qiangc3lik16/waves-abbey-road-chambers: Waves Abbey Road Chambers; convolution reverb plugin for the Windows desktop; Studio Two echo chamber impulse response, stepped chamber send and filter controls.",
+     "url": "https://github.com/qiangc3lik16/waves-abbey-road-chambers",
+     "snippet": "audio audio-plugin cinesamples-cinewinds-windows-11 cryptography decentralized-applications macos-waves-abbey-road music portable-waves-abbey-road pro-tools-audio road-chambers spitfire-abbey-road-two-installer spitfire-orchestra vst waves waves-abbey-road-desktop waves-abbey-road-saturator-tutorial waves-abbey-road-vi",
      "meta": {
-      "stars": 55,
-      "stars_per_day": 14.9
+      "stars": 506,
+      "stars_per_day": 77.4
      }
     },
     {
      "source": "github",
-     "title": "uhysejitareco/deepseek-v4-1-flash-1214-uncensored-api: DeepSeek V4.1 Flash 1214 Uncensored API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cURL examples.",
-     "url": "https://github.com/uhysejitareco/deepseek-v4-1-flash-1214-uncensored-api",
-     "snippet": "chat-completions curl deepseek deepseek-v4-1-flash deepseek-v4-1-flash-1214-uncensored deepseek-v4-1-flash-1214-uncensored-api golang llm-api nanogpt nodejs openai-compatible parallel-tool-calls python reasoning-model structured-output tool-calling typescript uncensored-llm vision-language-model",
+     "title": "Lrussell100/waves-eddie-kramer-effects: Models analog studio gear chains with tube saturation, tape and EQ curves in the Windows plugin suite Waves Eddie Kramer Effects.",
+     "url": "https://github.com/Lrussell100/waves-eddie-kramer-effects",
+     "snippet": "nner-waves-eddie-kramer-effects cryptography decentralized-applications eddie-kramer kramer-effects music smart-contracts sound-waves waves waves-eddie waves-eddie-kramer-effects-basics waves-eddie-kramer-effects-course waves-eddie-kramer-effects-guide waves-eddie-kramer-effects-install waves-eddie-kramer-effects-tutor",
      "meta": {
-      "stars": 54,
-      "stars_per_day": 14.6
+      "stars": 501,
+      "stars_per_day": 76.7
      }
     }
    ],
-   "fit": 0.04,
-   "fit_domain": "neuroscience",
+   "fit": 0.0,
+   "fit_domain": "",
    "domains": [
-    "Python"
+    "Rust"
    ],
-   "earn": 8.0,
-   "learn": 7.0,
+   "earn": 7.0,
+   "learn": 9.0,
    "lane": "технологии",
    "toy": {
-    "comments": 0,
+    "comments": 2,
     "skeptic": 0,
     "enthusiast": 0,
     "examples": []
@@ -384,8 +397,8 @@
    "toy_score": 0.2,
    "media": null,
    "media_gap": 0.5,
-   "llm_title": "Примеры curl для API",
-   "llm_what": "примеры использования библиотеки или API для curl",
+   "llm_title": "Децентрализованные приложения (DApps)",
+   "llm_what": "приложения, работающие без централизованного сервера",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "modrinth": {
@@ -395,41 +408,37 @@
      "count": 0
     },
     "github": {
-     "count": 516
-    },
-    "domain": {
-     "domain": "curlexamples.com",
-     "free": true
+     "count": 4684
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 516 репозиториев · домен curlexamples.com свободен",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 4684 репозиториев",
    "analysis": {
-    "what": "Примеры команд curl для работы с API моделей искусственного интеллекта, в основном в формате кода на Python, Go, Node.js и других языках. Используются для тестирования и взаимодействия с API, например, DeepSeek, Kimi, DeepfakeShield.",
-    "why_now": "28 упоминаний за неделю при ожидаемых 0.5, рост в 19.3 раза",
-    "earn_why": "Можно быстро создать рабочий инструмент, который будет полезен разработчикам и компаниям, использующим API ИИ",
-    "learn_why": "Знание curl-запросов и API-интерфейсов ИИ-моделей позволяет быстро адаптироваться к новым продуктам",
-    "kill_criteria": "Появление 10+ неактивных репозиториев на GitHub без обновлений в течение 30 дней",
+    "what": "Децентрализованные приложения (DApps) — это приложения, работающие без централизованного сервера, где код и данные хранятся на блокчейне. Сейчас в них активно используются технологии, связанные с звуком и аудиопроцессорами, например, имитация звуковых эффектов Abbey Road.",
+    "why_now": "Упоминаний в GitHub за неделю — 38, что в 25,7 раза выше ожидаемого (0,52).",
+    "earn_why": "DApps с аудио-функциями могут быть использованы в музыкальных и производственных процессах, где важна прозрачность и контроль",
+    "learn_why": "Понимание DApps и их интеграции с аудиотехнологиями позволяет быстро адаптироваться к новым рынкам",
+    "kill_criteria": "Нет роста упоминаний в GitHub в течение 3 недель или отсутствие активных разработок в репозиториях",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать инструмент для быстрого тестирования API ИИ-моделей с помощью curl-команд",
-      "first_step": "Создать репозиторий на GitHub с примерами curl для популярных API (DeepSeek, Kimi, DeepfakeShield)"
+      "idea": "Создать DApp, который использует звуковые эффекты Abbey Road для аудиомиксинга в блокчейн-среде",
+      "first_step": "Найти и проанализировать 3 репозитория на GitHub, связанные с DApps и звуком"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Написать обзор и сравнительную таблицу API моделей с примерами curl-запросов",
-      "first_step": "Собрать 5–10 примеров из GitHub, проверить их работоспособность и оформить в виде таблицы"
+      "idea": "Предложить обучение пользователям работе с DApps через примеры звуковых моделей и смесей",
+      "first_step": "Собрать 3 примера из GitHub, где DApp используется в аудиопроцессе"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать веб-сайт с интерактивными примерами curl-запросов для разных API",
-      "first_step": "Проверить, что домен curlexamples.com свободен и создать базу примеров"
+      "idea": "Разработать NFT-модель, имитирующую звуковые эффекты Abbey Road, используя DApp-технологии",
+      "first_step": "Проверить, есть ли в репозиториях код, позволяющий встраивать звуковые эффекты в DApp"
      }
     ],
-    "cheap_bet": "Создать репозиторий на GitHub с примерами curl для популярных API (DeepSeek, Kimi, DeepfakeShield)",
-    "title_ru": "Примеры curl для API",
+    "cheap_bet": "Найти и проанализировать 3 репозитория на GitHub, связанные с DApps и звуком",
+    "title_ru": "Децентрализованные приложения (DApps)",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -437,24 +446,24 @@
   {
    "term": "blood lang",
    "label": "blood lang",
-   "now": 27,
+   "now": 34,
    "by_source": {
-    "github": 27
+    "github": 34
    },
    "by_kind": {
     "research": 0,
-    "builder": 27,
+    "builder": 34,
     "talk": 0
    },
-   "expected": 0.5,
-   "growth": 4.22,
-   "acceleration": 1.211,
+   "expected": 0.52,
+   "growth": 4.525,
+   "acceleration": 1.268,
    "n_kinds": 1,
-   "builder_weight": 97.83,
-   "stars_per_day": 610.2,
+   "builder_weight": 120.17,
+   "stars_per_day": 680.5,
    "novelty": 1.0,
    "focus": 1.0,
-   "specificity": 0.77,
+   "specificity": 0.85,
    "weeks_seen": 1,
    "series": [
     0.0,
@@ -465,7 +474,7 @@
     0.0,
     0.0,
     0.0,
-    27.79
+    33.78
    ],
    "series_by_kind": {
     "research": [
@@ -488,7 +497,7 @@
      0,
      0,
      0,
-     27
+     34
     ],
     "talk": [
      0,
@@ -515,44 +524,44 @@
    ],
    "parts": {
     "growth": 0.988,
-    "acceleration": 0.871,
+    "acceleration": 0.917,
     "diversity": 0.0,
-    "builders": 0.828,
+    "builders": 0.875,
     "media_gap": 0.5,
     "toy_test": 0.2,
     "novelty": 1.0,
     "focus": 1.0
    },
-   "score": 71.7,
+   "score": 72.9,
    "examples": [
-    {
-     "source": "github",
-     "title": "danielwh2/dormer: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
-     "url": "https://github.com/danielwh2/dormer",
-     "snippet": "s apple-silicon avfoundation blood-lang browser-automation macos mcp sdk videotoolbox webkit",
-     "meta": {
-      "stars": 479,
-      "stars_per_day": 105.0
-     }
-    },
     {
      "source": "github",
      "title": "erkamyaman/blood-native: Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
      "url": "https://github.com/erkamyaman/blood-native",
      "snippet": "pp-framework blood blood-lang cli cross-platform elm-architecture expo fabric ios mobile mobile-development native native-apps programming-language react-native typescript webassembly",
      "meta": {
-      "stars": 466,
-      "stars_per_day": 102.9
+      "stars": 555,
+      "stars_per_day": 100.9
      }
     },
     {
      "source": "github",
-     "title": "Heman10x-NGU/llama.blood: llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
-     "url": "https://github.com/Heman10x-NGU/llama.blood",
-     "snippet": "pple-silicon blood-lang claude-code cuda gguf h100 inference kv-cache llama-cpp llm local-llm metal nvidia openai",
+     "title": "danielwh2/dormer: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+     "url": "https://github.com/danielwh2/dormer",
+     "snippet": "s apple-silicon avfoundation blood-lang browser-automation macos mcp sdk videotoolbox webkit",
      "meta": {
-      "stars": 255,
-      "stars_per_day": 83.8
+      "stars": 488,
+      "stars_per_day": 88.2
+     }
+    },
+    {
+     "source": "github",
+     "title": "Dafenxz0/blooddesk: Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS bro",
+     "url": "https://github.com/Dafenxz0/blooddesk",
+     "snippet": "blood-lang formal-verification remote-desktop rustdesk systems-programming websocket zero-install zstd",
+     "meta": {
+      "stars": 177,
+      "stars_per_day": 69.3
      }
     }
    ],
@@ -561,7 +570,7 @@
    "domains": [
     "Python",
     "C",
-    "TypeScript"
+    "Shell"
    ],
    "earn": 8.0,
    "learn": 7.0,
@@ -575,8 +584,8 @@
    "toy_score": 0.2,
    "media": null,
    "media_gap": 0.5,
-   "llm_title": "Язык Blood для разработки",
-   "llm_what": "язык программирования для разработки на платформах iOS/Android и macOS",
+   "llm_title": "Язык Blood для приложений",
+   "llm_what": "язык программирования для быстрого разработки нативных приложений",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "modrinth": {
@@ -586,41 +595,41 @@
      "count": 0
     },
     "github": {
-     "count": 61
+     "count": 78
     },
     "domain": {
      "domain": "bloodlang.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 1 · Steam: 0 игр · GitHub: 61 репозиториев · домен bloodlang.com занят",
+   "occupancy_text": "моды Minecraft: 1 · Steam: 0 игр · GitHub: 78 репозиториев · домен bloodlang.com занят",
    "analysis": {
-    "what": "Язык Blood — это инструмент для разработки программ, созданный с фокусом на скорость и эффективность, используемый для построения приложений, браузерных автоматизаций и локальных моделей ИИ. Он активно применяется в Rust-проектах и для оптимизации работы на Apple Silicon и GPU.",
-    "why_now": "Увеличение упоминаний в 18.6 раз — с 0.5 до 27 за неделю, при этом на GitHub за сутки 610 звёзд, что указывает на резкий рост интереса.",
-    "earn_why": "Можно быстро создавать высокопроизводительные приложения и ИИ-модели, что позволяет быстро запускать продукты с низким порогом входа.",
-    "learn_why": "Знание Blood даёт преимущество в разработке на Rust и оптимизации для Apple Silicon и GPU — это актуально для специализированных проектов.",
-    "kill_criteria": "Появление хотя бы одного крупного проекта, использующего Blood, с открытым исходным кодом и стабильной поддержкой, — и при этом отсутствие активных сообществ или документации.",
+    "what": "Язык Blood — это технология для создания приложений, особенно на iOS и Android, с акцентом на скорость и безопасность. Он используется в репозиториях на GitHub для разработки нативных приложений и системных инструментов.",
+    "why_now": "34 упоминания за неделю против ожидаемых 0.52, рост в 23 раза",
+    "earn_why": "Можно быстро создать прототип приложения и продемонстрировать его преимущества",
+    "learn_why": "Технология находится на ранней стадии, но есть активные разработчики и примеры, что позволяет быстро освоить суть",
+    "kill_criteria": "Появление хотя бы одного крупного проекта, использующего Blood, без поддержки или документации",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать библиотеку для быстрой разработки приложений на iOS и Android с использованием Blood",
-      "first_step": "Создать репозиторий на GitHub с примером приложения, использующего Blood и Expo, и добавить документацию"
+      "idea": "Создать приложение для нативной разработки на iOS/Android с использованием языка Blood",
+      "first_step": "Создать репозиторий на GitHub с примером приложения, использующего Blood и Expo"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Предоставить обучающий курс по использованию Blood для разработки приложений и локальных ИИ-моделей",
-      "first_step": "Собрать 3-5 примеров проектов из GitHub и оформить их в виде пошагового руководства"
+      "idea": "Провести обзор преимуществ Blood по сравнению с React Native и Rust",
+      "first_step": "Собрать данные из GitHub-репозиториев и выделить ключевые метрики: скорость, память, безопасность"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, использующий Blood-движок для рендеринга и визуализации",
-      "first_step": "Найти репозиторий с примером рендеринга в Rust и адаптировать его под Blood"
+      "idea": "Разработать мод для Minecraft, использующий Blood как пример языка для системного программирования",
+      "first_step": "Найти репозиторий с примером использования Blood в системных приложениях и адаптировать его под Minecraft"
      }
     ],
-    "cheap_bet": "Создать репозиторий на GitHub с примером приложения, использующего Blood и Expo, и добавить документацию",
-    "title_ru": "Язык Blood для разработки",
+    "cheap_bet": "Создать репозиторий на GitHub с примером приложения, использующего Blood и Expo",
+    "title_ru": "Язык Blood для приложений",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -628,24 +637,24 @@
   {
    "term": "arturia pigment tutorial",
    "label": "arturia pigments tutorial",
-   "now": 26,
+   "now": 27,
    "by_source": {
-    "github": 26
+    "github": 27
    },
    "by_kind": {
     "research": 0,
-    "builder": 26,
+    "builder": 27,
     "talk": 0
    },
-   "expected": 1.57,
-   "growth": 3.394,
-   "acceleration": 1.484,
+   "expected": 1.63,
+   "growth": 3.415,
+   "acceleration": 1.485,
    "n_kinds": 1,
-   "builder_weight": 140.68,
-   "stars_per_day": 2114.8,
+   "builder_weight": 144.08,
+   "stars_per_day": 2036.4,
    "novelty": 0.88,
    "focus": 1.0,
-   "specificity": 0.76,
+   "specificity": 0.73,
    "weeks_seen": 2,
    "series": [
     0.0,
@@ -656,7 +665,7 @@
     0.0,
     0.0,
     8.1,
-    26.77
+    26.83
    ],
    "series_by_kind": {
     "research": [
@@ -679,7 +688,7 @@
      0,
      0,
      9,
-     26
+     27
     ],
     "talk": [
      0,
@@ -705,22 +714,22 @@
     "now"
    ],
    "parts": {
-    "growth": 0.92,
-    "acceleration": 0.975,
+    "growth": 0.94,
+    "acceleration": 0.976,
     "diversity": 0.0,
-    "builders": 0.908,
+    "builders": 0.917,
     "media_gap": 0.5,
     "toy_test": 0.2,
     "novelty": 0.88,
     "focus": 1.0
    },
-   "score": 71.4,
+   "score": 71.9,
    "aliases": [
     "arturia keylab",
     "bitwig",
     "arturia",
-    "audio plugin",
-    "synthesizer"
+    "synthesizer",
+    "audio plugin"
    ],
    "examples": [
     {
@@ -729,28 +738,28 @@
      "url": "https://github.com/raniadang1995/arturia-rev-tape",
      "snippet": "ia arturia-5 arturia-dx7-v-tutorial arturia-filter-mini-tutorial arturia-keylab arturia-pigments-6-tutorial arturia-pigments-windows-installation arturia-prophet-v-tutorial arturia-rev-plate-140 audio-plugin bitwig controller microfreak midi osc rev-tape setup-arturia-v-collection synthesizer vst",
      "meta": {
-      "stars": 463,
-      "stars_per_day": 82.7
+      "stars": 504,
+      "stars_per_day": 76.7
      }
     },
     {
      "source": "github",
-     "title": "corerockhawk48/arturia-chorus-jun-6: Chorus Jun 6 is an Arturia chorus effect plugin that thickens and widens audio with vintage-style modulation on Windows and macOS.",
-     "url": "https://github.com/corerockhawk48/arturia-chorus-jun-6",
-     "snippet": "a arturia-5 arturia-chorus-dimension-d-tutorial arturia-dx7-v-tutorial arturia-dx7-v-windows-11 arturia-filter-mini-tutorial arturia-keylab arturia-pigments-6-tutorial arturia-prophet-v-tutorial audio-plugin bitwig chorus-jun controller jun-6 midi osc setup-arturia-v-collection synthesizer vst",
+     "title": "Fandilebedev/arturia-synthi-v: Arturia Synthi V is a virtual EMS Synthi AKS synthesizer plugin for Windows DAWs. Includes pin matrix routing, a joystick controller and a built-in sequencer.",
+     "url": "https://github.com/Fandilebedev/arturia-synthi-v",
+     "snippet": "ria arturia-5 arturia-dx7-v-tutorial arturia-filter-mini-tutorial arturia-keylab arturia-pigments-6-tutorial arturia-pigments-windows-installation arturia-prophet-v-tutorial arturia-synthi bitwig controller microfreak midi osc setup-arturia-v-collection sound-design synthesizer synthi-v vst",
      "meta": {
-      "stars": 462,
-      "stars_per_day": 82.5
+      "stars": 503,
+      "stars_per_day": 76.5
      }
     },
     {
      "source": "github",
-     "title": "deployrepolink1/arturia-rev-spring-636: Emulates vintage spring reverb and valve tone with adjustable decay, drive and wet/dry mix in the Windows plugin Rev Spring 636.",
-     "url": "https://github.com/deployrepolink1/arturia-rev-spring-636",
-     "snippet": "arturia-5 arturia-dx7-v-tutorial arturia-dx7-v-windows-11 arturia-filter-mini-tutorial arturia-keylab arturia-pigments-6-tutorial arturia-pigments-windows-installation arturia-prophet-v-tutorial audio-plugin bitwig linux midi osc rev-spring setup-arturia-v-collection spring-636 synthesizer vst",
+     "title": "logancode1994/arturia-rev-plate-shimmer: For music producers and sound designers, Arturia Rev Plate Shimmer is the Windows reverb plugin that adds plate-style ambience with pitch-shifted harmonic tails.",
+     "url": "https://github.com/logancode1994/arturia-rev-plate-shimmer",
+     "snippet": "ia arturia-5 arturia-dx7-v-tutorial arturia-dx7-v-windows-11 arturia-filter-mini-tutorial arturia-keylab arturia-pigments-6-tutorial arturia-pigments-6-windows-11 arturia-prophet-v-tutorial audio-plugin midi osc plate-shimmer setup-arturia-v-collection sound-design synthesizer uad-emt-140-plate-reverb-2026 vst windows-",
      "meta": {
-      "stars": 461,
-      "stars_per_day": 82.3
+      "stars": 502,
+      "stars_per_day": 76.4
      }
     }
    ],
@@ -759,8 +768,8 @@
    "domains": [
     "Rust"
    ],
-   "earn": 6.0,
-   "learn": 8.0,
+   "earn": 7.0,
+   "learn": 9.0,
    "lane": "технологии",
    "toy": {
     "comments": 0,
@@ -769,10 +778,9 @@
     "examples": []
    },
    "toy_score": 0.2,
-   "media": null,
    "media_gap": 0.5,
    "llm_title": "Учебник Arturia Pigments",
-   "llm_what": "инструкция по использованию плагина Arturia Pigments",
+   "llm_what": "инструкция по использованию синтезатора Arturia Pigments",
    "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "modrinth": {
@@ -791,39 +799,39 @@
    },
    "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен arturiapigmentstutorial.com свободен",
    "analysis": {
-    "what": "Учебник Arturia Pigments — это руководство по использованию виртуального мультимодульного эффекта Arturia Pigments, используемого в музыкальных плагинах. Он популярен в сообществе разработчиков и музыкантов, особенно в контексте создания звуков в DAW-программах.",
-    "why_now": "26 упоминаний за неделю при ожидаемых 1.57, рост в 10.5 раза",
-    "earn_why": "Технология может быть использована в продуктах для музыкантов, но требует специализированного знания",
-    "learn_why": "Для музыкантов и разработчиков важно понимать, как работают виртуальные эффекты",
-    "kill_criteria": "Появление 3+ независимых проектов, не использующих Pigments, с аналогичной функциональностью",
+    "what": "Учебник Arturia Pigments — это руководство по использованию виртуального синтезатора Arturia Pigments, который позволяет создавать звуковые эффекты в DAW-программах. В тренде — активное обсуждение и разработка модификаций в GitHub, где пользователи ищут и создают материалы для обучения.",
+    "why_now": "27 упоминаний за неделю при ожидаемых 1.63, рост в 10.7 раза",
+    "earn_why": "Технология имеет потенциал для коммерциализации, но требует глубокого понимания и подтверждения спроса",
+    "learn_why": "Для специалистов в области цифровой музыки и синтеза — это ключевая тема, которая может стать основой для карьеры",
+    "kill_criteria": "Появление 3+ отрицательных отзывов о сложности или несоответствии учебника реальным возможностям синтезатора",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
-      "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, в котором используется эффект Arturia Pigments для генерации звуков в мире",
-      "first_step": "Найти и изучить документацию по Pigments и найти примеры визуализации эффекта в DAW"
+      "channel": "продукт на основе технологии",
+      "idea": "Создать официальный учебный материал (видео или PDF) по Arturia Pigments для продажи в рамках экосистемы Arturia",
+      "first_step": "Найти и проанализировать 3-5 существующих тюнингов в GitHub, чтобы понять структуру и потребности пользователей"
      },
      {
-      "channel": "продукт на основе технологии",
-      "idea": "Разработать веб-платформу с учебными материалами по Arturia Pigments для музыкантов и продюсеров",
-      "first_step": "Создать базовый контент на основе доступных тутуалов и добавить валидацию через GitHub-репозитории"
+      "channel": "мод или ассет",
+      "idea": "Разработать мод для Minecraft, имитирующий звуковые эффекты Arturia Pigments",
+      "first_step": "Создать простой скрипт в Minecraft через мод-фреймворк (например, Forge), который имитирует звуковые параметры"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Предложить онлайн-курс по использованию Arturia Pigments в музыкальных проектах",
-      "first_step": "Собрать 3–5 примеров из GitHub-репозиториев и оформить в виде структурированного обзора"
+      "idea": "Создать курс по работе с Arturia Pigments для начинающих музыкантов",
+      "first_step": "Написать 3-5 блог-статьи с примерами настройки, опубликовать в форумах и на YouTube"
      }
     ],
-    "cheap_bet": "Найти и изучить документацию по Pigments и найти примеры визуализации эффекта в DAW",
+    "cheap_bet": "Найти и проанализировать 3-5 существующих тюнингов в GitHub, чтобы понять структуру и потребности пользователей",
     "title_ru": "Учебник Arturia Pigments",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:ösym",
-   "label": "ösym",
+   "term": "trends:snow storm weather forecast",
+   "label": "snow storm weather forecast",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
@@ -853,29 +861,24 @@
    "examples": [
     {
      "source": "trends",
-     "title": "ösym",
-     "url": "https://trends.google.com/trends/explore?q=ösym",
-     "snippet": "KPSS 2026/2 yerleştirme sonuçları açıklandı",
+     "title": "snow storm weather forecast",
+     "url": "https://trends.google.com/trends/explore?q=snow%20storm%20weather%20forecast",
+     "snippet": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
      "meta": {
       "value": "20 тыс. поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
    "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
-   "earn": 2.0,
-   "learn": 1.0,
+   "fit": 1.0,
+   "fit_domain": "trading",
+   "earn": 3.0,
+   "learn": 2.0,
    "stars_per_day": 0,
-   "llm_title": "ÖSYM и вузы в Турции",
-   "llm_what": "система поступления в вузы в Турции",
+   "llm_title": "Прогноз снегопада",
+   "llm_what": "прогноз снегопада и шторма, вирусный запрос в поиске",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
-    "roblox": {
-     "count": 0,
-     "top_players": 0,
-     "players": 0
-    },
     "modrinth": {
      "count": 0
     },
@@ -883,140 +886,48 @@
      "count": 0
     },
     "github": {
-     "count": 70
+     "count": 0
+    },
+    "domain": {
+     "domain": "snowstormweatherforecast.com",
+     "free": true
     }
    },
-   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 70 репозиториев",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен snowstormweatherforecast.com свободен",
    "analysis": {
-    "what": "Мем о вузы и ÖSYM в Турции, связанный с ожиданиями и результатами поступления в 2026 году. Появился как реакция на объявление результатов отбора.",
+    "what": "Мем о «прогнозе снегопада» — интернет-явление, связанное с предсказанием сильных снегопадов, часто используемое в контексте драматических или экстремальных погодных явлений, например, в связи с ураганами или циклонами.",
     "why_now": "20 тыс. поисковых запросов в сутки (оценка Google)",
-    "earn_why": "Мем не имеет прямой коммерческой ценности",
-    "learn_why": "Не требуется глубокое понимание системы образования",
-    "kill_criteria": "Падение поисковых запросов ниже 5 тыс. в сутки",
+    "earn_why": "Мемы с высокой вовлечённостью могут привлекать внимание, но без прямого коммерческого использования — низкая доходность",
+    "learn_why": "Понимание контекста мемов и погодных явлений полезно, но не даёт прямого преимущества в бизнесе",
+    "kill_criteria": "Падение поисковых запросов ниже 1000 в сутки или исчезновение в Google Trends",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать игру, где игроки выбирают вузы и получают результаты поступления в зависимости от своих баллов",
-      "first_step": "Найти 3 примера вуза и их баллы из официальных источников"
+      "idea": "Создать мини-игру, где игроки пытаются предсказать снегопады, основываясь на погодных данных",
+      "first_step": "Найти готовые шаблоны погодных сценариев в Roblox и создать базовую сцену с эффектами снега"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где вузы и ОСМ представлены как объекты с названиями и баллами",
-      "first_step": "Создать текстовые и графические ассеты вуза и ОСМ"
+      "idea": "Создать мод для Minecraft, где включается эффект снегопада при определённых условиях",
+      "first_step": "Проверить, есть ли готовые моды с эффектами снега, и адаптировать их под сценарий «прогноза»"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-инструмент, где пользователи вводят баллы и получают рекомендации по вузам",
-      "first_step": "Собрать список вузов и их баллов из открытых источников"
+      "idea": "Создать простой веб-сайт с интерактивным прогнозом снегопада, похожим на реальные погодные сервисы",
+      "first_step": "Зарегистрировать домен snowstormweatherforecast.com и создать базовую страницу с текстом и кнопкой «прогноз»"
      }
     ],
-    "cheap_bet": "Найти 3 примера вуза и их баллы из официальных источников",
-    "title_ru": "ÖSYM и вузы в Турции",
+    "cheap_bet": "Найти готовые шаблоны погодных сценариев в Roblox и создать базовую сцену с эффектами снега",
+    "title_ru": "Прогноз снегопада",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:uyarı",
-   "label": "uyarı",
-   "lane": "культура и мемы",
-   "kind": "объект",
-   "now": 1,
-   "value": 5000,
-   "expected": 50.0,
-   "growth": 5.09,
-   "novelty": 1.0,
-   "metric_label": "5000 поисковых запросов за сутки (оценка Google) · новое в списке",
-   "by_source": {
-    "trends": 1
-   },
-   "score": 84.1,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    5000
-   ],
-   "parts": {
-    "growth": 1.0,
-    "rank": 0.97,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "trends",
-     "title": "uyarı",
-     "url": "https://trends.google.com/trends/explore?q=uyarı",
-     "snippet": "Meteoroloji bölge bölge uyardı: Kuvvetli yağış ve kuvvetli kar yağışı uyarısı... İşte eğitime ara verilen yerler",
-     "meta": {
-      "value": "5000 поисковых запросов за сутки (оценка Google)"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
-   "earn": 4.0,
-   "learn": 6.0,
-   "stars_per_day": 0,
-   "llm_title": "Мем «Уведомление»",
-   "llm_what": "вирусный мем-месседж о предупреждении о погоде",
-   "llm_kind": "мем, персонаж или интернет-явление",
-   "occupancy": {
-    "modrinth": {
-     "count": 0
-    },
-    "steam": {
-     "count": 0
-    },
-    "github": {
-     "count": 453
-    },
-    "domain": {
-     "domain": "uyar.com",
-     "free": false
-    }
-   },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 453 репозиториев · домен uyar.com занят",
-   "analysis": {
-    "what": "Мем «Уведомление» — интернет-явление, связанное с текстом «уведомление» или «uyarı», часто используемым в контексте предупреждений (например, о погоде или учебе). В тренде — это креативное использование слова как ироничного или абсурдного сообщения.",
-    "why_now": "5000 поисковых запросов в сутки (оценка Google)",
-    "earn_why": "Мемы могут быть использованы в контенте, но требуют активного распространения",
-    "learn_why": "Понимание структуры мемов и их распространения важно для создания контента",
-    "kill_criteria": "Снижение поисковых запросов до 100 в сутки или исчезновение в Google Trends",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки получают абсурдные уведомления (например, «Уведомление: вы выиграли 1000 монет»)",
-      "first_step": "Найти 3 примера уведомлений в мемах и оформить их как сценарии для игры"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где в мире появляются случайные уведомления в виде текстовых окон",
-      "first_step": "Проверить, есть ли готовые шаблоны уведомлений в GitHub, и скопировать их в формате JSON"
-     },
-     {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с функцией «уведомления» — пользователь вводит текст, и сайт отображает его как мем-уведомление",
-      "first_step": "Создать HTML-страницу с текстовым полем и кнопкой «Отправить уведомление»"
-     }
-    ],
-    "cheap_bet": "Найти 3 примера уведомлений в мемах и оформить их как сценарии для игры",
-    "title_ru": "Мем «Уведомление»",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "trends:bangladesh",
-   "label": "bangladesh",
+   "term": "trends:vestel",
+   "label": "vestel",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
@@ -1028,7 +939,7 @@
    "by_source": {
     "trends": 1
    },
-   "score": 83.7,
+   "score": 84.6,
    "spark": [
     0,
     0,
@@ -1040,15 +951,15 @@
    ],
    "parts": {
     "growth": 1.0,
-    "rank": 0.95,
+    "rank": 0.98,
     "novelty": 1.0
    },
    "examples": [
     {
      "source": "trends",
-     "title": "bangladesh",
-     "url": "https://trends.google.com/trends/explore?q=bangladesh",
-     "snippet": "Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "title": "vestel",
+     "url": "https://trends.google.com/trends/explore?q=vestel",
+     "snippet": "Vestel'in borç yapılandırma müzakereleri tamamlandı",
      "meta": {
       "value": "2000 поисковых запросов за сутки (оценка Google)"
      }
@@ -1058,54 +969,150 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 4.0,
-   "learn": 7.0,
+   "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "Бангладеш — вирусный тренд",
-   "llm_what": "страна, вирусный тренд поисковых запросов после политических событий",
+   "llm_title": "Мем Vestel",
+   "llm_what": "турецкая компания, связанная с электроникой и бытовыми приборами",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
     "modrinth": {
-     "count": 8
+     "count": 0
     },
     "steam": {
-     "count": 1
+     "count": 0
     },
     "github": {
-     "count": 26875
+     "count": 213
     },
     "domain": {
-     "domain": "bangladesh.com",
+     "domain": "vestel.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 8 · Steam: 1 игр · GitHub: 26875 репозиториев · домен bangladesh.com занят",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 213 репозиториев · домен vestel.com занят",
    "analysis": {
-    "what": "Мем о Бангладеше, связанный с политической фигурой Шейх Хасиной, вирусно распространяется в интернете. Люди используют его как ироничный или критический контент, часто в формате мемов и шуток.",
-    "why_now": "2000 поисковых запросов в сутки (оценка Google) — рост с нуля, новое в списке.",
-    "earn_why": "Мемы с политической тематикой редко приносят прямой доход, но могут быть использованы в коммерческих шутках",
-    "learn_why": "Понимание политических контекстов и мем-культур в Азии важно для анализа и создания контента",
-    "kill_criteria": "Снижение поисковых запросов до 100 в сутки и отсутствие новых контентов в течение 7 дней",
+    "what": "Мем о бренде Vestel, связанный с его историей и финансовыми проблемами, всплыл в поиске. В контексте — это интернет-явление, где пользователи используют образы и цитаты из прошлого, чтобы комментировать текущие события.",
+    "why_now": "2000 поисковых запросов в сутки (оценка Google)",
+    "earn_why": "Мемы могут быть использованы для коммерческого контента, но без прямой связи с брендом — рискованно",
+    "learn_why": "Понимание мемов о брендах помогает в анализе реакции на кризисы",
+    "kill_criteria": "Снижение поисковых запросов до 100 в сутки или исчезновение в Google Trends",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мем-персонажа Бангладеша в Roblox, например, как ироничную фигуру Шейх Хасины",
-      "first_step": "Найти 3 примера мемов с Хасиной в интернете и создать концепцию персонажа"
+      "idea": "Создать мини-игру, где игроки управляют «виртуальным» Vestel-устройством, чтобы «выплатить» долги",
+      "first_step": "Найти 3 примера из Minecraft-модов, где используется образ Vestel"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мем-мод для Minecraft, где Бангладеш — это страна с ироничными локациями и фразами",
-      "first_step": "Проверить, есть ли уже мем-моды в Minecraft, и найти 2-3 визуальных образа"
+      "idea": "Создать 3D-мод для Minecraft, где встроены элементы из мемов о Vestel",
+      "first_step": "Создать базовую модель в Blender и проверить на популярность в сообществе"
+     },
+     {
+      "channel": "мерч или цифровые товары",
+      "idea": "Выпустить цифровые товары — NFT-карты с изображением «зайца Vestel» или «дома с табличкой»",
+      "first_step": "Проверить, есть ли в интернете аналогичные товары, и определить стиль"
+     }
+    ],
+    "cheap_bet": "Найти 3 примера из Minecraft-модов, где используется образ Vestel",
+    "title_ru": "Мем Vestel",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "trends:toboágua insano-beach park",
+   "label": "toboágua insano-beach park",
+   "lane": "культура и мемы",
+   "kind": "объект",
+   "now": 1,
+   "value": 2000,
+   "expected": 50.0,
+   "growth": 3.81,
+   "novelty": 1.0,
+   "metric_label": "2000 поисковых запросов за сутки (оценка Google) · новое в списке",
+   "by_source": {
+    "trends": 1
+   },
+   "score": 84.1,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2000
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.97,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "trends",
+     "title": "toboágua insano-beach park",
+     "url": "https://trends.google.com/trends/explore?q=toboágua%20insano-beach%20park",
+     "snippet": "Por que homem 'descolou' de toboágua de 41 metros? A física explica",
+     "meta": {
+      "value": "2000 поисковых запросов за сутки (оценка Google)"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 3.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "Тобоágua инсано — пляжный мем",
+   "llm_what": "вирусный мем о человеке, упалом с бассейна высотой 41 метр",
+   "llm_kind": "мем, персонаж или интернет-явление",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 0
+    },
+    "domain": {
+     "domain": "toboguainsanobeachpark.com",
+     "free": true
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен toboguainsanobeachpark.com свободен",
+   "analysis": {
+    "what": "Мем о пляжном тобоágуа, где человек «оторвался» от тобоágуа высотой 41 метра. В меме подчёркивается абсурдность и физическая невозможность такого события, но с элементами иронии и шутки.",
+    "why_now": "2000 поисковых запросов в день (оценка Google)",
+    "earn_why": "Мем может быть использован в контенте, но без прямой коммерческой модели — сложно получить доход",
+    "learn_why": "Понимание абсурдных мемов и их распространения полезно для контент-стратегии",
+    "kill_criteria": "Снижение поисковых запросов до 100 в день или исчезновение в Google Trends",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать мини-игру, где игроки пытаются «оторваться» от тобоágуа, с эффектом падения и ироничными комментариями",
+      "first_step": "Найти шаблон пляжной игры в Roblox и адаптировать его под сюжет мема"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод для Minecraft с элементами пляжного тобоágуа и абсурдной физики",
+      "first_step": "Найти базовые ассеты пляжной тематики и добавить эффекты падения и отрыва"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с ироничными фактами о Бангладеше и Хасине",
-      "first_step": "Создать страницу на GitHub Pages с заголовком и 3-мя фактами"
+      "idea": "Создать простой веб-сайт с интерактивным видео-мемом о падении тобоágуа",
+      "first_step": "Создать страницу с видео-мемом и текстом о физике, используя домен toboguainsanobeachpark.com"
      }
     ],
-    "cheap_bet": "Найти 3 примера мемов с Хасиной в интернете и создать концепцию персонажа",
-    "title_ru": "Бангладеш — вирусный тренд",
+    "cheap_bet": "Найти шаблон пляжной игры в Roblox и адаптировать его под сюжет мема",
+    "title_ru": "Тобоágua инсано — пляжный мем",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1153,13 +1160,18 @@
    "aliases": [],
    "fit": 0.9,
    "fit_domain": "games",
-   "earn": 3.0,
-   "learn": 2.0,
+   "earn": 4.0,
+   "learn": 3.0,
    "stars_per_day": 0,
    "llm_title": "Злой чес из Готема",
    "llm_what": "вирусный мем о злой версии чешского YouTубера Gotham Chess",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
     "modrinth": {
      "count": 0
     },
@@ -1174,33 +1186,33 @@
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 1 репозиториев · домен evilgothamchess.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 1 репозиториев · домен evilgothamchess.com свободен",
    "analysis": {
-    "what": "Мем о «Злой чес из Готема» — ироничная концепция злого виртуального бота-тренера, основанного на популярном YouTuberе Gotham Chess. В мемах он представлен как опасный, агрессивный противник в шахматах.",
-    "why_now": "14 новая запись в базе мемов",
-    "earn_why": "Мемы не приносят прямого дохода без коммерческого использования",
-    "learn_why": "Понимание мемов и культурных контекстов важно, но не даёт прямой прибыль",
-    "kill_criteria": "Нет новых записей в базе мемов в течение 3 недель или исчезновение в TikTok/Instagram",
+    "what": "Мем о «Злой чес из Готема» — фантастическое изображение злого бота-тренера, основанного на популярном YouTuberе Gotham Chess. В мемах он представлен как враждебный, агрессивный чат-бот на Chess.com, который учит игру, но вредит игрокам.",
+    "why_now": "14 новая запись в базе мемов — рост на уровне вирусного открытия",
+    "earn_why": "Мемы могут быть использованы в контенте для привлечения аудитории, но нет прямого дохода без продажи мерча или встраивания в игру",
+    "learn_why": "Сложно получить преимущество, если не понимать контекст YouTuber-культуры и мем-сценариев",
+    "kill_criteria": "Нет новых мемов в течение 3 недель или уменьшение просмотров на TikTok/Instagram на 70% в течение 1 недели",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки сталкиваются с «Злым чесом из Готема» как с враждебным шахматным ботом",
-      "first_step": "Найти шаблоны шахматных игр в Roblox и адаптировать их под образ злого бота"
+      "idea": "Создать игру, где игроки сталкиваются с злым ботом-тренером, который даёт плохие советы и провоцирует ошибки",
+      "first_step": "Найти 3 примера вирусных мемов на TikTok и выделить сценарии поведения злого бота"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где злой чес из Готема появляется как враждебный NPC в шахматном кабинете",
-      "first_step": "Проверить, есть ли готовые шахматные объекты в Minecraft-модах и адаптировать их под образ"
+      "idea": "Создать 3D-модель злого бота для Minecraft, с анимацией и голосом, который говорит в стиле «я убью тебя, если не выиграешь»",
+      "first_step": "Создать базовую текстуру и анимацию в Blender, использовать шаблоны из мемов"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с интерактивной игрой, где пользователи борются с «Злым чесом»",
-      "first_step": "Запустить статичный сайт на GitHub, добавить текст и интерактивную шахматную доску"
+      "idea": "Создать простой веб-сайт с интерактивной игрой, где пользователи борются с злым ботом-тренером на шахматной доске",
+      "first_step": "Зарегистрировать домен evilgothamchess.com и создать HTML-страницу с базовой шахматной доской"
      }
     ],
-    "cheap_bet": "Найти шаблоны шахматных игр в Roblox и адаптировать их под образ злого бота",
+    "cheap_bet": "Найти 3 примера вирусных мемов на TikTok и выделить сценарии поведения злого бота",
     "title_ru": "Злой чес из Готема",
     "skeptics_vs_fans": null,
     "by": "local"
@@ -1212,11 +1224,11 @@
    "lane": "игры",
    "kind": "объект",
    "now": 1,
-   "value": 1180431,
-   "expected": 210.0,
-   "growth": 10.87,
+   "value": 1117097,
+   "expected": 143.5,
+   "growth": 11.34,
    "novelty": 1.0,
-   "metric_label": "1,2 млн игроков онлайн · новое в списке",
+   "metric_label": "1,1 млн игроков онлайн · новое в списке",
    "by_source": {
     "roblox": 1
    },
@@ -1228,7 +1240,7 @@
     0,
     0,
     0,
-    1180431
+    1117097
    ],
    "parts": {
     "growth": 1.0,
@@ -1242,18 +1254,18 @@
      "url": "https://www.roblox.com/games/2753915549",
      "snippet": "RPG",
      "meta": {
-      "value": "1,2 млн игроков онлайн"
+      "value": "1,1 млн игроков онлайн"
      }
     }
    ],
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 7.0,
-   "learn": 5.0,
+   "earn": 8.0,
+   "learn": 7.0,
    "stars_per_day": 0,
-   "llm_title": "Blox Fruits — бесплатная RPG-игра",
-   "llm_what": "бесплатная RPG-игра на Roblox с крупным количеством игроков",
+   "llm_title": "Blox Fruits (бесплатная RPG)",
+   "llm_what": "бесплатная RPG-игра на Roblox с привлечением игроков",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
     "modrinth": {
@@ -1263,137 +1275,41 @@
      "count": 0
     },
     "github": {
-     "count": 3144
+     "count": 3154
     },
     "domain": {
      "domain": "bloxfruits.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 1 · Steam: 0 игр · GitHub: 3144 репозиториев · домен bloxfruits.com занят",
+   "occupancy_text": "моды Minecraft: 1 · Steam: 0 игр · GitHub: 3154 репозиториев · домен bloxfruits.com занят",
    "analysis": {
-    "what": "Бесплатная RPG-игра Blox Fruits, доступная в Roblox, где игроки могут участвовать в сражениях и прокачивании персонажей.",
-    "why_now": "1,2 млн игроков онлайн — новое в списке",
-    "earn_why": "Можно быстро создавать контент и продавать его в рамках экосистемы Roblox",
-    "learn_why": "Нужно понимать механики RPG и поведение игроков в подобных играх",
+    "what": "Бесплатная RPG-игра Blox Fruits, доступная в Roblox, с более чем 1 миллиона игроков онлайн.",
+    "why_now": "Новое в списке — 1,1 млн игроков онлайн",
+    "earn_why": "Да, можно быстро получить доход через продажу модов или веб-ресурсов",
+    "learn_why": "Да, важно понимать механику игры для создания контента",
     "kill_criteria": "Снижение до 500 тыс. игроков онлайн или исчезновение из списка в Roblox",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Запустить игру Blox Fruits в своём профиле на Roblox",
-      "first_step": "Создать аккаунт на Roblox и зайти в раздел с играми"
+      "idea": "Запустить игру Blox Fruits в Roblox",
+      "first_step": "Создать аккаунт в Roblox и начать играть"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, имитирующий механики Blox Fruits",
-      "first_step": "Проверить GitHub: 3144 репозиториев уже используются, начать с анализа существующих модов"
+      "idea": "Создать мод для Minecraft, основанный на механике Blox Fruits",
+      "first_step": "Проверить, есть ли готовые шаблоны в GitHub, и начать разработку"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать сайт с информацией о правилах и геймплее игры Blox Fruits",
-      "first_step": "Проверить, что домен bloxfruits.com занят — идти по альтернативным доменам"
+      "idea": "Создать сайт с информацией о Blox Fruits и его механике",
+      "first_step": "Занять домен bloxfruits.com и разместить базовую информацию"
      }
     ],
-    "cheap_bet": "Создать аккаунт на Roblox и зайти в раздел с играми",
-    "title_ru": "Blox Fruits — бесплатная RPG-игра",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "steam:5793160",
-   "label": "Frutiger Sportsplex",
-   "lane": "игры",
-   "kind": "объект",
-   "now": 1,
-   "value": 100,
-   "expected": 0.5,
-   "growth": 6.07,
-   "novelty": 1.0,
-   "metric_label": "100 место в популярных новинках · новое в списке",
-   "by_source": {
-    "steam": 1
-   },
-   "score": 85.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    100
-   ],
-   "parts": {
-    "growth": 1.0,
-    "rank": 1.0,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "steam",
-     "title": "Frutiger Sportsplex",
-     "url": "https://store.steampowered.com/app/5793160",
-     "snippet": "",
-     "meta": {
-      "value": "100 место в популярных новинках"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
-   "earn": 2.0,
-   "learn": 1.0,
-   "stars_per_day": 0,
-   "llm_title": "Frutiger Sportsplex",
-   "llm_what": "новая спортивная игра в стиле симулятора",
-   "llm_kind": "игра, мод или игровой жанр",
-   "occupancy": {
-    "modrinth": {
-     "count": 0
-    },
-    "steam": {
-     "count": 1
-    },
-    "github": {
-     "count": 0
-    },
-    "domain": {
-     "domain": "frutigersportsplex.com",
-     "free": true
-    }
-   },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 1 игр · GitHub: 0 репозиториев · домен frutigersportsplex.com свободен",
-   "analysis": {
-    "what": "Игра Frutiger Sportsplex — новая игра в Steam, которая заняла 100-е место в списке популярных новинок. Это может быть как полноценная игра, так и мод для Minecraft, но в данных указано только Steam.",
-    "why_now": "Заняло 100-е место в популярных новинках на Steam — это показатель вхождения в топ-100 новинок.",
-    "earn_why": "Мало перспектив для быстрого дохода — игра не в топе, нет данных о продажах или модах",
-    "learn_why": "Нет прямой ценности для экспертизы — тема не в тренде",
-    "kill_criteria": "Удаление из списка новинок Steam или отсутствие активности в течение 2 недель",
-    "stage": "зарождение",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "игра в Roblox",
-      "idea": "Создать аналогичную игру в Roblox с темой спортивного комплекса",
-      "first_step": "Проверить, есть ли в Roblox аналоги по тематике и найти вдохновение в модах Minecraft"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, посвящённый спортивному комплексу Frutiger",
-      "first_step": "Найти в GitHub или Minecraft-сообществах примеры модов с подобной тематикой"
-     },
-     {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать веб-сайт с описанием и демонстрацией игры Frutiger Sportsplex",
-      "first_step": "Зарегистрировать домен frutigersportsplex.com и создать простую страницу с описанием"
-     }
-    ],
-    "cheap_bet": "Проверить, есть ли в Roblox аналоги по тематике и найти вдохновение в модах Minecraft",
-    "title_ru": "Frutiger Sportsplex",
+    "cheap_bet": "Создать аккаунт в Roblox и начать играть",
+    "title_ru": "Blox Fruits (бесплатная RPG)",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1441,7 +1357,7 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 2.0,
+   "earn": 4.0,
    "learn": 3.0,
    "stars_per_day": 0,
    "llm_title": "Военные времена: симулятор Второй мировой",
@@ -1464,47 +1380,47 @@
    },
    "occupancy_text": "моды Minecraft: 0 · Steam: 1 игр · GitHub: 4 репозиториев · домен agesofconflictworld.com свободен",
    "analysis": {
-    "what": "Игра-симулятор, где игроки вступают в бой в условиях Второй мировой войны на разных картах с рандомизацией и отслеживанием статистики. Игра доступна бесплатно и активно развивается в сообществе.",
-    "why_now": "36-е место в списке «новых и популярных» на itch.io — свидетельствует о росте интереса к новым симуляторам.",
-    "earn_why": "Мало потенциала для быстрого дохода — игра не продается, а развивается в сообществе",
-    "learn_why": "Сложно получить преимущество без глубокого понимания исторических и игровых механик",
-    "kill_criteria": "Падение позиции до 100-го места в списке новых игр на itch.io или отсутствие обновлений в течение 3 недель",
+    "what": "Игра-симулятор, где игроки вступают в бой в условиях Второй мировой войны, с возможностью случайного распределения участников и отслеживания статистики. Игра доступна на itch.io.",
+    "why_now": "36 место в списке «новых и популярных» на itch.io — показывает рост интереса к новым симуляторам.",
+    "earn_why": "Мало прямых источников дохода — игра не продается в массовом объеме, моды и ассеты могут быть низкодоходными.",
+    "learn_why": "Знание механик симуляции и исторических сценариев полезно для создания контента, но не дает прямого преимущества в бизнесе.",
+    "kill_criteria": "Падение позиции ниже 100-го места в списке новых игр на itch.io или отсутствие активных обсуждений в течение 2 недель.",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать аналогичную игру в Roblox с элементами симуляции и боя в Второй мировой",
-      "first_step": "Проверить, есть ли в Roblox аналоги схожих механик и найти 3-5 примеров"
+      "idea": "Создать аналогичную игру в Roblox с элементами случайных баттлов и отслеживания статистики",
+      "first_step": "Проверить, есть ли в Roblox аналогичные механики и найти базовые шаблоны."
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, имитирующий боевые действия в Второй мировой",
-      "first_step": "Найти базовые моды с рандомизацией и историей боя"
+      "idea": "Создать мод для Minecraft, имитирующий боевые действия Второй мировой войны",
+      "first_step": "Найти открытые ресурсы и библиотеки для генерации случайных сценариев в Minecraft."
      },
      {
-      "channel": "игра в Roblox",
-      "idea": "Разработать мини-игру в Roblox, где игроки выбирают сторону и сражаются на карте",
-      "first_step": "Создать прототип с одной картой и базовыми механиками"
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать веб-платформу для отслеживания статической статистики боев и исторических событий",
+      "first_step": "Создать простой сайт с базой данных и визуализацией данных по боям."
      }
     ],
-    "cheap_bet": "Проверить, есть ли в Roblox аналоги схожих механик и найти 3-5 примеров",
+    "cheap_bet": "Проверить, есть ли в Roblox аналогичные механики и найти базовые шаблоны.",
     "title_ru": "Военные времена: симулятор Второй мировой",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "roblox:3808081382",
-   "label": "The Strongest Battlegrounds",
+   "term": "roblox:601130232",
+   "label": "Bee Swarm Simulator",
    "lane": "игры",
    "kind": "объект",
    "now": 1,
-   "value": 107185,
-   "expected": 210.0,
-   "growth": 7.42,
+   "value": 228272,
+   "expected": 143.5,
+   "growth": 9.05,
    "novelty": 1.0,
-   "metric_label": "107 тыс. игроков онлайн · новое в списке",
+   "metric_label": "228 тыс. игроков онлайн · новое в списке",
    "by_source": {
     "roblox": 1
    },
@@ -1516,7 +1432,7 @@
     0,
     0,
     0,
-    107185
+    228272
    ],
    "parts": {
     "growth": 1.0,
@@ -1526,81 +1442,85 @@
    "examples": [
     {
      "source": "roblox",
-     "title": "The Strongest Battlegrounds",
-     "url": "https://www.roblox.com/games/10449761463",
-     "snippet": "Action",
+     "title": "Bee Swarm Simulator",
+     "url": "https://www.roblox.com/games/1537690962",
+     "snippet": "Simulation",
      "meta": {
-      "value": "107 тыс. игроков онлайн"
+      "value": "228 тыс. игроков онлайн"
      }
     }
    ],
    "aliases": [],
-   "fit": 0.0,
-   "fit_domain": "",
+   "fit": 0.9,
+   "fit_domain": "games",
    "earn": 7.0,
-   "learn": 5.0,
+   "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "Самый сильный баттлфейл",
-   "llm_what": "новая баттл-игра с элементами действия и стратегии",
+   "llm_title": "Симулятор пчелиной колонии",
+   "llm_what": "игра-симулятор, где игроки управляют колонией пчёл",
    "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
     "modrinth": {
-     "count": 1
+     "count": 5
     },
     "steam": {
      "count": 0
     },
     "github": {
-     "count": 274
+     "count": 587
+    },
+    "domain": {
+     "domain": "beeswarmsimulator.com",
+     "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 1 · Steam: 0 игр · GitHub: 274 репозиториев",
+   "occupancy_text": "моды Minecraft: 5 · Steam: 0 игр · GitHub: 587 репозиториев · домен beeswarmsimulator.com занят",
    "analysis": {
-    "what": "Игра в Roblox под названием «The Strongest Battlegrounds» — баттлфейл с элементами действия, где игроки сражаются в режиме онлайн. В ней активно растёт количество игроков.",
-    "why_now": "107 тыс. игроков онлайн — новое в списке",
-    "earn_why": "Можно быстро создать и запустить игру, использовать популярные механики, привлекать игроков через соцсети",
-    "learn_why": "Нужно понимать механики баттлфейлов и поведение игроков в режиме сражений",
-    "kill_criteria": "Снижение до 50 тыс. игроков онлайн в течение 3 дней",
+    "what": "Игра в Roblox, где игроки управляют пчелиной колонией и наблюдают за её развитием. Симуляция поведения пчёл и взаимодействие с окружающей средой.",
+    "why_now": "228 тыс. игроков онлайн — рост в новом списке, указывает на быстрое распространение.",
+    "earn_why": "Можно быстро создать и запустить игру, использовать готовые механики и визуалы",
+    "learn_why": "Понимание механик симуляции и поведения животных важно для разработки подобных игр",
+    "kill_criteria": "Падение игроков ниже 50 тыс. онлайн в течение 3 дней или отсутствие обновлений в течение 1 недели",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать или присоединиться к игре The Strongest Battlegrounds",
-      "first_step": "Посетить Roblox и найти игру по названию"
+      "idea": "Создать собственную игру в стиле Bee Swarm Simulator, где игроки управляют пчелами и развивают колонию",
+      "first_step": "Запустить тестовую версию в Roblox с базовым сценарием и 10-минутной симуляцией"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, основанный на механике баттлфейла",
-      "first_step": "Проверить, есть ли готовые моды в Minecraft, и начать разработку"
+      "idea": "Создать мод для Minecraft, имитирующий поведение пчёл и их колонии",
+      "first_step": "Создать концепт-мод в Minecraft, включая базовые механики и визуализацию"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой сайт с описанием и видео-роликами про игру",
-      "first_step": "Создать страницу на Notion или веб-сайт с описанием игры и ссылкой на Roblox"
+      "idea": "Создать веб-сайт с интерактивной симуляцией пчелиной колонии",
+      "first_step": "Разработать простую HTML-версию симуляции на основе открытого кода"
      }
     ],
-    "cheap_bet": "Посетить Roblox и найти игру по названию",
-    "title_ru": "Самый сильный баттлфейл",
+    "cheap_bet": "Запустить тестовую версию в Roblox с базовым сценарием и 10-минутной симуляцией",
+    "title_ru": "Симулятор пчелиной колонии",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "polymarket:679055",
-   "label": "Will Karim Bouamrane win the 2027 French presidential election?",
-   "lane": "рынки",
+   "term": "roblox:5750914919",
+   "label": "Fisch🎄[✨MERRYLIGHT]",
+   "lane": "игры",
    "kind": "объект",
    "now": 1,
-   "value": 1391400.23,
-   "expected": 23347.2,
-   "growth": 4.36,
+   "value": 196023,
+   "expected": 143.5,
+   "growth": 8.83,
    "novelty": 1.0,
-   "metric_label": "1,4 млн долларов оборота за сутки · новое в списке",
+   "metric_label": "196 тыс. игроков онлайн · новое в списке",
    "by_source": {
-    "polymarket": 1
+    "roblox": 1
    },
-   "score": 85.0,
+   "score": 84.6,
    "spark": [
     0,
     0,
@@ -1608,60 +1528,76 @@
     0,
     0,
     0,
-    1391400.23
+    196023
    ],
    "parts": {
     "growth": 1.0,
-    "rank": 1.0,
+    "rank": 0.99,
     "novelty": 1.0
    },
    "examples": [
     {
-     "source": "polymarket",
-     "title": "Will Karim Bouamrane win the 2027 French presidential election?",
-     "url": "https://polymarket.com/market/will-karim-bouamrane-win-the-2027-french-presidential-election",
-     "snippet": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via",
+     "source": "roblox",
+     "title": "Fisch🎄[✨MERRYLIGHT]",
+     "url": "https://www.roblox.com/games/16732694052",
+     "snippet": "Simulation",
      "meta": {
-      "value": "1,4 млн долларов оборота за сутки"
+      "value": "196 тыс. игроков онлайн"
      }
     }
    ],
    "aliases": [],
    "fit": 0.9,
-   "fit_domain": "trading",
-   "earn": 7.0,
-   "learn": 8.0,
+   "fit_domain": "games",
+   "earn": 8.0,
+   "learn": 7.0,
    "stars_per_day": 0,
-   "llm_title": "Ставки на выборы президента Франции",
-   "llm_what": "ставка на победу кандидата на французской президентской выборе",
-   "llm_kind": "рыночная возможность",
+   "llm_title": "Fisch🎄 MERRYLIGHT",
+   "llm_what": "новый мод в Roblox с рождественской атмосферой и световыми эффектами",
+   "llm_kind": "игра, мод или игровой жанр",
+   "occupancy": {
+    "modrinth": {
+     "count": 13
+    },
+    "steam": {
+     "count": 5
+    },
+    "github": {
+     "count": 3976
+    },
+    "domain": {
+     "domain": "fisch.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "моды Minecraft: 13 · Steam: 5 игр · GitHub: 3976 репозиториев · домен fisch.com занят",
    "analysis": {
-    "what": "Люди ставят деньги на то, победит ли Карим Буамран в президентских выборах Франции в 2027 году. Это рынок прогнозов, где участники вкладывают деньги в версию исхода события.",
-    "why_now": "Новое в списке — 1,4 млн долларов оборота за сутки",
-    "earn_why": "Можно быстро получить доход, если угадать исход, но зависит от вероятности и волатильности",
-    "learn_why": "Понимание рынка ставок на выборы важно для анализа политических трендов",
-    "kill_criteria": "Оборот снизится до 0 или ставка будет удалена без активной динамики",
-    "stage": "зарождение",
-    "window": "месяцы",
+    "what": "Игра в Roblox под названием Fisch🎄[✨MERRYLIGHT], похожая на симуляцию, с высокой активностью игроков.",
+    "why_now": "196 тыс. игроков онлайн — новое в списке, указывает на резкий рост интереса.",
+    "earn_why": "Моды и игры в Roblox быстро распространяются, есть потенциал для коммерциализации через продажу ассетов или модов",
+    "learn_why": "Скорость распространения и визуальный стиль позволяют быстро понять, как создаются популярные игровые моды",
+    "kill_criteria": "Снижение активности до 10 тыс. игроков онлайн в течение 3 дней или отсутствие обновлений в течение 7 дней",
+    "stage": "разгон",
+    "window": "недели",
     "applications": [
      {
-      "channel": "рыночная ставка",
-      "idea": "Создать ставку на победу Карима Буамрана в 2027 году",
-      "first_step": "Открыть ставку на Polymarket и ввести сумму в 1000 долларов"
+      "channel": "игра в Roblox",
+      "idea": "Создать или модифицировать игру в Roblox под названием Fisch🎄[✨MERRYLIGHT] в жанре симуляции",
+      "first_step": "Проверить доступность имени и создать базовую версию игры в Roblox"
      },
      {
-      "channel": "рыночная ставка",
-      "idea": "Анализировать динамику ставок на выборы в Франции для выявления трендов",
-      "first_step": "Проверить исторические данные по ставкам на выборы в Франции"
+      "channel": "мод или ассет",
+      "idea": "Разработать мод для Minecraft, вдохновлённый визуальным стилем Fisch🎄[✨MERRYLIGHT]",
+      "first_step": "Создать визуальные элементы (модели, текстуры) в Minecraft и разместить на GitHub"
      },
      {
-      "channel": "рыночная ставка",
-      "idea": "Создать прогноз на основе ставок, чтобы предсказать исход выборов",
-      "first_step": "Собрать данные по ставкам и проанализировать распределение вложений"
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать веб-сайт fisch.com с демонстрацией игры и модов",
+      "first_step": "Запустить статичный сайт на GitHub Pages с описанием игры и ссылками на Roblox"
      }
     ],
-    "cheap_bet": "Открыть ставку на Polymarket и ввести сумму в 1000 долларов",
-    "title_ru": "Ставки на выборы президента Франции",
+    "cheap_bet": "Проверить доступность имени и создать базовую версию игры в Roblox",
+    "title_ru": "Fisch🎄 MERRYLIGHT",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1709,58 +1645,58 @@
    "aliases": [],
    "fit": 1.0,
    "fit_domain": "trading",
-   "earn": 6.0,
-   "learn": 8.0,
+   "earn": 7.0,
+   "learn": 5.0,
    "stars_per_day": 0,
    "llm_title": "Magma Finance",
-   "llm_what": "коин-актив на рынке децентрализованных финансы",
+   "llm_what": "криптовалютный проект с ростом интереса в поиске",
    "llm_kind": "рыночная возможность",
    "analysis": {
     "what": "Magma Finance — криптовалютная платформа, которая входит в топ-15 поисковых результатов на CoinGecko, что указывает на рост интереса к ней среди пользователей.",
-    "why_now": "Входит в топ-15 поисковых результатов на CoinGecko — это первый раз в истории платформы в этом списке.",
-    "earn_why": "Можно быстро включиться в торговлю, если есть доступ к данным и стратегии",
-    "learn_why": "Для понимания рыночной динамики и поведения инвесторов важно знать, как работают крипто-платформы",
-    "kill_criteria": "Падение позиции в топ-15 поисковых результатов CoinGecko на 3 позиции и отсутствие новых запросов в течение 7 дней",
+    "why_now": "Входит в топ-15 поисковых трендов на CoinGecko — это первый вхождение в список.",
+    "earn_why": "Можно быстро получить доход, если вовлечься в торговлю или ставки на рост",
+    "learn_why": "Для понимания рисков и механизмов крипто-проектов важно знать, как работают такие платформы",
+    "kill_criteria": "Упадет ниже 100-го места в поисковых трендах CoinGecko или исчезнет из списка",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Поставить ставку на Magma Finance в криптовалютной торговле",
-      "first_step": "Проверить текущую рыночную капитализацию и объем торгов на CoinGecko"
+      "idea": "Поставить ставку на рост цены Magma Finance в ближайшие 30 дней",
+      "first_step": "Проверить исторические данные и объемы торгов на CoinGecko"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать аналитический отчет о росте интереса к Magma Finance",
-      "first_step": "Собрать данные о позиции в поиске и трафике на CoinGecko"
+      "idea": "Создать аналитический отчет о рисках и перспективах Magma Finance для инвесторов",
+      "first_step": "Собрать данные о проекте, его команде и конкурентах"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Разработать стратегию входа в проект с учетом роста поисковой видимости",
-      "first_step": "Оценить динамику позиций в топе и сравнить с аналогами"
+      "idea": "Разработать стратегию входа в проект с учетом рыночной динамики",
+      "first_step": "Проанализировать топ-15 поисковых трендов на CoinGecko за последнюю неделю"
      }
     ],
-    "cheap_bet": "Проверить текущую рыночную капитализацию и объем торгов на CoinGecko",
+    "cheap_bet": "Проверить исторические данные и объемы торгов на CoinGecko",
     "title_ru": "Magma Finance",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "polymarket:559661",
-   "label": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+   "term": "coingecko:impossible-cloud-network-token",
+   "label": "Impossible Cloud Network Token (ICNT)",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
-   "value": 306777.030374,
-   "expected": 23347.2,
-   "growth": 2.34,
+   "value": 12,
+   "expected": 0.5,
+   "growth": 3.12,
    "novelty": 1.0,
-   "metric_label": "307 тыс. долларов оборота за сутки · новое в списке",
+   "metric_label": "12 место в поисковых трендах CoinGecko · новое в списке",
    "by_source": {
-    "polymarket": 1
+    "coingecko": 1
    },
-   "score": 73.0,
+   "score": 79.5,
    "spark": [
     0,
     0,
@@ -1768,140 +1704,220 @@
     0,
     0,
     0,
-    306777.030374
+    12
    ],
    "parts": {
-    "growth": 0.78,
-    "rank": 0.82,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "polymarket",
-     "title": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-     "url": "https://polymarket.com/market/will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885",
-     "snippet": "This market will resolve to “Yes” if the named individual wins and accepts the 2028 nomination of the Democratic Party for U.S. president. Otherwise, this market will resolve to “No”.\n\nThe resolution source for this market will be a consensus of official Democratic Party sources.\n\nAny replacement of",
-     "meta": {
-      "value": "307 тыс. долларов оборота за сутки"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.9,
-   "fit_domain": "trading",
-   "earn": 8.0,
-   "learn": 7.0,
-   "stars_per_day": 0,
-   "llm_title": "Ставки на Джона Оссоффа в 2028 году",
-   "llm_what": "ставка на получение кандидатуры в президенты Демократической партии",
-   "llm_kind": "рыночная возможность",
-   "analysis": {
-    "what": "Люди ставят деньги на то, выиграет ли Джон Оссофф в 2028 году на выборах в президенты США от Демократической партии. Ставки работают на платформе Polymarket.",
-    "why_now": "307 тыс. долларов оборота за сутки — новое в списке, что указывает на рост интереса.",
-    "earn_why": "Можно быстро получить доход, если предсказать исход ставки и выиграть",
-    "learn_why": "Знание рынка ставок помогает понимать поведение голосов и политическую динамику",
-    "kill_criteria": "Ставки упадут до нуля или исчезнут из списка в течение 3 дней",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "рыночная ставка",
-      "idea": "Создать ставку на победу Оссоффа в 2028 году",
-      "first_step": "Открыть ставку на Polymarket и ввести вопрос о победе Оссоффа"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Анализировать динамику ставок для прогноза на выборы",
-      "first_step": "Проверить текущие ставки и их изменения в течение суток"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Создать отчёт о ставках для аналитиков или медиа",
-      "first_step": "Собрать данные по ставкам и выделить ключевые тенденции"
-     }
-    ],
-    "cheap_bet": "Открыть ставку на Polymarket и ввести вопрос о победе Оссоффа",
-    "title_ru": "Ставки на Джона Оссоффа в 2028 году",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "polymarket:7987396",
-   "label": "Will Trump veto the chip export bill?",
-   "lane": "рынки",
-   "kind": "объект",
-   "now": 1,
-   "value": 260253.398122,
-   "expected": 23347.2,
-   "growth": 2.13,
-   "novelty": 1.0,
-   "metric_label": "260 тыс. долларов оборота за сутки · новое в списке",
-   "by_source": {
-    "polymarket": 1
-   },
-   "score": 69.9,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    260253.398122
-   ],
-   "parts": {
-    "growth": 0.71,
+    "growth": 1.0,
     "rank": 0.79,
     "novelty": 1.0
    },
    "examples": [
     {
-     "source": "polymarket",
-     "title": "Will Trump veto the chip export bill?",
-     "url": "https://polymarket.com/market/will-trump-veto-the-chip-export-bill",
-     "snippet": "This market will resolve to \"Yes\" if Donald Trump vetoes the Export Controls Modernization Act of 2026 (S. 6088) by March 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to \"No\". The bill passed the Senate on December 20, 2026 and the House on December 21, 2026.\n\nA veto means that Trump s",
+     "source": "coingecko",
+     "title": "Impossible Cloud Network Token (ICNT)",
+     "url": "https://www.coingecko.com/en/coins/impossible-cloud-network-token",
+     "snippet": "",
      "meta": {
-      "value": "260 тыс. долларов оборота за сутки"
+      "value": "12 место в поисковых трендах CoinGecko"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 3.0,
+   "learn": 1.0,
+   "stars_per_day": 0,
+   "llm_title": "ICNT — токен облачной сети",
+   "llm_what": "токен децентрализованной сети для облачных вычислений",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "ICNT — токен, связанный с облачной сетью, который впервые появился в поисковых трендах на CoinGecko.",
+    "why_now": "12-е место в поисковых трендах на CoinGecko — это новый вхождение в список.",
+    "earn_why": "Токен только в новом списке, нет данных о спросе или объеме торгов.",
+    "learn_why": "Нет информации о рынке, технологиях или потребительском спросе.",
+    "kill_criteria": "Падение позиции до 100-го места в поисковых трендах CoinGecko без объяснения",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "Поставить ставку на рост цен ICNT в рамках криптовалютного рынка",
+      "first_step": "Проверить исторические данные и объемы поисковых запросов на CoinGecko"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Оценить потенциал ICNT как альтернативы токенам в облачных технологиях",
+      "first_step": "Сравнить с другими токенами в сегменте облачных сетей"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Использовать ICNT как индикатор трендов в крипто-облачных проектах",
+      "first_step": "Анализировать поисковые запросы и упоминания в новостях"
+     }
+    ],
+    "cheap_bet": "Проверить исторические данные и объемы поисковых запросов на CoinGecko",
+    "title_ru": "ICNT — токен облачной сети",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "coingecko:aero",
+   "label": "Aero (AERO)",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 11,
+   "expected": 0.5,
+   "growth": 3.0,
+   "novelty": 1.0,
+   "metric_label": "11 место в поисковых трендах CoinGecko · новое в списке",
+   "by_source": {
+    "coingecko": 1
+   },
+   "score": 77.7,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.71,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "coingecko",
+     "title": "Aero (AERO)",
+     "url": "https://www.coingecko.com/en/coins/aero",
+     "snippet": "",
+     "meta": {
+      "value": "11 место в поисковых трендах CoinGecko"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 7.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "Криптовалютный актив AERO",
+   "llm_what": "коин-актив с ростом интереса в криптовалютной сфере",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Криптовалютный актив AERO входит в топ-11 поисковых трендов на CoinGecko, что указывает на рост интереса к нему среди пользователей.",
+    "why_now": "AERO занял 11 место в поисковых трендах CoinGecko — это новое положение в списке.",
+    "earn_why": "Можно быстро вложить и получить прибыль, если рынок активен",
+    "learn_why": "Понимание динамики криптовалютных трендов полезно для прогнозирования",
+    "kill_criteria": "Упадет на 10-е место в поисковых трендах CoinGecko или исчезнет из списка",
+    "stage": "зарождение",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "Поставить ставку на AERO в криптовалютном рынке",
+      "first_step": "Проверить текущую цену и объем торгов на CoinGecko"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Создать аналитический отчет о росте интереса к AERO",
+      "first_step": "Собрать данные о поисковых трендах и объемах поиска"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Разработать стратегию входа в рынок AERO с учетом поисковой активности",
+      "first_step": "Проанализировать топ-10 криптовалют по поисковым запросам"
+     }
+    ],
+    "cheap_bet": "Проверить текущую цену и объем торгов на CoinGecko",
+    "title_ru": "Криптовалютный актив AERO",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "polymarket:559680",
+   "label": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 353307.099,
+   "expected": 24102.9,
+   "growth": 2.47,
+   "novelty": 1.0,
+   "metric_label": "353 тыс. долларов оборота за сутки · новое в списке",
+   "by_source": {
+    "polymarket": 1
+   },
+   "score": 76.6,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    353307.099
+   ],
+   "parts": {
+    "growth": 0.82,
+    "rank": 0.91,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "polymarket",
+     "title": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
+     "url": "https://polymarket.com/market/will-phil-murphy-win-the-2028-democratic-presidential-nomination-611",
+     "snippet": "This market will resolve to “Yes” if the named individual wins and accepts the 2028 nomination of the Democratic Party for U.S. president. Otherwise, this market will resolve to “No”.\n\nThe resolution source for this market will be a consensus of official Democratic Party sources.\n\nAny replacement of",
+     "meta": {
+      "value": "353 тыс. долларов оборота за сутки"
      }
     }
    ],
    "aliases": [],
    "fit": 0.9,
    "fit_domain": "trading",
-   "earn": 8.0,
-   "learn": 4.0,
+   "earn": 4.0,
+   "learn": 7.0,
    "stars_per_day": 0,
-   "llm_title": "Ставки на вето Трампа по закону о чипах",
-   "llm_what": "ставка на то, ветоит ли Трамп закон о контроле экспорта чипов",
+   "llm_title": "Ставки на победу Фила Мурри в 2028 году",
+   "llm_what": "ставка на получение фланда демократической партией",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Люди ставят деньги на то, вето ли Трамп выдаст по закону о чипах. Ставки работают в режиме «да» или «нет» — если Трамп ветоует, то «да», иначе «нет».",
-    "why_now": "Новость о прохождении закона в палатах (декабрь 2026) и его вхождении в список активных рынков — 260 тыс. долларов оборота в сутки.",
-    "earn_why": "Можно быстро получить деньги, если предсказать правильный исход, и ставка уже имеет оборот в 260 тыс. долларов в день.",
-    "learn_why": "Понимание механизмов политических рынков и прогнозирования вето — важно для анализа, но не требует глубоких знаний.",
-    "kill_criteria": "Закон проходит без вето, и ставка закрывается без движения — оборот падает до 0.",
+    "what": "Люди ставят деньги на то, победит ли Фил Мурри в 2028 году на выборах президента США от Демократической партии. Ставки формируются на платформе Polymarket.",
+    "why_now": "Оборот за сутки — 353 тысячи долларов, что указывает на рост интереса к этому вопросу.",
+    "earn_why": "Можно быстро использовать данные ставок для анализа, но без прямого дохода от ставок",
+    "learn_why": "Понимание рынка ставок помогает прогнозировать политические тренды",
+    "kill_criteria": "Оборот за сутки падает ниже 100 тысяч долларов и остаётся стабильным в течение 3 дней",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Создать ставку на вето Трампа по закону о чипах с указанием даты и условий",
-      "first_step": "Проверить, включена ли ставка в Polymarket и есть ли актуальные данные о прохождении закона"
+      "idea": "Создать ставку на победу Фила Мурри в 2028 году в Polymarket",
+      "first_step": "Открыть рынок на Polymarket и ввести вопрос о победе Мурри"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать ставку на вето Трампа по закону о чипах с указанием даты и условий",
-      "first_step": "Проверить, включена ли ставка в Polymarket и есть ли актуальные данные о прохождении закона"
+      "idea": "Анализировать динамику ставок для прогноза настроения избирателей",
+      "first_step": "Проверить текущий оборот и распределение ставок в течение 24 часов"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать ставку на вето Трампа по закону о чипах с указанием даты и условий",
-      "first_step": "Проверить, включена ли ставка в Polymarket и есть ли актуальные данные о прохождении закона"
+      "idea": "Использовать данные ставок для формирования аналитического отчёта о политической воле",
+      "first_step": "Собрать данные по ставкам и выявить тренды в течение 3–5 дней"
      }
     ],
-    "cheap_bet": "Проверить, включена ли ставка в Polymarket и есть ли актуальные данные о прохождении закона",
-    "title_ru": "Ставки на вето Трампа по закону о чипах",
+    "cheap_bet": "Открыть рынок на Polymarket и ввести вопрос о победе Мурри",
+    "title_ru": "Ставки на победу Фила Мурри в 2028 году",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1913,27 +1929,32 @@
   {
    "term": "mastering engineers",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: инженеры, отвечающие за окончательную обработку музыки"
-  },
-  {
-   "term": "mixing engineers",
-   "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: профессионалы по обработке звука в студиях"
+   "reason": "технология, метод или инструмент, известно давно: инженеры, настраивающие звук в музыкальных проектах"
   },
   {
    "term": "mix engineers",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: инженеры по смешиванию звука в музыке"
+   "reason": "технология, метод или инструмент, известно давно: инженеры звука, специалисты по обработке музыкальных сигналов"
   },
   {
-   "term": "music producers",
+   "term": "mixing engineers",
    "lane": "технологии",
-   "reason": "устоявшаяся область, известно давно: профессионалы, создающие музыку с помощью цифровых инструментов"
+   "reason": "технология, метод или инструмент, известно давно: инженеры по смешиванию звука в музыкальной производстве"
   },
   {
-   "term": "ryan gosling",
+   "term": "sound designers",
+   "lane": "технологии",
+   "reason": "технология, метод или инструмент, известно давно: профессионалы, создающие звуковые эффекты в кино и играх"
+  },
+  {
+   "term": "series",
    "lane": "культура и мемы",
-   "reason": "имя, компания или разовая новость, известно давно: канадский актёр и музыкант, известный по фильмам и музыке"
+   "reason": "мем, персонаж или интернет-явление, известно давно: серия телевизионных или кинофильмов, основанных на книгах или оригинальных сюжетах"
+  },
+  {
+   "term": "john mcentee",
+   "lane": "культура и мемы",
+   "reason": "имя, компания или разовая новость, новое: политический советник, фигура в политике"
   }
  ]
 }
