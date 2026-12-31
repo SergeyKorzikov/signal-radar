@@ -3602,10 +3602,12 @@
   "first_week": "2026-W50",
   "first_seen": "2026-12-11",
   "weeks": [
-   "2026-W50"
+   "2026-W50",
+   "2026-W53"
   ],
   "scores": [
-   83.2
+   83.2,
+   71.1
   ],
   "lane": "рынки"
  },
@@ -3749,11 +3751,13 @@
   "first_seen": "2026-12-12",
   "weeks": [
    "2026-W50",
-   "2026-W51"
+   "2026-W51",
+   "2026-W53"
   ],
   "scores": [
    76.3,
-   76.1
+   76.1,
+   73.7
   ],
   "lane": "рынки"
  },
@@ -5006,10 +5010,12 @@
   "first_week": "2026-W52",
   "first_seen": "2026-12-25",
   "weeks": [
-   "2026-W52"
+   "2026-W52",
+   "2026-W53"
   ],
   "scores": [
-   79.0
+   79.0,
+   72.3
   ],
   "lane": "технологии"
  },
@@ -5042,10 +5048,12 @@
   "first_week": "2026-W52",
   "first_seen": "2026-12-25",
   "weeks": [
-   "2026-W52"
+   "2026-W52",
+   "2026-W53"
   ],
   "scores": [
-   71.9
+   71.9,
+   70.2
   ],
   "lane": "технологии"
  },
@@ -5390,10 +5398,12 @@
   "first_week": "2026-W52",
   "first_seen": "2026-12-28",
   "weeks": [
-   "2026-W52"
+   "2026-W52",
+   "2026-W53"
   ],
   "scores": [
-   80.1
+   80.1,
+   74.0
   ],
   "lane": "технологии"
  },
@@ -5630,10 +5640,12 @@
   "first_week": "2026-W52",
   "first_seen": "2026-12-30",
   "weeks": [
-   "2026-W52"
+   "2026-W52",
+   "2026-W53"
   ],
   "scores": [
-   85.0
+   85.0,
+   69.5
   ],
   "lane": "культура и мемы"
  },
@@ -5694,6 +5706,126 @@
   ],
   "scores": [
    77.7
+  ],
+  "lane": "рынки"
+ },
+ "copy ready python": {
+  "label": "copy ready python",
+  "first_week": "2026-W53",
+  "first_seen": "2026-12-31",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   74.0
+  ],
+  "lane": "технологии"
+ },
+ "trends:çorum fk": {
+  "label": "çorum fk",
+  "first_week": "2026-W53",
+  "first_seen": "2026-12-31",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:msb": {
+  "label": "msb",
+  "first_week": "2026-W53",
+  "first_seen": "2026-12-31",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:lake tahoe weather snow": {
+  "label": "lake tahoe weather snow",
+  "first_week": "2026-W53",
+  "first_seen": "2026-12-31",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "itch:https://rosesrot.itch.io/killer-chat-expanded": {
+  "label": "Killer Chat! Expanded Edition [DEMO]",
+  "first_week": "2026-W53",
+  "first_seen": "2026-12-31",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "itch:https://amaty.itch.io/a-mirrors-curse-sfw": {
+  "label": "A Mirror's Curse SFW",
+  "first_week": "2026-W53",
+  "first_seen": "2026-12-31",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   84.3
+  ],
+  "lane": "игры"
+ },
+ "itch:https://soapyman.itch.io/driversyndicate": {
+  "label": "The Driver Syndicate",
+  "first_week": "2026-W53",
+  "first_seen": "2026-12-31",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   83.5
+  ],
+  "lane": "игры"
+ },
+ "roblox:10789752563": {
+  "label": "Mix Match 🎨",
+  "first_week": "2026-W53",
+  "first_seen": "2026-12-31",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   78.1
+  ],
+  "lane": "игры"
+ },
+ "polymarket:559691": {
+  "label": "Will Chris Murphy win the 2028 Democratic presidential nomination?",
+  "first_week": "2026-W53",
+  "first_seen": "2026-12-31",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   76.9
+  ],
+  "lane": "рынки"
+ },
+ "тема:ceasefire continue": {
+  "label": "ceasefire continues",
+  "first_week": "2026-W53",
+  "first_seen": "2026-12-31",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   68
   ],
   "lane": "рынки"
  }
