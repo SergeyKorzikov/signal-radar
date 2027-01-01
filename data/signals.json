@@ -5290,10 +5290,12 @@
   "first_week": "2026-W52",
   "first_seen": "2026-12-27",
   "weeks": [
-   "2026-W52"
+   "2026-W52",
+   "2026-W53"
   ],
   "scores": [
-   81.2
+   81.2,
+   79.8
   ],
   "lane": "технологии"
  },
@@ -5403,7 +5405,7 @@
   ],
   "scores": [
    80.1,
-   74.0
+   79.9
   ],
   "lane": "технологии"
  },
@@ -5616,10 +5618,12 @@
   "first_week": "2026-W52",
   "first_seen": "2026-12-30",
   "weeks": [
-   "2026-W52"
+   "2026-W52",
+   "2026-W53"
   ],
   "scores": [
-   76.7
+   76.7,
+   71.7
   ],
   "lane": "технологии"
  },
@@ -5765,7 +5769,7 @@
    "2026-W53"
   ],
   "scores": [
-   85.0
+   84.3
   ],
   "lane": "игры"
  },
@@ -5777,7 +5781,7 @@
    "2026-W53"
   ],
   "scores": [
-   84.3
+   83.5
   ],
   "lane": "игры"
  },
@@ -5826,6 +5830,138 @@
   ],
   "scores": [
    68
+  ],
+  "lane": "рынки"
+ },
+ "page updated": {
+  "label": "page updated",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   70.9
+  ],
+  "lane": "технологии"
+ },
+ "trends:nancy mace": {
+  "label": "nancy mace",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:ключевая ставка в россии": {
+  "label": "ключевая ставка в россии",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:imposto split payment": {
+  "label": "imposto split payment",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   83.7
+  ],
+  "lane": "культура и мемы"
+ },
+ "тема:melania trump": {
+  "label": "melania trump",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   69
+  ],
+  "lane": "культура и мемы"
+ },
+ "itch:https://husbandogoddess.itch.io/candied-hearts": {
+  "label": "Candied Hearts (Rebaked Demo)",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "modrinth:jkeposqn": {
+  "label": "Natural Health Regeneration",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   83.1
+  ],
+  "lane": "игры"
+ },
+ "polymarket:561276": {
+  "label": "Will Tom Cotton win the 2028 US Presidential Election?",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   78.4
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:pi-network": {
+  "label": "Pi Network (PI)",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   77.7
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:4368235": {
+  "label": "Will Roma finish last in UCL league phase?",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   77.1
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:8087888": {
+  "label": "Cuban regime falls by January 31, 2027?",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-01",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   70.7
   ],
   "lane": "рынки"
  }
