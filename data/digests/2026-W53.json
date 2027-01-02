@@ -1,10 +1,10 @@
 {
  "week": "2026-W53",
- "start": "2026-12-23T00:00:00+00:00",
- "end": "2026-12-30T00:00:00+00:00",
- "generated_at": "2027-01-01T13:42+00:00",
+ "start": "2026-12-24T00:00:00+00:00",
+ "end": "2026-12-31T00:00:00+00:00",
+ "generated_at": "2027-01-02T12:16+00:00",
  "analyst": "local",
- "summary": "Сигналы недели объединяются вокруг трендов в сфере технологий, мемов и финансовых прогнозов — от новых языков программирования и портативного ПО до ставок на политические и социальные события. Ведущий тренд — это смешение технических инноваций с культурными мемами и цифровыми рынками прогнозов, что указывает на рост интереса к интерактивным, «геймифицированным» форматам взаимодействия с информацией. На первое место стоит следить за мемами, связанными с политикой и социальными реформами, а также за активностью на платформах ставок — они могут сигнализировать о сдвигах в общественном мнении и доверии к институтам.",
+ "summary": "Сигналы недели объединяются вокруг трёх ключевых тем: технологических инноваций (LLM, Blood Lang, скрипты), игрового контента (UNFIT, Candied Hearts, Minecraft-моды) и политических/социальных ставок (Иран, руководство). В первую очередь стоит следить за динамикой вовлечённости в технологии и мем-культуру, а также за ростом интереса к криптовалютам и ставкам на политические события — они отражают как инновационные тренды, так и общественные тревоги.",
  "lanes": [
   "наука",
   "технологии",
@@ -14,51 +14,52 @@
  ],
  "stats": {
   "docs": {
-   "arxiv": 4233,
-   "biorxiv": 881,
-   "github": 3488,
+   "arxiv": 4185,
+   "biorxiv": 1063,
+   "github": 3498,
    "huggingface": 600,
-   "hn": 1805
+   "hn": 1692
   },
-  "candidates": 646,
+  "candidates": 606,
   "history_weeks": 13,
   "items": {
    "wikipedia": 400,
-   "trends": 60,
+   "trends": 58,
    "kym": 16,
    "urban": 10,
-   "roblox": 143,
+   "roblox": 140,
    "steam": 100,
    "itch": 36,
-   "polymarket": 49,
+   "polymarket": 65,
    "coingecko": 15,
    "modrinth": 100,
-   "_themes": 205
+   "_themes": 196
   }
  },
  "main": [
   {
-   "term": "blood lang",
-   "label": "blood lang",
-   "now": 55,
+   "term": "ultra long context",
+   "label": "ultra long context",
+   "now": 4,
    "by_source": {
-    "github": 55
+    "arxiv": 2,
+    "github": 2
    },
    "by_kind": {
-    "research": 0,
-    "builder": 55,
+    "research": 2,
+    "builder": 2,
     "talk": 0
    },
-   "expected": 4.79,
-   "growth": 3.273,
-   "acceleration": 1.87,
-   "n_kinds": 1,
-   "builder_weight": 184.56,
-   "stars_per_day": 1157.3,
-   "novelty": 0.88,
-   "focus": 1.0,
-   "specificity": 0.95,
-   "weeks_seen": 2,
+   "expected": 0.48,
+   "growth": 1.756,
+   "acceleration": 0.677,
+   "n_kinds": 2,
+   "builder_weight": 5.76,
+   "stars_per_day": 14.4,
+   "novelty": 1.0,
+   "focus": 0.75,
+   "specificity": 0.05,
+   "weeks_seen": 1,
    "series": [
     0.0,
     0.0,
@@ -67,8 +68,8 @@
     0.0,
     0.0,
     0.0,
-    37.23,
-    59.77
+    0.0,
+    4.28
    ],
    "series_by_kind": {
     "research": [
@@ -80,7 +81,7 @@
      0,
      0,
      0,
-     0
+     2
     ],
     "builder": [
      0,
@@ -90,8 +91,8 @@
      0,
      0,
      0,
-     37,
-     55
+     0,
+     2
     ],
     "talk": [
      0,
@@ -117,273 +118,65 @@
     "now"
    ],
    "parts": {
-    "growth": 0.982,
-    "acceleration": 0.991,
-    "diversity": 0.0,
-    "builders": 1.0,
-    "media_gap": 1.0,
+    "growth": 0.752,
+    "acceleration": 0.624,
+    "diversity": 0.5,
+    "builders": 0.101,
+    "media_gap": 0.5,
     "toy_test": 0.2,
-    "novelty": 0.88,
-    "focus": 1.0
+    "novelty": 1.0,
+    "focus": 0.75
    },
-   "score": 79.9,
+   "score": 57.8,
+   "aliases": [
+    "ultra long"
+   ],
    "examples": [
     {
      "source": "github",
-     "title": "s-kris/transfuse: A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
-     "url": "https://github.com/s-kris/transfuse",
-     "snippet": "lient blood-lang http-client postman-alternative",
+     "title": "jacksonjp0311-gif/phase-attn: PhaseAttn: Phase Memory Physics for ultra-long-context neural inference. Zero-retraining KV compression (up to 21.6x), .phasepkt swarm memory, native llama.cpp Vulkan for Qwen4 & Gemma 4 (MI",
+     "url": "https://github.com/jacksonjp0311-gif/phase-attn",
+     "snippet": "che llm pytorch quantization qwen rope vulkan webgpu",
      "meta": {
-      "stars": 781,
-      "stars_per_day": 251.2
+      "stars": 45,
+      "stars_per_day": 12.1
      }
     },
     {
      "source": "github",
-     "title": "Dafenxz0/blooddesk: Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS bro",
-     "url": "https://github.com/Dafenxz0/blooddesk",
-     "snippet": "blood-lang formal-verification remote-desktop rustdesk systems-programming websocket zero-install zstd",
+     "title": "TUDa-HWAI/LEND: LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+     "url": "https://github.com/TUDa-HWAI/LEND",
+     "snippet": "",
      "meta": {
-      "stars": 947,
-      "stars_per_day": 170.1
+      "stars": 20,
+      "stars_per_day": 2.3
      }
     },
     {
-     "source": "github",
-     "title": "erkamyaman/blood-native: Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
-     "url": "https://github.com/erkamyaman/blood-native",
-     "snippet": "pp-framework blood blood-lang cli cross-platform elm-architecture expo fabric ios mobile mobile-development native native-apps programming-language react-native typescript webassembly",
-     "meta": {
-      "stars": 763,
-      "stars_per_day": 89.6
-     }
+     "source": "arxiv",
+     "title": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
+     "url": "https://arxiv.org/abs/2612.41873v1",
+     "snippet": "Autonomous agents face three structural barriers under monolithic serving: (i) generation-decision interference when fine-tuning a generalist backbone on structured decisions; (ii) chain-of-thought (CoT) tail latency and overthinking on perceptual or intuitive judgments; and (iii) ultra-long context scaling beyond dens",
+     "meta": {}
+    },
+    {
+     "source": "arxiv",
+     "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+     "url": "https://arxiv.org/abs/2612.45079v1",
+     "snippet": "",
+     "meta": {}
     }
    ],
-   "fit": 0.33,
+   "fit": 0.5,
    "fit_domain": "ai",
    "domains": [
     "Python",
-    "JavaScript",
-    "C"
+    "cs.AI",
+    "cs.CL"
    ],
-   "earn": 8.0,
-   "learn": 7.0,
-   "lane": "технологии",
-   "toy": {
-    "comments": 8,
-    "skeptic": 0,
-    "enthusiast": 0,
-    "examples": []
-   },
-   "toy_score": 0.2,
-   "media": 0,
-   "media_gap": 1.0,
-   "llm_title": "Язык Blood Lang",
-   "llm_what": "язык программирования для создания быстрых приложений и API-клиентов",
-   "llm_kind": "технология, метод или инструмент",
-   "occupancy": {
-    "roblox": {
-     "count": 0,
-     "top_players": 0,
-     "players": 0
-    },
-    "modrinth": {
-     "count": 1
-    },
-    "steam": {
-     "count": 0
-    },
-    "github": {
-     "count": 176
-    },
-    "domain": {
-     "domain": "bloodlang.com",
-     "free": false
-    }
-   },
-   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 1 · Steam: 0 игр · GitHub: 176 репозиториев · домен bloodlang.com занят",
-   "analysis": {
-    "what": "Язык Blood Lang — это новый программный язык, разработанный для создания быстрых, безопасных и эффективных приложений. Он используется в проектах для разработки клиентов, десктопных приложений и инструментов, таких как альтернативы Postman или AnyDesk.",
-    "why_now": "Упоминаний за неделю — 55 (ожидаемо 4.79), рост в 9.7 раза; 176 репозиториев на GitHub, 1157 звёзд в день.",
-    "earn_why": "Язык может быть использован для создания высокопроизводительных инструментов, а не просто веб-приложений. Есть потенциал для быстрой коммерциализации в нишевых продуктах.",
-    "learn_why": "Разработчики, владеющие Blood Lang, могут быстро создавать производительные решения в мобильной и системной разработке, что даёт преимущество в нишевых рынках.",
-    "kill_criteria": "Появление серьёзных багов в производственных приложениях или отсутствие поддержки на платформах (iOS/Android/Windows)",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "продукт на основе технологии",
-      "idea": "Создать альтернативу Postman с использованием Blood Lang для быстрого импорта API-коллекций",
-      "first_step": "Создать репозиторий на GitHub с примером импорта Postman-коллекций в Blood Lang"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, использующий Blood Lang для оптимизации работы с ресурсами",
-      "first_step": "Найти репозиторий с примером использования Blood Lang в Minecraft и адаптировать его"
-     },
-     {
-      "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Предложить курс по использованию Blood Lang для разработчиков мобильных приложений",
-      "first_step": "Создать базовый материал с примером работы языка в Expo для iOS/Android"
-     }
-    ],
-    "cheap_bet": "Создать репозиторий на GitHub с примером импорта Postman-коллекций в Blood Lang",
-    "title_ru": "Язык Blood Lang",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "curl example",
-   "label": "curl examples",
-   "now": 52,
-   "by_source": {
-    "github": 52
-   },
-   "by_kind": {
-    "research": 0,
-    "builder": 52,
-    "talk": 0
-   },
-   "expected": 6.69,
-   "growth": 2.786,
-   "acceleration": 1.889,
-   "n_kinds": 1,
-   "builder_weight": 163.57,
-   "stars_per_day": 396.8,
-   "novelty": 0.88,
-   "focus": 1.0,
-   "specificity": 0.95,
-   "weeks_seen": 2,
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    53.34,
-    56.51
-   ],
-   "series_by_kind": {
-    "research": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "builder": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     53,
-     52
-    ],
-    "talk": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "series_weeks": [
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "2026-W48",
-    "2026-W49",
-    "2026-W50",
-    "2026-W51",
-    "2026-W52",
-    "now"
-   ],
-   "parts": {
-    "growth": 0.974,
-    "acceleration": 1.0,
-    "diversity": 0.0,
-    "builders": 0.991,
-    "media_gap": 1.0,
-    "toy_test": 0.2,
-    "novelty": 0.88,
-    "focus": 1.0
-   },
-   "score": 79.8,
-   "aliases": [
-    "ready python",
-    "copy ready python",
-    "copy ready",
-    "token pricing",
-    "context limits",
-    "parallel tool calls",
-    "chat completions",
-    "api examples",
-    "model id",
-    "pdf analysis",
-    "llm api",
-    "nanogpt",
-    "abliterated llm",
-    "openai compatible",
-    "structured output",
-    "reasoning model",
-    "uncensored llm",
-    "golang",
-    "nodejs"
-   ],
-   "examples": [
-    {
-     "source": "github",
-     "title": "DeepfakeShield-Online/deepfake-image-detector: Deepfake image detection API for spotting possible face swaps in JPEG, PNG and WebP photos. Python and cURL examples for DeepFakeShield.",
-     "url": "https://github.com/DeepfakeShield-Online/deepfake-image-detector",
-     "snippet": "ion deepfake-detector deepfake-image-detection deepfakeshield face-swap-detection image-forensics python rest-api",
-     "meta": {
-      "stars": 144,
-      "stars_per_day": 16.3
-     }
-    },
-    {
-     "source": "github",
-     "title": "uhysejitareco/kimi-k3-1-pro-abliterated-lyber-api: Kimi K3.1 Pro Abliterated (Lyber) API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cURL examples.",
-     "url": "https://github.com/uhysejitareco/kimi-k3-1-pro-abliterated-lyber-api",
-     "snippet": "llm api-examples chat-completions curl golang kimi-k3-1-pro kimi-k3-1-pro-abliterated-lyber kimi-k3-1-pro-abliterated-lyber-api llm-api long-context lyber moonshot-ai nanogpt nodejs openai-compatible python reasoning-model structured-output tool-calling typescript",
-     "meta": {
-      "stars": 54,
-      "stars_per_day": 8.4
-     }
-    },
-    {
-     "source": "github",
-     "title": "uhysejitareco/abliterated-large-flash-v2-api: Abliterated Large Flash v2 API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cURL examples.",
-     "url": "https://github.com/uhysejitareco/abliterated-large-flash-v2-api",
-     "snippet": "large-flash-v2 abliterated-large-flash-v2-api abliterated-llm abliterated-model abliteration-ai api-examples chat-completions curl golang llm-api long-context nanogpt nodejs openai-compatible parallel-tool-calls python reasoning-model tool-calling typescript vision-language-model",
-     "meta": {
-      "stars": 54,
-      "stars_per_day": 8.4
-     }
-    }
-   ],
-   "fit": 0.0,
-   "fit_domain": "",
-   "domains": [
-    "Python"
-   ],
-   "earn": 8.0,
+   "earn": 6.0,
    "learn": 9.0,
-   "lane": "технологии",
+   "lane": "наука",
    "toy": {
     "comments": 0,
     "skeptic": 0,
@@ -391,11 +184,10 @@
     "examples": []
    },
    "toy_score": 0.2,
-   "media": 0,
-   "media_gap": 1.0,
-   "llm_title": "Примеры использования curl",
-   "llm_what": "примеры использования библиотеки или API в языке C++",
-   "llm_kind": "технология, метод или инструмент",
+   "media_gap": 0.5,
+   "llm_title": "Применение ультра-длинного контекста в LLM",
+   "llm_what": "способ обработки длинных текстов в языковых моделях",
+   "llm_kind": "новые данные или научный проект",
    "occupancy": {
     "roblox": {
      "count": 0,
@@ -409,240 +201,41 @@
      "count": 0
     },
     "github": {
-     "count": 529
+     "count": 24
     },
     "domain": {
-     "domain": "curlexamples.com",
+     "domain": "ultralongcontext.com",
      "free": true
     }
    },
-   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 529 репозиториев · домен curlexamples.com свободен",
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 24 репозиториев · домен ultralongcontext.com свободен",
    "analysis": {
-    "what": "Примеры использования команды curl для вызова API — набор кода, который позволяет отправлять запросы к сервисам, например, к LLM-моделям или детекторам фейковых изображений.",
-    "why_now": "Упоминаний за неделю — 52, в 6.9 раз больше, чем ожидается (6.69)",
-    "earn_why": "Многие примеры связаны с API-сервисами, которые могут быть коммерчески полезны",
-    "learn_why": "Разработчики быстро учатся использовать curl при работе с API, особенно в контексте LLM и интеграций",
-    "kill_criteria": "Уменьшение упоминаний на 80% в течение 3 дней или исчезновение примеров в GitHub",
-    "stage": "разгон",
-    "window": "недели",
+    "what": "Новые научные проекты и коды, направленные на улучшение работы языковых моделей с ультра-длинным контекстом — например, сокращение памяти и ускорение генерации при обработке текстов длиной до 10 миллионов токенов.",
+    "why_now": "Упоминаний за неделю — 4, в 3.4 раза больше, чем ожидаемых (0.48)",
+    "earn_why": "Можно быстро создать экспериментальный продукт, но требует глубоких технических знаний",
+    "learn_why": "Для понимания архитектуры и проблем ультра-длинного контекста нужны 2–3 года изучения",
+    "kill_criteria": "Нет роста упоминаний в течение 2 недель или отсутствие публикаций в arXiv/GitHub",
+    "stage": "зарождение",
+    "window": "месяцы",
     "applications": [
      {
       "channel": "продукт на основе технологии",
-      "idea": "Создать инструмент для быстрого тестирования API-сервисов с помощью curl",
-      "first_step": "Создать репозиторий на GitHub с примерами curl-запросов к LLM-моделям и детекторам фейков"
+      "idea": "Разработать LLM-сервис с поддержкой ультра-длинного контекста для анализа больших документов",
+      "first_step": "Проверить, есть ли готовые библиотеки на GitHub (например, PhaseAttn, LEND)"
      },
      {
       "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Написать обзор популярных curl-примеров для разработчиков, фокусируясь на API-интеграциях",
-      "first_step": "Собрать 10 наиболее активных примеров из GitHub и проанализировать их структуру"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Создать набор модулей для Minecraft, которые используют curl для получения данных из внешних API",
-      "first_step": "Проверить, возможно ли интегрировать curl в простой мод через Python-скрипт"
-     }
-    ],
-    "cheap_bet": "Создать репозиторий на GitHub с примерами curl-запросов к LLM-моделям и детекторам фейков",
-    "title_ru": "Примеры использования curl",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "portable package",
-   "label": "portable package",
-   "now": 23,
-   "by_source": {
-    "github": 23
-   },
-   "by_kind": {
-    "research": 0,
-    "builder": 23,
-    "talk": 0
-   },
-   "expected": 2.9,
-   "growth": 2.622,
-   "acceleration": 1.556,
-   "n_kinds": 1,
-   "builder_weight": 89.58,
-   "stars_per_day": 513.7,
-   "novelty": 0.88,
-   "focus": 1.0,
-   "specificity": 0.21,
-   "weeks_seen": 2,
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    21.13,
-    24.99
-   ],
-   "series_by_kind": {
-    "research": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "builder": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     21,
-     23
-    ],
-    "talk": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "series_weeks": [
-    "2026-W45",
-    "2026-W46",
-    "2026-W47",
-    "2026-W48",
-    "2026-W49",
-    "2026-W50",
-    "2026-W51",
-    "2026-W52",
-    "now"
-   ],
-   "parts": {
-    "growth": 0.956,
-    "acceleration": 0.974,
-    "diversity": 0.0,
-    "builders": 0.877,
-    "media_gap": 0.5,
-    "toy_test": 0.2,
-    "novelty": 0.88,
-    "focus": 1.0
-   },
-   "score": 71.7,
-   "aliases": [
-    "modern windows hosts",
-    "predictable startup",
-    "independent profile",
-    "profile trees",
-    "independent profile trees",
-    "clean installs",
-    "package focused",
-    "portable package focused"
-   ],
-   "examples": [
-    {
-     "source": "github",
-     "title": "pixelonline5347/sequel-pro-mac-portable: Sequel Pro Mac Portable packages the open source MySQL client for macOS users who need database browsing on the move, with SSH tunneling and a quick connection manager, plus a com",
-     "url": "https://github.com/pixelonline5347/sequel-pro-mac-portable",
-     "snippet": "quel sequel-ace sequel-pro sequel-pro-mac-portable sequel-pro-mac-portable-pro windows windows-11",
-     "meta": {
-      "stars": 226,
-      "stars_per_day": 41.1
-     }
-    },
-    {
-     "source": "github",
-     "title": "Angelaonline9/mypaint-portable: Mypaint Portable packages the open source painting program for Windows users who want to sketch and paint without installing anything, with tablet pressure support and a brush library.",
-     "url": "https://github.com/Angelaonline9/mypaint-portable",
-     "snippet": "graphic-design image-editing mypaint mypaint-portable mypaint-portable-pro mypaint-setup mypaint-windows photo-editing windows",
-     "meta": {
-      "stars": 219,
-      "stars_per_day": 39.7
-     }
-    },
-    {
-     "source": "github",
-     "title": "arjunkulkarni2008/sourcetree-portable: Sourcetree Portable packages Atlassian's Git and Mercurial client as a self-contained Windows app for teams managing repositories, with built-in diff viewing and a commit graph view",
-     "url": "https://github.com/arjunkulkarni2008/sourcetree-portable",
-     "snippet": "loper-tools pc-sourcetree programming sourcetree sourcetree-fast sourcetree-portable windows windows-11",
-     "meta": {
-      "stars": 212,
-      "stars_per_day": 38.4
-     }
-    }
-   ],
-   "fit": 0.09,
-   "fit_domain": "games",
-   "domains": [
-    "Rust"
-   ],
-   "earn": 8.0,
-   "learn": 7.0,
-   "lane": "технологии",
-   "toy": {
-    "comments": 1,
-    "skeptic": 0,
-    "enthusiast": 0,
-    "examples": []
-   },
-   "toy_score": 0.2,
-   "media": null,
-   "media_gap": 0.5,
-   "llm_title": "Портативный пакет ПО",
-   "llm_what": "портативный пакет программного обеспечения для быстрого запуска",
-   "llm_kind": "технология, метод или инструмент",
-   "occupancy": {
-    "modrinth": {
-     "count": 1
-    },
-    "steam": {
-     "count": 0
-    },
-    "github": {
-     "count": 215
-    },
-    "domain": {
-     "domain": "portablepackage.com",
-     "free": false
-    }
-   },
-   "occupancy_text": "моды Minecraft: 1 · Steam: 0 игр · GitHub: 215 репозиториев · домен portablepackage.com занят",
-   "analysis": {
-    "what": "Портативный пакет ПО — это самодостаточный архив программы, который можно запускать без установки на компьютер. Примеры: упаковка приложений вроде Sequel Pro, MyPaint или Sourcetree, чтобы пользователи могли использовать их без сложной настройки.",
-    "why_now": "23 упоминания за неделю при ожидаемых 2.9, рост в 6.2 раза",
-    "earn_why": "Можно быстро создавать и распространять пакеты, которые востребованы у пользователей, не требующих установки",
-    "learn_why": "Понимание принципов портативных пакетов важно для разработчиков, чтобы упростить распространение ПО",
-    "kill_criteria": "Появление 10+ критических ошибок в пакетах (например, нестабильность, сбои при запуске, несовместимость с ОС)",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, который упаковывает в пакет популярные инструменты (например, редакторы, консольные программы)",
-      "first_step": "Найти 1–2 популярные программы в Minecraft-модах и проверить, можно ли их упаковать в портативный формат"
+      "idea": "Создать обзор научных работ по ультра-длинному контексту для разработчиков и инженеров",
+      "first_step": "Собрать 3–5 ключевых статей из arXiv и GitHub"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Предложить в качестве сервиса упаковку ПО для пользователей, которые не хотят устанавливать программы",
-      "first_step": "Создать страницу на portablepackage.com с описанием и примерами пакетов"
-     },
-     {
-      "channel": "продукт на основе технологии",
-      "idea": "Разработать инструмент, который автоматически упаковывает приложения в портативные форматы",
-      "first_step": "Создать минимальный рабочий пример (MVP) на GitHub с примером упаковки одной программы"
+      "idea": "Оценить потенциал рынка LLM-сервисов с длинным контекстом для юридических или медицинских отраслей",
+      "first_step": "Составить список 3 отраслей, где длинный контекст может быть полезен"
      }
     ],
-    "cheap_bet": "Найти 1–2 популярные программы в Minecraft-модах и проверить, можно ли их упаковать в портативный формат",
-    "title_ru": "Портативный пакет ПО",
+    "cheap_bet": "Проверить, есть ли готовые библиотеки на GitHub (например, PhaseAttn, LEND)",
+    "title_ru": "Применение ультра-длинного контекста в LLM",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -650,24 +243,24 @@
   {
    "term": "page updated",
    "label": "page updated",
-   "now": 21,
+   "now": 59,
    "by_source": {
-    "github": 21
+    "github": 59
    },
    "by_kind": {
     "research": 0,
-    "builder": 21,
+    "builder": 59,
     "talk": 0
    },
-   "expected": 1.24,
-   "growth": 3.294,
-   "acceleration": 1.424,
+   "expected": 1.26,
+   "growth": 4.729,
+   "acceleration": 1.725,
    "n_kinds": 1,
-   "builder_weight": 83.59,
-   "stars_per_day": 401.8,
+   "builder_weight": 244.16,
+   "stars_per_day": 1354.9,
    "novelty": 0.88,
-   "focus": 0.95,
-   "specificity": 0.28,
+   "focus": 0.98,
+   "specificity": 0.51,
    "weeks_seen": 2,
    "series": [
     0.0,
@@ -678,7 +271,7 @@
     0.0,
     0.0,
     7.04,
-    22.82
+    63.13
    ],
    "series_by_kind": {
     "research": [
@@ -701,7 +294,7 @@
      0,
      0,
      7,
-     21
+     59
     ],
     "talk": [
      0,
@@ -727,53 +320,57 @@
     "now"
    ],
    "parts": {
-    "growth": 0.991,
-    "acceleration": 0.947,
+    "growth": 1.0,
+    "acceleration": 0.991,
     "diversity": 0.0,
-    "builders": 0.833,
-    "media_gap": 0.5,
+    "builders": 1.0,
+    "media_gap": 0.99,
     "toy_test": 0.2,
     "novelty": 0.88,
-    "focus": 0.95
+    "focus": 0.98
    },
-   "score": 70.9,
+   "score": 79.9,
+   "aliases": [
+    "luau script",
+    "script executor"
+   ],
    "examples": [
     {
      "source": "github",
-     "title": "meteorantreduce/bitcoin-wallet-generator: Bitcoin Wallet Generator Free 2026 — Offline Seed Phrase & Private Key Tool — Free Bitcoin wallet generator for Windows 10/11 that creates fresh private keys, seed phrases and pa",
-     "url": "https://github.com/meteorantreduce/bitcoin-wallet-generator",
-     "snippet": "n-cash bitcoin-wallet bitcoin-wallet-generator-free bitcoin-wallet-generator-free-2026 bitcoin-wallet-generator-free-install bitcoin-wallet-generator-free-latest bitcoin-wallet-generator-free-pc bitcoin-wallet-generator-free-setup bitcoin-wallet-generator-free-windows bitcoinj coinbase-bitcoin-wallet electrum generator",
+     "title": "VisibleTarantula/roblox-limited-sniper: Roblox Limited Item Sniper 2026 — Catch Roblox limited items the moment they restock with fast monitoring, price filters, and instant buy notifications. Page updated 02 January 202",
+     "url": "https://github.com/VisibleTarantula/roblox-limited-sniper",
+     "snippet": "limited-item-sniper limited-item-sniper-2026 limited-sniper limited-sniper-2026 limited-sniper-script luau-script roblox-limited-hack roblox-limited-item-sniper roblox-limited-sniper roblox-limiteds roblox-limiteds-sniper roblox-sniper roblox-sniper-script sniper-script",
      "meta": {
-      "stars": 68,
-      "stars_per_day": 23.4
+      "stars": 90,
+      "stars_per_day": 30.1
      }
     },
     {
      "source": "github",
-     "title": "WhisperDesignate30/windscribe-premium-free: Windscribe Premium Free – Secure VPN Client for Windows PC — Windscribe Premium Free gives you high-speed VPN servers, SOCKS5 proxy and a kill switch on Windows 10/11 - free to",
-     "url": "https://github.com/WhisperDesignate30/windscribe-premium-free",
-     "snippet": "ox-vpn free-vpn proxy proxy-client proxy-server socks5-proxy vpn vpn-client vpn-server windscribe windscribe-cli windscribe-premium-free windscribe-premium-free-2026 windscribe-premium-free-install windscribe-premium-free-latest windscribe-premium-free-pc windscribe-premium-free-setup windscribe-premium-free-windows wi",
+     "title": "PulverizeMouse/deepwoken-auto-parry: Deepwoken Auto Parry 2026 — Sharpen your Deepwoken fights with automatic parry timing that reacts to enemy attacks the moment they swing. Page updated 02 January 2027.",
+     "url": "https://github.com/PulverizeMouse/deepwoken-auto-parry",
+     "snippet": "to-parry-2026 auto-parry-script deepwoken deepwoken-2026 deepwoken-auto-parry deepwoken-auto-parry-2026 deepwoken-auto-parry-keyless deepwoken-auto-parry-script deepwoken-hack deepwoken-keyless deepwoken-parry-script deepwoken-script keyless-script luau-script",
      "meta": {
-      "stars": 67,
-      "stars_per_day": 23.0
+      "stars": 90,
+      "stars_per_day": 30.0
      }
     },
     {
      "source": "github",
-     "title": "ParakeetTrip/binance-trading-bot: Binance Trading Bot Free – Automate Spot and Futures Trades on Windows — Binance Trading Bot Free for Windows: automate spot and futures crypto trading with configurable strategies, back",
-     "url": "https://github.com/ParakeetTrip/binance-trading-bot",
-     "snippet": "algorithmic-trading backtesting-trading-strategies binance binance-api binance-trading-bot-free binance-trading-bot-free-2026 binance-trading-bot-free-install binance-trading-bot-free-latest binance-trading-bot-free-pc binance-trading-bot-free-setup binance-trading-bot-free-windows bot crypto crypto-bot crypto-trading-",
+     "title": "Consciousnessvalast/lumber-tycoon-auto-script: Lumber Tycoon 2 Auto Script 2026 — Keep your Lumber Tycoon 2 plot running with automatic tree chopping, sales, and upgrades while you step away from the game. Page updated 0",
+     "url": "https://github.com/Consciousnessvalast/lumber-tycoon-auto-script",
+     "snippet": "cript-2026 keyless-script lt2-auto-farm lt2-script luau-script lumber-tycoon-2 lumber-tycoon-2-2026 lumber-tycoon-2-auto-farm lumber-tycoon-2-auto-script lumber-tycoon-2-auto-script-2026 lumber-tycoon-2-hack lumber-tycoon-2-keyless lumber-tycoon-2-money-script lumber-tycoon-2-script",
      "meta": {
-      "stars": 67,
-      "stars_per_day": 23.0
+      "stars": 90,
+      "stars_per_day": 30.0
      }
     }
    ],
-   "fit": 0.52,
+   "fit": 0.3,
    "fit_domain": "games",
    "domains": [],
-   "earn": 6.0,
-   "learn": 8.0,
+   "earn": 8.0,
+   "learn": 7.0,
    "lane": "технологии",
    "toy": {
     "comments": 1,
@@ -782,11 +379,11 @@
     "examples": []
    },
    "toy_score": 0.2,
-   "media": null,
-   "media_gap": 0.5,
-   "llm_title": "Обновление страницы",
-   "llm_what": "сообщение о обновлении страницы веб-сайта",
-   "llm_kind": "мем, персонаж или интернет-явление",
+   "media": 7,
+   "media_gap": 0.99,
+   "llm_title": "Автоматический скрипт для сбора предметов",
+   "llm_what": "автоматизированный скрипт для автоматического обнаружения и сбора ограниченных предметов",
+   "llm_kind": "технология, метод или инструмент",
    "occupancy": {
     "modrinth": {
      "count": 0
@@ -795,48 +392,652 @@
      "count": 0
     },
     "github": {
-     "count": 818
+     "count": 819
     },
     "domain": {
      "domain": "pageupdated.com",
      "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 818 репозиториев · домен pageupdated.com свободен",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 819 репозиториев · домен pageupdated.com свободен",
    "analysis": {
-    "what": "Интернет-явление «Обновление страницы» — это фраза, используемая в названиях проектов и инструментов, особенно в GitHub, как обещание бесплатного, безусловного доступа к чему-то (например, кошельку, VPN, боту). В контексте — это мем, который превратился в шаблон для описания «бесплатных» инструментов.",
-    "why_now": "21 упоминание за неделю при ожидаемых 1.24 — рост в 9.8 раза",
-    "earn_why": "Мем несёт в себе фальшивую ценность, но может быть использован как шаблон для создания «бесплатных» продуктов, которые быстро привлекают внимание",
-    "learn_why": "Понимание, как мемы превращаются в шаблоны для фальшивых инструментов, позволяет предсказывать риски и обманы",
-    "kill_criteria": "Появление реального, проверенного инструмента без фразы «free» или «2026» — что быстрее, чем мем",
+    "what": "Автоматические скрипты, которые выполняют действия в играх (например, сбор предметов, автоматическое рубление деревьев), написанные на языке Lua и размещённые в GitHub. Они позволяют игрокам автоматизировать процессы в играх, таких как Deepwoken, Roblox, Lumber Tycoon 2.",
+    "why_now": "Увеличение упоминаний в 26.5 раз — с 1.26 до 59 за неделю",
+    "earn_why": "Скрипты могут быть использованы для автоматизации, что даёт быструю доступность и рост популярности",
+    "learn_why": "Навыки написания скриптов на Lua и понимание механик игр — востребованы в сообществах",
+    "kill_criteria": "Снижение активности на GitHub ниже 100 упоминаний в неделю или запрет на использование скриптов в играх",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
-      "channel": "продукт на основе технологии",
-      "idea": "Создать бесплатный инструмент для автоматизации торгов на Binance, используя шаблон «Обновление страницы» в названии",
-      "first_step": "Создать репозиторий на GitHub с названием вида 'binance-trading-bot-free-2026' и добавить описание о бесплатной автоматизации"
+      "channel": "игра в Roblox",
+      "idea": "Использовать скрипт для автоматического сбора ограниченных предметов",
+      "first_step": "Найти репозиторий с скриптом на GitHub, например, VisibleTarantula/roblox-limited-sniper"
+     },
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать скрипт для автоматического отслеживания и сбора редких предметов",
+      "first_step": "Создать новый репозиторий на GitHub с названием в стиле 'roblox-limited-sniper-2026' и добавить Lua-код"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где в названии используется фраза «page updated» как часть обещания бесплатного функционала",
-      "first_step": "Найти репозиторий с модом, где используется фраза, и скопировать структуру названия"
-     },
-     {
-      "channel": "экспертиза: обзор, курс, консалтинг",
-      "idea": "Написать обзор тренда «Обновление страницы» как распространённого шаблона в кибер-мемах и фальшивых инструментах",
-      "first_step": "Собрать 3–5 примеров из GitHub с названиями вида 'xxx-free-2026'"
+      "idea": "Разработать мод с автоматизацией сбора ресурсов в играх",
+      "first_step": "Написать скрипт на Lua и разместить его в репозитории на GitHub"
      }
     ],
-    "cheap_bet": "Создать репозиторий на GitHub с названием вида 'binance-trading-bot-free-2026' и добавить описание о бесплатной автоматизации",
-    "title_ru": "Обновление страницы",
+    "cheap_bet": "Найти репозиторий с скриптом на GitHub, например, VisibleTarantula/roblox-limited-sniper",
+    "title_ru": "Автоматический скрипт для сбора предметов",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:nancy mace",
-   "label": "nancy mace",
+   "term": "keyless script",
+   "label": "keyless script",
+   "now": 17,
+   "by_source": {
+    "github": 17
+   },
+   "by_kind": {
+    "research": 0,
+    "builder": 17,
+    "talk": 0
+   },
+   "expected": 0.9,
+   "growth": 3.243,
+   "acceleration": 1.307,
+   "n_kinds": 1,
+   "builder_weight": 75.29,
+   "stars_per_day": 507.8,
+   "novelty": 0.88,
+   "focus": 0.88,
+   "specificity": 0.4,
+   "weeks_seen": 2,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4.03,
+    18.19
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     17
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50",
+    "2026-W51",
+    "2026-W52",
+    "now"
+   ],
+   "parts": {
+    "growth": 0.972,
+    "acceleration": 0.917,
+    "diversity": 0.0,
+    "builders": 0.835,
+    "media_gap": 1.0,
+    "toy_test": 0.2,
+    "novelty": 0.88,
+    "focus": 0.88
+   },
+   "score": 75.2,
+   "aliases": [
+    "keyless"
+   ],
+   "examples": [
+    {
+     "source": "github",
+     "title": "tazobettas/dress-to-impress-script: Auto-farm rewards, mark Style Showdown rivals with ESP, and automate vote prompts.",
+     "url": "https://github.com/tazobettas/dress-to-impress-script",
+     "snippet": "s-to-impress automation developer-tools dress-to-impress-2027 dress-to-impress-keyless-script dress-to-impress-roblox dress-to-impress-roblox-script hackupc keyless open-source python roblox-dress-to-impress roblox-script-dress-to-impress script-dress-to-impress software-engineering system utility windows-app",
+     "meta": {
+      "stars": 285,
+      "stars_per_day": 31.3
+     }
+    },
+    {
+     "source": "github",
+     "title": "demekewassie-oss/violence-district-helper-rbx: Auto-parry swings and see generator progress through walls in Violence District Helper",
+     "url": "https://github.com/demekewassie-oss/violence-district-helper-rbx",
+     "snippet": "ct violence-district-2026 violence-district-auto-farm violence-district-autofarm violence-district-gui violence-district-hack violence-district-hack-script violence-district-helper violence-district-hud violence-district-keyless violence-district-keyless-script violence-district-loadstring violence-district-macro viole",
+     "meta": {
+      "stars": 282,
+      "stars_per_day": 31.1
+     }
+    },
+    {
+     "source": "github",
+     "title": "VisibleTarantula/roblox-limited-sniper: Roblox Limited Item Sniper 2026 — Catch Roblox limited items the moment they restock with fast monitoring, price filters, and instant buy notifications. Page updated 02 January 202",
+     "url": "https://github.com/VisibleTarantula/roblox-limited-sniper",
+     "snippet": "limited-item-sniper limited-item-sniper-2026 limited-sniper limited-sniper-2026 limited-sniper-script luau-script roblox-limited-hack roblox-limited-item-sniper roblox-limited-sniper roblox-limiteds roblox-limiteds-sniper roblox-sniper roblox-sniper-script sniper-script",
+     "meta": {
+      "stars": 90,
+      "stars_per_day": 30.1
+     }
+    }
+   ],
+   "fit": 0.18,
+   "fit_domain": "games",
+   "domains": [
+    "HTML"
+   ],
+   "earn": 8.0,
+   "learn": 7.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 0,
+    "skeptic": 0,
+    "enthusiast": 0,
+    "examples": []
+   },
+   "toy_score": 0.2,
+   "media": 0,
+   "media_gap": 1.0,
+   "llm_title": "Ключевой скрипт для Roblox",
+   "llm_what": "автоматизированный скрипт для быстрого оформления одежды в Roblox без ключа",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 163
+    },
+    "domain": {
+     "domain": "keylessscript.com",
+     "free": true
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 163 репозиториев · домен keylessscript.com свободен",
+   "analysis": {
+    "what": "Ключевой скрипт — это открытый инструмент на GitHub, позволяющий автоматизировать действия в играх Roblox, например, автоматическое сбор ресурсов, обнаружение ограниченных предметов или поддержку в боях. Такие скрипты пишутся на Lua и используются в модах для повышения эффективности игрового процесса.",
+    "why_now": "Упоминаний за неделю — 17, в 9,5 раза больше, чем ожидалось (0,9). Занятость на GitHub — 163 репозитория, звёзд в день — 507.8.",
+    "earn_why": "Можно быстро создать и продать скрипты, если есть техническая база",
+    "learn_why": "Нужно понимать Lua и архитектуру Roblox-скриптов для эффективной работы",
+    "kill_criteria": "Снижение упоминаний до 0 или запрет на использование скриптов в Roblox из-за технических или правовых ограничений",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Использовать ключевой скрипт для автоматизации сбора ресурсов в моде на Roblox",
+      "first_step": "Найти репозиторий с примером скрипта на GitHub и скопировать его в свой проект"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод для Minecraft, который использует аналогичные принципы автоматизации",
+      "first_step": "Проверить, есть ли готовые примеры на GitHub, и адаптировать логику под Minecraft"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Подготовить обзор инструментов автоматизации в Roblox для новичков",
+      "first_step": "Собрать 5 примеров скриптов из GitHub и проанализировать их функции"
+     }
+    ],
+    "cheap_bet": "Найти репозиторий с примером скрипта на GitHub и скопировать его в свой проект",
+    "title_ru": "Ключевой скрипт для Roblox",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "blood lang",
+   "label": "blood lang",
+   "now": 61,
+   "by_source": {
+    "github": 60,
+    "hn": 1
+   },
+   "by_kind": {
+    "research": 0,
+    "builder": 60,
+    "talk": 1
+   },
+   "expected": 4.87,
+   "growth": 3.378,
+   "acceleration": 1.891,
+   "n_kinds": 1,
+   "builder_weight": 197.71,
+   "stars_per_day": 1201.5,
+   "novelty": 0.88,
+   "focus": 1.0,
+   "specificity": 0.91,
+   "weeks_seen": 2,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    37.23,
+    64.2
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     37,
+     60
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "series_weeks": [
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50",
+    "2026-W51",
+    "2026-W52",
+    "now"
+   ],
+   "parts": {
+    "growth": 0.982,
+    "acceleration": 1.0,
+    "diversity": 0.0,
+    "builders": 0.991,
+    "media_gap": 0.5,
+    "toy_test": 0.2,
+    "novelty": 0.88,
+    "focus": 1.0
+   },
+   "score": 73.9,
+   "examples": [
+    {
+     "source": "github",
+     "title": "s-kris/transfuse: A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+     "url": "https://github.com/s-kris/transfuse",
+     "snippet": "lient blood-lang http-client postman-alternative",
+     "meta": {
+      "stars": 854,
+      "stars_per_day": 210.8
+     }
+    },
+    {
+     "source": "github",
+     "title": "Dafenxz0/blooddesk: Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS bro",
+     "url": "https://github.com/Dafenxz0/blooddesk",
+     "snippet": "blood-lang formal-verification remote-desktop rustdesk systems-programming websocket zero-install zstd",
+     "meta": {
+      "stars": 1221,
+      "stars_per_day": 187.5
+     }
+    },
+    {
+     "source": "github",
+     "title": "forgoneops/blood-craft-anything: BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows)",
+     "url": "https://github.com/forgoneops/blood-craft-anything",
+     "snippet": "binary-analysis blood blood-lang checksec claude-code clean-room developer-tools disassembler electron elf gguf mcp mcp-server reverse-engineering sarif security software-development sqlite wasm",
+     "meta": {
+      "stars": 266,
+      "stars_per_day": 92.1
+     }
+    },
+    {
+     "source": "hn",
+     "title": "Show HN: A design canvas you share with your coding agent, written in Blood lang",
+     "url": "https://news.ycombinator.com/item?id=51117506",
+     "snippet": "",
+     "meta": {
+      "points": 6
+     }
+    }
+   ],
+   "fit": 0.33,
+   "fit_domain": "ai",
+   "domains": [
+    "Python",
+    "C",
+    "HTML"
+   ],
+   "earn": 8.0,
+   "learn": 9.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 10,
+    "skeptic": 0,
+    "enthusiast": 0,
+    "examples": []
+   },
+   "toy_score": 0.2,
+   "media": null,
+   "media_gap": 0.5,
+   "llm_title": "Язык Blood Lang",
+   "llm_what": "язык программирования для создания клиентов и инструментов",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "roblox": {
+     "count": 0,
+     "top_players": 0,
+     "players": 0
+    },
+    "modrinth": {
+     "count": 1
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 199
+    },
+    "domain": {
+     "domain": "bloodlang.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 1 · Steam: 0 игр · GitHub: 199 репозиториев · домен bloodlang.com занят",
+   "analysis": {
+    "what": "Язык Blood Lang — это современный программный язык, разработанный для создания быстрых, безопасных и эффективных системных приложений. Он используется в проектах, связанных с разработкой ПО, анализом бинарников и созданием инструментов для автоматизации.",
+    "why_now": "Упоминаний за неделю — 61, в 10.4 раза больше, чем ожидалось (4.87)",
+    "earn_why": "Да, можно быстро создать инструмент, который решает конкретную задачу (например, анализ бинарников), и продавать как решение",
+    "learn_why": "Да, важно понимать, как работает язык, чтобы строить эффективные инструменты и анализировать код",
+    "kill_criteria": "Появление 10+ серьёзных багов в реальных проектах, использующих язык, или отсутствие поддержки в ключевых репозиториях",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Создать инструмент для анализа бинарных файлов на основе Blood Lang",
+      "first_step": "Найти 3 репозитория с примерами использования языка и проанализировать их структуру"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Подготовить обзор языка Blood Lang для разработчиков системного ПО",
+      "first_step": "Собрать 5 примеров кода из GitHub и проанализировать их функциональность"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Разработать мод для Minecraft, использующий Blood Lang для оптимизации работы системы",
+      "first_step": "Проверить, есть ли в GitHub примеры модов на Blood Lang, и найти базовые структуры"
+     }
+    ],
+    "cheap_bet": "Найти 3 репозитория с примерами использования языка и проанализировать их структуру",
+    "title_ru": "Язык Blood Lang",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "heuristic learning",
+   "label": "heuristic learning",
+   "now": 8,
+   "by_source": {
+    "arxiv": 2,
+    "github": 6
+   },
+   "by_kind": {
+    "research": 2,
+    "builder": 6,
+    "talk": 0
+   },
+   "expected": 0.48,
+   "growth": 2.604,
+   "acceleration": 0.869,
+   "n_kinds": 2,
+   "builder_weight": 20.09,
+   "stars_per_day": 94.9,
+   "novelty": 1.0,
+   "focus": 1.0,
+   "specificity": 0.13,
+   "weeks_seen": 1,
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    8.56
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ],
+    "builder": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50",
+    "2026-W51",
+    "2026-W52",
+    "now"
+   ],
+   "parts": {
+    "growth": 0.954,
+    "acceleration": 0.706,
+    "diversity": 0.5,
+    "builders": 0.312,
+    "media_gap": 0.5,
+    "toy_test": 0.2,
+    "novelty": 1.0,
+    "focus": 1.0
+   },
+   "score": 68.9,
+   "examples": [
+    {
+     "source": "github",
+     "title": "Trinkle23897/beating-neural-nets: Heuristic Learning Blog Post",
+     "url": "https://github.com/Trinkle23897/beating-neural-nets",
+     "snippet": "",
+     "meta": {
+      "stars": 517,
+      "stars_per_day": 57.0
+     }
+    },
+    {
+     "source": "github",
+     "title": "giogio444/heuristic-learning: Applications and Extensions of Heuristic Learning (arXiv:2612.48653). Compact solvers, an agent skill, and four demos in robotics and computer vision.",
+     "url": "https://github.com/giogio444/heuristic-learning",
+     "snippet": "",
+     "meta": {
+      "stars": 52,
+      "stars_per_day": 18.2
+     }
+    },
+    {
+     "source": "github",
+     "title": "koriyoshi2041/heuristic-learning-experiments: What Heuristic Learning Leaves Behind — experiments, measurements, and reproducible analyses",
+     "url": "https://github.com/koriyoshi2041/heuristic-learning-experiments",
+     "snippet": "",
+     "meta": {
+      "stars": 19,
+      "stars_per_day": 6.0
+     }
+    },
+    {
+     "source": "arxiv",
+     "title": "What Heuristic Learning Leaves Behind",
+     "url": "https://arxiv.org/abs/2612.48218v1",
+     "snippet": "",
+     "meta": {}
+    },
+    {
+     "source": "arxiv",
+     "title": "Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision",
+     "url": "https://arxiv.org/abs/2612.48653v1",
+     "snippet": "",
+     "meta": {}
+    }
+   ],
+   "fit": 1.0,
+   "fit_domain": "learning",
+   "domains": [
+    "Python",
+    "C++",
+    "cs.LG"
+   ],
+   "earn": 7.0,
+   "learn": 9.0,
+   "lane": "технологии",
+   "toy": {
+    "comments": 7,
+    "skeptic": 0,
+    "enthusiast": 0,
+    "examples": []
+   },
+   "toy_score": 0.2,
+   "media": null,
+   "media_gap": 0.5,
+   "llm_title": "Эвристическое обучение",
+   "llm_what": "метод обучения с использованием эвристик вместо глубоких нейронных сетей",
+   "llm_kind": "технология, метод или инструмент",
+   "occupancy": {
+    "modrinth": {
+     "count": 0
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 201
+    },
+    "domain": {
+     "domain": "heuristiclearning.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 201 репозиториев · домен heuristiclearning.com занят",
+   "analysis": {
+    "what": "Эвристическое обучение — метод, при котором агенты (например, ИИ-системы) учатся через опыт и пробу-ошибку, не используя сложные нейронные сети. Оно активно исследуется в области робототехники и компьютерного зрения.",
+    "why_now": "Упоминаний за неделю — 8, в 6.1 раза больше, чем ожидается (0.48)",
+    "earn_why": "Метод может быть полезен для специализированных задач, где нейросети неэффективны",
+    "learn_why": "Понимание эвристического обучения позволяет улучшать агентов в задачах с нестабильной средой",
+    "kill_criteria": "Нет роста упоминаний в течение 3 недель или отсутствие репозиториев с рабочими примерами на GitHub",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "продукт на основе технологии",
+      "idea": "Разработать ИИ-агент для робота, который обучается через пробу-ошибку без нейронных сетей",
+      "first_step": "Найти репозиторий на GitHub с примерами экспериментов и скопировать структуру кода"
+     },
+     {
+      "channel": "экспертиза: обзор, курс, консалтинг",
+      "idea": "Создать обучающий курс по эвристическому обучению для разработчиков ИИ",
+      "first_step": "Собрать 3-5 ключевых статей из arXiv и GitHub, выделить основные схемы"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод для Minecraft, где игроки могут наблюдать за эвристическим обучением агентов",
+      "first_step": "Найти примеры вроде 'heuristic learning experiments' и адаптировать их под игровой формат"
+     }
+    ],
+    "cheap_bet": "Найти репозиторий на GitHub с примерами экспериментов и скопировать структуру кода",
+    "title_ru": "Эвристическое обучение",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "trends:carteira de motorista",
+   "label": "carteira de motorista",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
@@ -848,7 +1049,7 @@
    "by_source": {
     "trends": 1
    },
-   "score": 84.6,
+   "score": 85.0,
    "spark": [
     0,
     0,
@@ -861,15 +1062,15 @@
    ],
    "parts": {
     "growth": 1.0,
-    "rank": 0.98,
+    "rank": 1.0,
     "novelty": 1.0
    },
    "examples": [
     {
      "source": "trends",
-     "title": "nancy mace",
-     "url": "https://trends.google.com/trends/explore?q=nancy%20mace",
-     "snippet": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
+     "title": "carteira de motorista",
+     "url": "https://trends.google.com/trends/explore?q=carteira%20de%20motorista",
+     "snippet": "Renovação da CNH: o que muda para quem tem doença crônica",
      "meta": {
       "value": "5000 поисковых запросов за сутки (оценка Google)"
      }
@@ -879,10 +1080,10 @@
    "fit": 0.0,
    "fit_domain": "",
    "earn": 3.0,
-   "learn": 2.0,
+   "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "Nancy Mace",
-   "llm_what": "вирусная персона, связанная с спорами о честности в расходах",
+   "llm_title": "Паспорт вождения",
+   "llm_what": "документ, подтверждающий права на вождение в Бразилии",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
     "modrinth": {
@@ -892,48 +1093,48 @@
      "count": 0
     },
     "github": {
-     "count": 1
+     "count": 47
     },
     "domain": {
-     "domain": "nancymace.com",
+     "domain": "carteirademotorista.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 1 репозиториев · домен nancymace.com занят",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 47 репозиториев · домен carteirademotorista.com занят",
    "analysis": {
-    "what": "Nancy Mace — интернет-персонаж, связанный с обсуждением этических вопросов в сфере жилищных расходов. Всплыл в поиске как фигура, связанная с обвинениями в неправомерных сборах.",
-    "why_now": "5000 поисковых запросов за сутки (оценка Google)",
-    "earn_why": "Мемы с низкой вовлечённостью и отсутствием коммерческого контекста не приносят прямого дохода",
-    "learn_why": "Понимание этических вопросов в жилищной политике может быть полезно, но не даёт прямого преимущества в мем-сфере",
-    "kill_criteria": "Снижение поисковых запросов до 100 в сутки или исчезновение из Google Trends",
+    "what": "Мем — это перенос на русский язык бразильского понятия «паспорт вождения» (carteira de motorista), который сейчас используется в интернете как ироничный или шутливый образ. В контексте — это связано с темой обновления водительских прав, особенно при наличии хронических заболеваний.",
+    "why_now": "5000 поисковых запросов в сутки (оценка Google), новое в списке",
+    "earn_why": "Мемы с низкой вовлечённостью и несвязанной с реальными процессами темой не приносят прямого дохода",
+    "learn_why": "Понимание контекста мема (медицинские и правовые аспекты) важно для точного использования в коммуникации",
+    "kill_criteria": "Снижение поисковых запросов до 100 в сутки или исчезновение темы в Google Trends",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки решают этические вопросы, связанные с жилищными расходами, в контексте персонажа Nancy Mace",
-      "first_step": "Найти 1–2 примера сценариев из новостей и переписать их в формате игрового задания"
+      "idea": "Создать мини-игру в Roblox, где игроки получают «паспорт вождения» как награду за выполнение заданий",
+      "first_step": "Найти 3 примера игр с водительскими правами в Roblox и проанализировать их механику"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где персонаж Nancy Mace появляется как иллюстрация к ситуации с жилищными расходами",
-      "first_step": "Проверить, есть ли в Minecraft уже аналогичные тематические моды, и найти 1–2 готовых шаблона"
+      "idea": "Создать мод для Minecraft, где в игре появляется объект «паспорт вождения» как часть системы проверки водительских прав",
+      "first_step": "Проверить, есть ли уже моды с подобными элементами в Minecraft, и найти 2 репозитория на GitHub"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с информацией о Nancy Mace и этических вопросах в жилищной политике",
-      "first_step": "Запустить домен nancymace.com и разместить базовую статью с цитатами из новостей"
+      "idea": "Создать простой веб-сайт с информацией о том, как обновлять паспорт вождения при хронических заболеваниях",
+      "first_step": "Запустить домен carteirademotorista.com и разместить базовую статью с ключевыми вопросами"
      }
     ],
-    "cheap_bet": "Найти 1–2 примера сценариев из новостей и переписать их в формате игрового задания",
-    "title_ru": "Nancy Mace",
+    "cheap_bet": "Найти 3 примера игр с водительскими правами в Roblox и проанализировать их механику",
+    "title_ru": "Паспорт вождения",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:ключевая ставка в россии",
-   "label": "ключевая ставка в россии",
+   "term": "trends:gaziantep futbol kulübü",
+   "label": "gaziantep futbol kulübü",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
@@ -958,15 +1159,15 @@
    ],
    "parts": {
     "growth": 1.0,
-    "rank": 0.97,
+    "rank": 0.96,
     "novelty": 1.0
    },
    "examples": [
     {
      "source": "trends",
-     "title": "ключевая ставка в россии",
-     "url": "https://trends.google.com/trends/explore?q=ключевая%20ставка%20в%20россии",
-     "snippet": "Ключевая ставка будет меняться по-новому: Центробанк пересмотрел порядок с 2027 года",
+     "title": "gaziantep futbol kulübü",
+     "url": "https://trends.google.com/trends/explore?q=gaziantep%20futbol%20kulübü",
+     "snippet": "Volkan Demirel, beş transfer istedi",
      "meta": {
       "value": "2000 поисковых запросов за сутки (оценка Google)"
      }
@@ -975,12 +1176,12 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 4.0,
-   "learn": 6.0,
+   "earn": 3.0,
+   "learn": 2.0,
    "stars_per_day": 0,
-   "llm_title": "Ключевая ставка в России",
-   "llm_what": "вирусная ставка на экономику в России",
-   "llm_kind": "рыночная возможность",
+   "llm_title": "Газиантеф футбольный клуб",
+   "llm_what": "футбольный клуб из Газиантепа, вирусный тренд вокруг его трансферов",
+   "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
     "modrinth": {
      "count": 0
@@ -989,44 +1190,48 @@
      "count": 0
     },
     "github": {
-     "count": 1
+     "count": 0
+    },
+    "domain": {
+     "domain": "gaziantepfutbolkulb.com",
+     "free": true
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 1 репозиториев",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен gaziantepfutbolkulb.com свободен",
    "analysis": {
-    "what": "Ключевая ставка в России — это процентная ставка, которую устанавливает Центробанк, влияющая на кредиты, вклады и инфляцию. Сейчас в поиске она набирает популярность, особенно в контексте пересмотра с 2027 года.",
+    "what": "Мем о футбольном клубе Газиантеф, связанный с игроком Волканом Демирелем, который в меме заявляет, что хочет сделать пять трансферов. Всплывает в поиске как новое явление.",
     "why_now": "2000 поисковых запросов в сутки (оценка Google)",
-    "earn_why": "Можно использовать для анализа финансовых трендов, но нет прямого дохода без продаж или услуг",
-    "learn_why": "Понимание ключевой ставки важно для инвестиций и экономики, но не требует глубоких знаний",
-    "kill_criteria": "Падение поисковых запросов до 100 в сутки или отсутствие обсуждения в СМИ и соцсетях",
+    "earn_why": "Мемы с низкой вовлечённостью редко приносят прямой доход",
+    "learn_why": "Сложно получить ценность без понимания контекста футбольного мема",
+    "kill_criteria": "Упадет поисковая активность ниже 100 запросов в сутки",
     "stage": "зарождение",
-    "window": "месяцы",
+    "window": "недели",
     "applications": [
      {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой интерактивный инструмент, который показывает, как изменение ключевой ставки влияет на цены и кредиты",
-      "first_step": "Найти официальные данные Центробанка по ключевой ставке и сформулировать простую модель влияния"
+      "channel": "игра в Roblox",
+      "idea": "Создать мини-игру, где игроки выбирают, сколько трансферов сделает Волкан Демирел",
+      "first_step": "Найти 3 примера мемов с Волканом Демирелем в интернете"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод для Minecraft с персонажем Волкана Демиреля, который говорит про трансферы",
+      "first_step": "Создать базовую модель персонажа в Minecraft"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать сравнительную таблицу ключевой ставки в России и других странах",
-      "first_step": "Собрать данные по ключевой ставке в США, ЕС, Китае и построить график"
-     },
-     {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать объяснительный контент для новичков — статью или видео о том, что такое ключевая ставка и зачем она нужна",
-      "first_step": "Найти 3 распространённых вопроса новичков и ответить на них в простом языке"
+      "idea": "Создать простой сайт с текстом мема и статистикой поисковых запросов",
+      "first_step": "Зарегистрировать домен gaziantepfutbolkulb.com"
      }
     ],
-    "cheap_bet": "Найти официальные данные Центробанка по ключевой ставке и сформулировать простую модель влияния",
-    "title_ru": "Ключевая ставка в России",
+    "cheap_bet": "Найти 3 примера мемов с Волканом Демирелем в интернете",
+    "title_ru": "Газиантеф футбольный клуб",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "trends:imposto split payment",
-   "label": "imposto split payment",
+   "term": "trends:bim aktüel",
+   "label": "bim aktüel",
    "lane": "культура и мемы",
    "kind": "объект",
    "now": 1,
@@ -1057,9 +1262,9 @@
    "examples": [
     {
      "source": "trends",
-     "title": "imposto split payment",
-     "url": "https://trends.google.com/trends/explore?q=imposto%20split%20payment",
-     "snippet": "Comunicado Conjunto RFB/CGIBS — Receita Federal",
+     "title": "bim aktüel",
+     "url": "https://trends.google.com/trends/explore?q=bim%20aktüel",
+     "snippet": "BİM 3 OCAK PAZAR AKTÜEL KATALOĞU | BİM 5-8 Ocak aktüel kataloglarında hangi ürünler satışa çıkacak?Şemsiye-Termal Tayt-Kaşkorse Pantalon-Valiz Çeşitleri-Bambu Banyo Paspası...",
      "meta": {
       "value": "2000 поисковых запросов за сутки (оценка Google)"
      }
@@ -1068,18 +1273,13 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 6.0,
-   "learn": 8.0,
+   "earn": 4.0,
+   "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "Импосто: раздел платежа",
-   "llm_what": "мем о разделе платежа в контексте налоговой системы",
+   "llm_title": "BİM Актüел",
+   "llm_what": "ежемесячный календарный каталог товаров от BİM",
    "llm_kind": "мем, персонаж или интернет-явление",
    "occupancy": {
-    "roblox": {
-     "count": 0,
-     "top_players": 0,
-     "players": 0
-    },
     "modrinth": {
      "count": 0
     },
@@ -1087,139 +1287,254 @@
      "count": 0
     },
     "github": {
-     "count": 0
+     "count": 5
     },
     "domain": {
-     "domain": "impostosplitpayment.com",
+     "domain": "bimaktel.com",
      "free": true
     }
    },
-   "occupancy_text": "Roblox: 0 игр · моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен impostosplitpayment.com свободен",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 5 репозиториев · домен bimaktel.com свободен",
    "analysis": {
-    "what": "Импосто: раздел платежа — интернет-мем, появившийся в связи с новостью о налоговой реформе в Бразилии. В меме персонаж «Импосто» изображается как человек, который делит платеж на две части, чтобы избежать налога.",
+    "what": "BİM Актüел — интернет-мем, связанный с кatalogами товаров BİM (бренд в сфере бытовой и текстильной продукции), где появляется вирусный контент о новых товарах, например, шезлонги, термальные тайты, бамбуковые банные паспарту. В тренде — упоминание в поиске и в контексте новостей о запуске календаря товаров.",
     "why_now": "2000 поисковых запросов в сутки (оценка Google)",
-    "earn_why": "Мем может быть использован в коммерческих целях, например, в рекламе или мерче",
-    "learn_why": "Понимание мемов и их связи с реальными событиями важно для анализа социальных трендов",
-    "kill_criteria": "Уменьшение поисковых запросов до 100 в сутки или исчезновение ссылок на новость о налоге",
+    "earn_why": "Мем не связан с прямым продажным потоком, но может быть использован в контенте для вовлечения аудитории",
+    "learn_why": "Для понимания контекста BİM и его маркетинга важно знать, как формируются календари товаров",
+    "kill_criteria": "Снижение поисковых запросов до 100 в сутки или исчезновение упоминаний в Google Trends",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать игру, где игроки выбирают, как разделить платеж между двумя «партнёрами»",
-      "first_step": "Найти 3 примера сценариев из мемов и оформить их как сюжеты для игры"
+      "idea": "Создать мини-игру, где игроки выбирают товары из BİM Актüел и «предсказывают» их продажу», ",
+      "first_step": "Найти 3 товара из актуальных календарей BİM и создать сценарий для игры"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где игроки могут «разделить платеж» с помощью визуального интерфейса",
-      "first_step": "Найти 2 визуальных образа из мемов и превратить их в 3D-модель"
+      "idea": "Создать мод для Minecraft, где в мире появляются товары BİM Актüел (например, шезлонг, термальный тайт)",
+      "first_step": "Создать 3D-модель шезлонга или термального тайта в Minecraft"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать простой веб-сайт с интерактивным калькулятором, где пользователи вводят сумму и видят, как она делится на две части",
-      "first_step": "Создать HTML-страницу с калькулятором и вставить примеры из мемов в дизайн"
+      "idea": "Создать простой веб-сайт с календарем товаров BİM Актüел, где пользователи могут просматривать и фиксировать новые товары",
+      "first_step": "Проверить, есть ли домен bimaktel.com — он свободен, создать базу данных из 5 последних календарей"
      }
     ],
-    "cheap_bet": "Найти 3 примера сценариев из мемов и оформить их как сюжеты для игры",
-    "title_ru": "Импосто: раздел платежа",
+    "cheap_bet": "Найти 3 товара из актуальных календарей BİM и создать сценарий для игры",
+    "title_ru": "BİM Актüел",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "тема:melania trump",
-   "label": "melania trump",
+   "term": "тема:avenger",
+   "label": "avengers",
    "lane": "культура и мемы",
    "kind": "тема",
-   "now": 2,
+   "now": 4,
    "expected": 0.0,
    "growth": 0.0,
    "novelty": 0.7,
    "hops": 2,
-   "metric_label": "2 объектов на 2 платформах: Know Your Meme, Google Trends",
+   "metric_label": "4 объектов на 2 платформах: Google Trends, Википедия",
    "by_source": {
-    "trends": 1,
-    "kym": 1
+    "wikipedia": 3,
+    "trends": 1
    },
-   "score": 69,
+   "score": 71,
    "parts": {
     "hops": 0.33,
-    "items": 0.33
+    "items": 0.67
    },
    "examples": [
     {
-     "source": "trends",
-     "title": "melania trump",
-     "url": "https://trends.google.com/trends/explore?q=melania%20trump",
-     "snippet": "Melania Trump shares retraction notice of story quoting tennis legend",
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "snippet": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron",
      "meta": {
-      "value": "100 поисковых запросов за сутки (оценка Google)"
+      "value": "2,8 млн просмотров Википедии за неделю"
      }
     },
     {
-     "source": "kym",
-     "title": "I Will Read The Book Now / Melania Trump Reading Santa Mouse",
-     "url": "https://knowyourmeme.com/memes/i-will-read-the-book-now-melania-trump-reading-santa-mouse",
-     "snippet": "I Will Read the Book Now or Melania Trump Reading Santa Mouse, also known as the Melania Trump Santa Mouse Meme or Santa Maus, refers to a viral audio clip, catchphrase and series of memes parodying First Lady Melania Trump reading the children's Christmas book Santa Mouse. The meme revolves around Melania Trump's dist",
+     "source": "wikipedia",
+     "title": "Avengers: Secret Wars",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "snippet": "Avengers: Secret Wars is an upcoming American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be the direct sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Mich",
      "meta": {
-      "value": "16 новая запись в базе мемов"
+      "value": "465 тыс. просмотров Википедии за неделю"
+     }
+    },
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Endgame",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+     "snippet": "",
+     "meta": {
+      "value": "165 тыс. просмотров Википедии за неделю"
+     }
+    },
+    {
+     "source": "trends",
+     "title": "avengers doomsday ott release date",
+     "url": "https://trends.google.com/trends/explore?q=avengers%20doomsday%20ott%20release%20date",
+     "snippet": "'Avengers: Doomsday' OTT release update; Robert Downey Jr. starrer eyes March or April 2027 streaming; re",
+     "meta": {
+      "value": "1000 поисковых запросов за сутки (оценка Google)"
      }
     }
    ],
    "aliases": [
-    "melania"
+    "doomsday"
    ],
-   "fit": 0.5,
-   "fit_domain": "learning",
-   "earn": 6.0,
+   "fit": 0.25,
+   "fit_domain": "games",
+   "earn": 7.0,
    "learn": 8.0,
    "stars_per_day": 0,
-   "llm_title": "Мем Мелании Трамп",
-   "llm_what": "мем о Мелании Трамп, читающей мышь-снеговика",
+   "llm_title": "Мем «Avengers»",
+   "llm_what": "сериал-мем о супергероях, вирусный в культуре и на платформах",
    "llm_kind": "мем, персонаж или интернет-явление",
+   "occupancy": {
+    "modrinth": {
+     "count": 4
+    },
+    "steam": {
+     "count": 10
+    },
+    "github": {
+     "count": 13680
+    },
+    "domain": {
+     "domain": "avengers.com",
+     "free": false
+    }
+   },
+   "occupancy_text": "моды Minecraft: 4 · Steam: 10 игр · GitHub: 13680 репозиториев · домен avengers.com занят",
+   "analysis": {
+    "what": "Мем «Avengers» — это интернет-явление, связанное с новыми фильмами Marvel, в частности с фильмами «Avengers: Doomsday» и «Avengers: Secret Wars», которые активно обсуждаются в Википедии и в поисковых запросах.",
+    "why_now": "В Википедии за неделю 2,8 млн просмотров для статьи о «Doomsday», 465 тыс. — для «Secret Wars», а в Google Trends за сутки 1000 запросов о релизе «Doomsday» в 2027 году.",
+    "earn_why": "Мем связан с активным интересом к новым фильмам, что может привлечь внимание к модам и играм",
+    "learn_why": "Понимание сюжетов и культурного контекста «Avengers» важно для создания качественного контента",
+    "kill_criteria": "Падение поисковых запросов на «avengers doomsday» до 100 запросов в день и исчезновение статей в Википедии",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать мод в Minecraft, где включены персонажи и сцены из фильмов «Avengers: Doomsday» и «Secret Wars»",
+      "first_step": "Найти и скопировать ассеты из открытых источников (например, на GitHub или в Википедии) и начать разработку в Minecraft"
+     },
+     {
+      "channel": "игра в Roblox",
+      "idea": "Создать игру в Roblox, где игроки участвуют в сценариях из фильмов «Avengers»",
+      "first_step": "Проверить, есть ли готовые шаблоны или сценарии в Roblox-сообществе, и создать простую сцену с персонажами и сюжетом"
+     },
+     {
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать веб-сайт с информацией о фильмах «Avengers» и их сценариях",
+      "first_step": "Запустить домен avengers.com (домен занят), создать базу данных из Википедии и добавить ссылки на фильмы"
+     }
+    ],
+    "cheap_bet": "Найти и скопировать ассеты из открытых источников (например, на GitHub или в Википедии) и начать разработку в Minecraft",
+    "title_ru": "Мем «Avengers»",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "steam:5402540",
+   "label": "UNFIT",
+   "lane": "игры",
+   "kind": "объект",
+   "now": 1,
+   "value": 100,
+   "expected": 0.5,
+   "growth": 6.07,
+   "novelty": 1.0,
+   "metric_label": "100 место в популярных новинках · новое в списке",
+   "by_source": {
+    "steam": 1
+   },
+   "score": 85.0,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    100
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 1.0,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "steam",
+     "title": "UNFIT",
+     "url": "https://store.steampowered.com/app/5402540",
+     "snippet": "",
+     "meta": {
+      "value": "100 место в популярных новинках"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.0,
+   "fit_domain": "",
+   "earn": 7.0,
+   "learn": 6.0,
+   "stars_per_day": 0,
+   "llm_title": "Игра UNFIT",
+   "llm_what": "новая игра-психологическая головоломка с элементами стресса",
+   "llm_kind": "игра, мод или игровой жанр",
    "occupancy": {
     "modrinth": {
      "count": 0
     },
     "steam": {
-     "count": 0
+     "count": 3
     },
     "github": {
-     "count": 10
+     "count": 217
     },
     "domain": {
-     "domain": "melaniatrump.com",
+     "domain": "unfit.com",
      "free": false
     }
    },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 10 репозиториев · домен melaniatrump.com занят",
+   "occupancy_text": "моды Minecraft: 0 · Steam: 3 игр · GitHub: 217 репозиториев · домен unfit.com занят",
    "analysis": {
-    "what": "Мем о Мелании Трамп, в котором она пародируется как читательница детского мультфильма «Санта-Маус», включая аудио-фразу «I will read the book now». В тренде — вирусный клип и его вариации в интернете.",
-    "why_now": "16 новых записей в Know Your Meme, 100 поисковых запросов в Google в сутки (оценка)",
-    "earn_why": "Мемы могут быть быстро адаптированы в мем-продукты, но требуют контент-поддержки",
-    "learn_why": "Понимание структуры мемов и их эволюции позволяет быстро включаться в тренд",
-    "kill_criteria": "Падение поисковых запросов до 10 в сутки и исчезновение в Know Your Meme",
+    "what": "Игра UNFIT — новая игра, появившаяся в топе Steam на 100-м месте в списке популярных новинок. Игра активно обсуждается в Steam, а также есть активность на GitHub и занят домен unfit.com.",
+    "why_now": "Появилась на 100-м месте в популярных новинках Steam — это показатель роста визуальной заметности.",
+    "earn_why": "Можно быстро создать копию или мод, если есть визуальная и механическая подсказка",
+    "learn_why": "Нужно понимать механику и структуру игры, чтобы быстро адаптировать её",
+    "kill_criteria": "Упадёт с 100-го места в новинках Steam или исчезнет с платформы без замены",
     "stage": "разгон",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать мини-игру, где игроки ведут диалог с персонажем Мелании Трамп, читающим «Санта-Маус»",
-      "first_step": "Найти 1–2 готовых шаблона диалога в мемах и адаптировать их в формате сценария"
+      "idea": "Создать аналогичную игру в Roblox, используя механику UNFIT",
+      "first_step": "Проверить, есть ли в Roblox аналогичные механики или тематика"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, где Мелания Трамп — персонаж, читающий книгу «Санта-Маус»",
-      "first_step": "Найти 1–2 готовых текстов и анимаций, адаптировать под Minecraft-мод"
+      "idea": "Создать мод для Minecraft, вдохновлённый механикой UNFIT",
+      "first_step": "Изучить правила и механики игры UNFIT, чтобы понять, как их адаптировать"
      },
      {
-      "channel": "мерч или цифровые товары",
-      "idea": "Выпустить цифровой товар — NFT-картинку с мемом «Melania reading Santa Mouse»",
-      "first_step": "Создать 3 варианта дизайна на основе вирусного клипа"
+      "channel": "сайт или веб-инструмент",
+      "idea": "Создать веб-сайт с геймификацией, похожей на UNFIT",
+      "first_step": "Создать MVP-версию сайта с базовыми механиками"
      }
     ],
-    "cheap_bet": "Найти 1–2 готовых шаблона диалога в мемах и адаптировать их в формате сценария",
-    "title_ru": "Мем Мелании Трамп",
+    "cheap_bet": "Проверить, есть ли в Roblox аналогичные механики или тематика",
+    "title_ru": "Игра UNFIT",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1269,7 +1584,7 @@
    "fit": 0.9,
    "fit_domain": "games",
    "earn": 4.0,
-   "learn": 6.0,
+   "learn": 3.0,
    "stars_per_day": 0,
    "llm_title": "Candied Hearts (демо)",
    "llm_what": "демо-версия визуального нарратива о переходе в мир кондитерской гейм-среды",
@@ -1291,32 +1606,129 @@
    },
    "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 1 репозиториев · домен candiedhearts.com свободен",
    "analysis": {
-    "what": "Игра-демо в жанре визуального навигационного нарратива, где игрок попадает в кондитерскую вселенную с элементами гейм-покера. В основе — мем-концепция о «сахарных сердцах».",
-    "why_now": "Появилось на 36 месте в списке новых и популярных на itch.io — это первый вхождение в список.",
-    "earn_why": "Мем-игра может привлекать массовую аудиторию, но без прямой коммерческой модели — рентабельность низкая",
-    "learn_why": "Понимание структуры визуальных мемов и их поведения в игровых платформах — полезно для создания контента",
-    "kill_criteria": "Отсутствие 5 новых пользователей в течение 7 дней или отсутствие комментариев в течение 3 дней",
+    "what": "Игра-демо в жанре визуального навигационного нарратива, где игрок попадает в кондитерскую вселенную с элементами гейм-покера и сюжета из мира isekai.",
+    "why_now": "Появилось на 36-м месте в списке «новых и популярных» на itch.io — новое в списке.",
+    "earn_why": "Минимальная прямая коммерческая ценность — только в виде мода или ассета",
+    "learn_why": "Сложно получить глубокое понимание без прямого вовлечения в сюжет и механику",
+    "kill_criteria": "Упадет с 36-го места в списке «новых и популярных» на itch.io без добавления новых пользователей или контента",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать аналогичную игру в Roblox с механикой гейм-покера и визуальным стилем",
-      "first_step": "Найти 3 примера визуальных стилей в Roblox-играх и скопировать их в сценарии"
+      "idea": "Создать аналогичную игру в Roblox с элементами isekai и гейм-покера",
+      "first_step": "Найти 3 примера схожих сюжетов в Roblox и проанализировать их механику"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Создать мод для Minecraft, в котором визуальные элементы напоминают кондитерские сердца",
-      "first_step": "Создать 10 изображений кондитерских сердец в стиле Minecraft"
+      "idea": "Создать мод для Minecraft, в котором кубики и предметы будут иметь кондитерскую тематику",
+      "first_step": "Создать базовый ассет — кубик с карамелью и текстурой, подключить к системе предметов"
      },
      {
       "channel": "сайт или веб-инструмент",
-      "idea": "Создать веб-сайт с интерактивной историей о переходе в кондитерскую вселенную",
-      "first_step": "Зарегистрировать домен candiedhearts.com и создать простую страницу с текстом и кнопками"
+      "idea": "Создать веб-сайт с интерактивным сюжетом, где пользователи выбирают путь в кондитерскую вселенную",
+      "first_step": "Создать HTML-страницу с визуальным сюжетом и кнопками выбора"
      }
     ],
-    "cheap_bet": "Найти 3 примера визуальных стилей в Roblox-играх и скопировать их в сценарии",
+    "cheap_bet": "Найти 3 примера схожих сюжетов в Roblox и проанализировать их механику",
     "title_ru": "Candied Hearts (демо)",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "modrinth:lavoazea",
+   "label": "Better Cloaks",
+   "lane": "игры",
+   "kind": "объект",
+   "now": 1,
+   "value": 66805,
+   "expected": 746.0,
+   "growth": 4.93,
+   "novelty": 1.0,
+   "metric_label": "67 тыс. скачиваний мода · новое в списке",
+   "by_source": {
+    "modrinth": 1
+   },
+   "score": 84.5,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    66805
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.98,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "modrinth",
+     "title": "Better Cloaks",
+     "url": "https://modrinth.com/mod/better-cloaks",
+     "snippet": "Capes that bend and swing like cloth, elytra that move as you fly, and an in-game editor for painting your own of both. Also loads capes from OptiFine, MinecraftCapes, Cosmetica and LabyMod.",
+     "meta": {
+      "value": "67 тыс. скачиваний мода"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.9,
+   "fit_domain": "games",
+   "earn": 4.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "Лучшие костюмы для Minecraft",
+   "llm_what": "мод для Minecraft с динамическими костюмами и редактором",
+   "llm_kind": "игра, мод или игровой жанр",
+   "occupancy": {
+    "modrinth": {
+     "count": 1
+    },
+    "steam": {
+     "count": 0
+    },
+    "github": {
+     "count": 1
+    },
+    "domain": {
+     "domain": "bettercloaks.com",
+     "free": true
+    }
+   },
+   "occupancy_text": "моды Minecraft: 1 · Steam: 0 игр · GitHub: 1 репозиториев · домен bettercloaks.com свободен",
+   "analysis": {
+    "what": "Мод для Minecraft, который добавляет реалистичные костюмы и одежду, которые двигаются в игре, а также позволяет редактировать их в интерфейсе. Включает поддержку костюмов из других модов.",
+    "why_now": "67 тыс. скачиваний — новое в списке, что указывает на резкий рост интереса.",
+    "earn_why": "Моды в Minecraft — активный рынок, но большинство модов не приносят прямого дохода без продажи через платформы или мерч.",
+    "learn_why": "Для разработки модов в Minecraft нужны технические навыки (Java/Forge), но не требуется глубокая экспертиза.",
+    "kill_criteria": "Снижение скачиваний ниже 10 тыс. или отсутствие обновлений в течение 30 дней",
+    "stage": "разгон",
+    "window": "недели",
+    "applications": [
+     {
+      "channel": "игра в Roblox",
+      "idea": "Не подходит — мод для Minecraft, не работает в Roblox.",
+      "first_step": "Не применимо"
+     },
+     {
+      "channel": "игра в Roblox",
+      "idea": "Не применимо",
+      "first_step": "Не применимо"
+     },
+     {
+      "channel": "мод или ассет",
+      "idea": "Создать аналогичный мод для Minecraft с поддержкой движущихся костюмов и редактирования",
+      "first_step": "Создать базовый мод на Modrinth с минимальным функционалом (движение костюмов)"
+     }
+    ],
+    "cheap_bet": "Не применимо",
+    "title_ru": "Лучшие костюмы для Minecraft",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1365,8 +1777,8 @@
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 6.0,
-   "learn": 3.0,
+   "earn": 4.0,
+   "learn": 5.0,
    "stars_per_day": 0,
    "llm_title": "Killer Chat! Демо",
    "llm_what": "игра-демо о написании рассказов в ужасающей сети",
@@ -1384,241 +1796,51 @@
    },
    "occupancy_text": "моды Minecraft: 0 · Steam: 5 игр · GitHub: 1 репозиториев",
    "analysis": {
-    "what": "Игра-мод для Minecraft, где игроку приходится играть роль писателя, которого ошибочно привели на сервер с убийцами. В демонстрационной версии — сюжетный мем-мод с элементами хоррора.",
-    "why_now": "Появилось на itch.io — 35-е место в списке «новых и популярных»",
-    "earn_why": "Моды в Minecraft — популярны, но рост зависит от вовлечённости сообщества",
-    "learn_why": "Сюжеты мем-модов быстро распространяются, но не требуют глубоких знаний",
-    "kill_criteria": "Появление более 1000 пользователей в Steam или отсутствие обновлений в течение 30 дней",
+    "what": "Игра-мод для Minecraft, где игроку приходится играть роль писателя, ошибочно попавшего в сервер с убийцами. В демонстрационной версии — атмосфера напряжения и ужаса.",
+    "why_now": "Появилось на 35-м месте в списке «новых и популярных» на itch.io — новое в списке, значит, впервые в этом списке.",
+    "earn_why": "Можно быстро создать и запустить игру, но без постоянного контента и пользовательской базы — не будет дохода",
+    "learn_why": "Сложно быстро понять механику и сюжет, но понимание атмосферы ужаса и поведения игроков важно",
+    "kill_criteria": "Падение позиции до 100-го места в списке «новых и популярных» на itch.io или отсутствие новых загрузок в течение 3 дней",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "игра в Roblox",
-      "idea": "Создать аналогичный мем-мод в Roblox с сюжетом о писателе на убийцком сервере",
-      "first_step": "Найти примеры мем-модов в Roblox и проанализировать сюжеты"
+      "idea": "Создать аналогичную игру в Roblox с аналогичной атмосферой ужаса и сюжетом о случайном попадании в убийственный сервер",
+      "first_step": "Найти 3 примера схожих сюжетов в Roblox и проанализировать их структуру"
      },
      {
       "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft с аналогичным сюжетом и выложить на itch.io",
-      "first_step": "Создать концепт-документацию и прототип сценария"
+      "idea": "Создать мод для Minecraft, в котором игроки попадают в сервер с убийцами, как в Killer Chat",
+      "first_step": "Создать базовый скрипт и прототип сценария для теста в Minecraft"
      },
      {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать веб-сайт с коллекцией мем-модов и сюжетами для Minecraft",
-      "first_step": "Собрать 5 примеров мем-модов и оформить их в виде карточек"
+      "channel": "игра в Roblox",
+      "idea": "Разработать мини-игру с элементами ужаса и случайного сюжета, где игроки выбирают, как реагировать на угрозы",
+      "first_step": "Создать простой сценарий с 3-5 вариантами действий и протестировать на 5 пользователях"
      }
     ],
-    "cheap_bet": "Найти примеры мем-модов в Roblox и проанализировать сюжеты",
+    "cheap_bet": "Найти 3 примера схожих сюжетов в Roblox и проанализировать их структуру",
     "title_ru": "Killer Chat! Демо",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "itch:https://amaty.itch.io/a-mirrors-curse-sfw",
-   "label": "A Mirror's Curse SFW",
-   "lane": "игры",
-   "kind": "объект",
-   "now": 1,
-   "value": 34,
-   "expected": 0.5,
-   "growth": 4.54,
-   "novelty": 1.0,
-   "metric_label": "34 место в «новых и популярных» · новое в списке",
-   "by_source": {
-    "itch": 1
-   },
-   "score": 83.5,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    34
-   ],
-   "parts": {
-    "growth": 1.0,
-    "rank": 0.94,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "itch",
-     "title": "A Mirror's Curse SFW",
-     "url": "https://amaty.itch.io/a-mirrors-curse-sfw",
-     "snippet": "A SFW Transgender Transformation Game",
-     "meta": {
-      "value": "34 место в «новых и популярных»"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.9,
-   "fit_domain": "games",
-   "earn": 6.0,
-   "learn": 8.0,
-   "stars_per_day": 0,
-   "llm_title": "Зеркало проклятия (SFW)",
-   "llm_what": "игра о трансгендерной трансформации без насилия",
-   "llm_kind": "игра, мод или игровой жанр",
-   "occupancy": {
-    "modrinth": {
-     "count": 0
-    },
-    "steam": {
-     "count": 0
-    },
-    "github": {
-     "count": 0
-    },
-    "domain": {
-     "domain": "amirrorscursesfw.com",
-     "free": true
-    }
-   },
-   "occupancy_text": "моды Minecraft: 0 · Steam: 0 игр · GitHub: 0 репозиториев · домен amirrorscursesfw.com свободен",
-   "analysis": {
-    "what": "Игра в стиле мода для Minecraft, где игроки проходят трансгендерное превращение в безопасной (SFW) среде. Название — «Зеркало проклятия (SFW)».",
-    "why_now": "Появилось на itch.io на 34 месте в списке «новых и популярных» — это свидетельство роста интереса к теме в новом формате.",
-    "earn_why": "Тема SFW и трансгендерного контента может быть востребована, но требует тонкого подхода к аудитории.",
-    "learn_why": "Требуется понимание темы трансгендерного опыта и игрового дизайна, что важно для устойчивого развития.",
-    "kill_criteria": "Отсутствие активных комментариев или загрузок в течение 2 недель после публикации.",
-    "stage": "зарождение",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "игра в Roblox",
-      "idea": "Создать аналогичную игру в Roblox с темой трансгендерного превращения",
-      "first_step": "Проверить, есть ли в Roblox аналоги по теме и найти позицию в поиске"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Разработать мод для Minecraft, включающий сценарий трансгендерного превращения",
-      "first_step": "Создать концепт-дизайн и прототип сценария на платформе itch.io"
-     },
-     {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать веб-сайт с описанием игры и ресурсами для игроков",
-      "first_step": "Зарегистрировать домен amirrorscursesfw.com и разместить базовую страницу"
-     }
-    ],
-    "cheap_bet": "Проверить, есть ли в Roblox аналоги по теме и найти позицию в поиске",
-    "title_ru": "Зеркало проклятия (SFW)",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "modrinth:jkeposqn",
-   "label": "Natural Health Regeneration",
-   "lane": "игры",
-   "kind": "объект",
-   "now": 1,
-   "value": 13711,
-   "expected": 650.0,
-   "growth": 2.94,
-   "novelty": 1.0,
-   "metric_label": "14 тыс. скачиваний мода · новое в списке",
-   "by_source": {
-    "modrinth": 1
-   },
-   "score": 83.1,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    13711
-   ],
-   "parts": {
-    "growth": 0.98,
-    "rank": 0.95,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "modrinth",
-     "title": "Natural Health Regeneration",
-     "url": "https://modrinth.com/mod/natural-regen",
-     "snippet": "Balanced passive Health Regeneration without Food! Recovers player health at a configurable rate regardless of hunger.",
-     "meta": {
-      "value": "14 тыс. скачиваний мода"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.9,
-   "fit_domain": "games",
-   "earn": 7.0,
-   "learn": 8.0,
-   "stars_per_day": 0,
-   "llm_title": "Мод Natural Health Regeneration",
-   "llm_what": "мод для игры, восстанавливает здоровье без голода",
-   "llm_kind": "игра, мод или игровой жанр",
-   "occupancy": {
-    "modrinth": {
-     "count": 8
-    },
-    "steam": {
-     "count": 0
-    },
-    "github": {
-     "count": 2
-    }
-   },
-   "occupancy_text": "моды Minecraft: 8 · Steam: 0 игр · GitHub: 2 репозиториев",
-   "analysis": {
-    "what": "Мод для Minecraft, который даёт игрокам пассивное восстановление здоровья без необходимости есть. Восстановление происходит на настраиваемой скорости и не зависит от уровня голода.",
-    "why_now": "14 тыс. скачиваний — новое в списке, что указывает на рост интереса.",
-    "earn_why": "Моды с простым функционалом могут быть быстро распространены и приносят доход через продажу в ручную или на платформах.",
-    "learn_why": "Понимание механик модификации Minecraft позволяет быстро адаптироваться к новым модам и их востребованию.",
-    "kill_criteria": "Снижение скачиваний до 1000 в течение 3 недель",
-    "stage": "разгон",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "игра в Roblox",
-      "idea": "Создать аналогичный мод для Minecraft в других платформах",
-      "first_step": "Проверить, есть ли аналоги в других версиях Minecraft"
-     },
-     {
-      "channel": "мод или ассет",
-      "idea": "Разработать и опубликовать мод для других игровых движков",
-      "first_step": "Создать минимальный функционал и протестировать в Minecraft 1.19+"
-     },
-     {
-      "channel": "сайт или веб-инструмент",
-      "idea": "Создать сайт с описанием и настройками мода",
-      "first_step": "Запустить простую страницу с инструкцией по установке"
-     }
-    ],
-    "cheap_bet": "Проверить, есть ли аналоги в других версиях Minecraft",
-    "title_ru": "Мод Natural Health Regeneration",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "polymarket:561276",
-   "label": "Will Tom Cotton win the 2028 US Presidential Election?",
+   "term": "polymarket:8114514",
+   "label": "Iran leadership change by January 31, 2027?",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
-   "value": 282644.17,
-   "expected": 18092.9,
-   "growth": 2.55,
+   "value": 2327290.529942,
+   "expected": 27070.1,
+   "growth": 4.87,
    "novelty": 1.0,
-   "metric_label": "283 тыс. долларов оборота за сутки · новое в списке",
+   "metric_label": "2,3 млн долларов оборота за сутки · новое в списке",
    "by_source": {
     "polymarket": 1
    },
-   "score": 78.4,
+   "score": 85.0,
    "spark": [
     0,
     0,
@@ -1627,21 +1849,102 @@
     0,
     0,
     0,
-    282644.17
+    2327290.529942
    ],
    "parts": {
-    "growth": 0.85,
-    "rank": 0.94,
+    "growth": 1.0,
+    "rank": 1.0,
     "novelty": 1.0
    },
    "examples": [
     {
      "source": "polymarket",
-     "title": "Will Tom Cotton win the 2028 US Presidential Election?",
-     "url": "https://polymarket.com/market/will-tom-cotton-win-the-2028-us-presidential-election",
-     "snippet": "The 2028 US Presidential Election is scheduled to take place on November 7, 2028.\n\nThis market will resolve to the person who wins the 2028 US Presidential Election.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources cal",
+     "title": "Iran leadership change by January 31, 2027?",
+     "url": "https://polymarket.com/market/iran-leadership-change-by-january-31-2027",
+     "snippet": "This market will resolve to \"Yes\" if the Supreme Leader of Iran, Mojtaba Khamenei, ceases to be the de facto leader of Iran at any point between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nMojtaba Khamenei will be considered to no longer be the de ",
      "meta": {
-      "value": "283 тыс. долларов оборота за сутки"
+      "value": "2,3 млн долларов оборота за сутки"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.9,
+   "fit_domain": "trading",
+   "earn": 7.0,
+   "learn": 5.0,
+   "stars_per_day": 0,
+   "llm_title": "Ставки на смену руководства Ирана",
+   "llm_what": "ставка на изменение руководства Ирана к 31 января 2027 года",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Служба ставок на то, что в Иране произойдёт смена руководства до 31 января 2027 года. Пользователи ставят деньги на то, останется ли Махаменей действующим главой страны.",
+    "why_now": "Новое в списке — 2,3 млн долларов оборота за сутки",
+    "earn_why": "Можно быстро получить доход, если ставка растёт и достигает пика",
+    "learn_why": "Понимание механизмов рынков ставок помогает прогнозировать риски и реакции",
+    "kill_criteria": "Оборот падает ниже 100 тысяч долларов в сутки и не меняется в течение 14 дней",
+    "stage": "зарождение",
+    "window": "месяцы",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "Создать ставку на смену руководства Ирана до 31 января 2027 года",
+      "first_step": "Открыть ставку на Polymarket с суммой 1000 долларов"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Анализировать динамику ставок для прогноза вероятности смены руководства",
+      "first_step": "Проверить текущий оборот и распределение ставок на Polymarket"
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Использовать данные ставок для формирования аналитического отчёта о рисках в Иране",
+      "first_step": "Собрать данные по обороту и ставкам за последние 7 дней"
+     }
+    ],
+    "cheap_bet": "Открыть ставку на Polymarket с суммой 1000 долларов",
+    "title_ru": "Ставки на смену руководства Ирана",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "polymarket:7182826",
+   "label": "Will the Iranian regime fall by March 31, 2027?",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 751560.446028,
+   "expected": 27070.1,
+   "growth": 3.31,
+   "novelty": 1.0,
+   "metric_label": "752 тыс. долларов оборота за сутки · новое в списке",
+   "by_source": {
+    "polymarket": 1
+   },
+   "score": 84.6,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    751560.446028
+   ],
+   "parts": {
+    "growth": 1.0,
+    "rank": 0.98,
+    "novelty": 1.0
+   },
+   "examples": [
+    {
+     "source": "polymarket",
+     "title": "Will the Iranian regime fall by March 31, 2027?",
+     "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-march-31-2027",
+     "snippet": "This market will resolve to \"Yes\" if the Islamic Republic of Iran’s current ruling regime is overthrown, collapsed, or otherwise ceases to govern by March 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nThis requires a broad consensus of reporting indicating that core structures",
+     "meta": {
+      "value": "752 тыс. долларов оборота за сутки"
      }
     }
    ],
@@ -1651,55 +1954,136 @@
    "earn": 8.0,
    "learn": 6.0,
    "stars_per_day": 0,
-   "llm_title": "Ставки на победу Котта на выборах 2028",
-   "llm_what": "ставка на победу Тома Котта на президентских выборах 2028 года",
+   "llm_title": "Свершение иранского режима до 31 марта 2027",
+   "llm_what": "ставка на свержение иранского режима к 31 марта 2027 года",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Люди ставят деньги на то, победит ли Том Коттон на президентских выборах в 2028 году. Ставки проходят на платформе Polymarket.",
-    "why_now": "Оборот достиг 283 тыс. долларов в сутки — новое в списке, что указывает на рост интереса.",
-    "earn_why": "Можно быстро получить доход, если ставки растут и есть активные участники",
-    "learn_why": "Знание структуры рынков прогнозов помогает понимать, как формируются мнения",
-    "kill_criteria": "Оборот падает ниже 10 тыс. долларов в сутки и не растёт в течение 3 дней подряд",
+    "what": "Маркетинговая ставка на вопрос: «Свершится ли иранский режим до 31 марта 2027 года?» — участники ставят деньги на то, что режим упадёт или прекратит функционировать. Ставки ведутся на платформе Polymarket.",
+    "why_now": "Оборот достиг 752 тыс. долларов в сутки — рост с нуля, что указывает на резкое вовлечение.",
+    "earn_why": "Можно быстро получить доход, если прогноз будет верным и ставка закрыта",
+    "learn_why": "Понимание механизмов рынков прогнозов помогает оценивать риски и вероятности",
+    "kill_criteria": "Оборот падает ниже 100 тыс. долларов в сутки в течение 3 дней подряд",
     "stage": "разгон",
     "window": "месяцы",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Создать ставку на победу Котта в 2028 году с указанием источников резолюции",
-      "first_step": "Открыть ставку на Polymarket и ввести вопрос с источниками: Associated Press, Fox News, NBC"
+      "idea": "Создать ставку на свершение режима в Иране с указанием даты и условий",
+      "first_step": "Открыть ставку на Polymarket с объяснением условий и оценкой рисков"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Анализировать динамику ставок и выявлять тренды в предсказаниях",
-      "first_step": "Проверить исторические данные по ставкам на выборы в 2028 года"
+      "idea": "Анализировать динамику ставок для прогноза вероятности исхода",
+      "first_step": "Собрать данные по обороту и распределению ставок за последние 7 дней"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Создать отчёт о вероятностях победы Котта на основе текущего оборота",
-      "first_step": "Собрать данные по обороту и количеству ставок за последние 24 часа"
+      "idea": "Использовать ставку как инструмент для привлечения внимания к политическим трендам",
+      "first_step": "Опубликовать анализ с участием ставки в соцсетях"
      }
     ],
-    "cheap_bet": "Открыть ставку на Polymarket и ввести вопрос с источниками: Associated Press, Fox News, NBC",
-    "title_ru": "Ставки на победу Котта на выборах 2028",
+    "cheap_bet": "Открыть ставку на Polymarket с объяснением условий и оценкой рисков",
+    "title_ru": "Свершение иранского режима до 31 марта 2027",
     "skeptics_vs_fans": null,
     "by": "local"
    }
   },
   {
-   "term": "coingecko:pi-network",
-   "label": "Pi Network (PI)",
+   "term": "polymarket:7390030",
+   "label": "Iran leadership change by December 31, 2027?",
    "lane": "рынки",
    "kind": "объект",
    "now": 1,
-   "value": 11,
+   "value": 555032.475592,
+   "expected": 28179.6,
+   "growth": 2.89,
+   "novelty": 0.75,
+   "metric_label": "555 тыс. долларов оборота за сутки · рост ×7,4",
+   "by_source": {
+    "polymarket": 1
+   },
+   "score": 76.2,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    34836.4,
+    555032.475592
+   ],
+   "parts": {
+    "growth": 0.96,
+    "rank": 0.95,
+    "novelty": 0.75
+   },
+   "examples": [
+    {
+     "source": "polymarket",
+     "title": "Iran leadership change by December 31, 2027?",
+     "url": "https://polymarket.com/market/iran-leadership-change-by-december-31-2027",
+     "snippet": "This market will resolve to \"Yes\" if the Supreme Leader of Iran, Mojtaba Khamenei, ceases to be the de facto leader of Iran at any point between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nMojtaba Khamenei will be considered to no longer be the de ",
+     "meta": {
+      "value": "555 тыс. долларов оборота за сутки"
+     }
+    }
+   ],
+   "aliases": [],
+   "fit": 0.9,
+   "fit_domain": "trading",
+   "earn": 8.0,
+   "learn": 7.0,
+   "stars_per_day": 0,
+   "llm_title": "Смена руководства Ирана в 2027 году",
+   "llm_what": "ставка на смену руководства Ирана к 31 декабря 2027 года",
+   "llm_kind": "рыночная возможность",
+   "analysis": {
+    "what": "Маркетплейс Polymarket предлагает биржевой рынок, где участники ставят на то, будет ли смена руководства Ирана к 31 декабря 2027 года — если в этот период прекратит быть действующим лидером Супрема-Лидера Мохаммада Каменея.",
+    "why_now": "Оборот достиг 555 тыс. долларов в сутки, рост в 7,4 раза — показатель активности, который указывает на рост интереса к вопросу.",
+    "earn_why": "Можно быстро получить доход, если ставка движется в сторону «Yes» и есть активные участники.",
+    "learn_why": "Понимание механизмов рынков прогнозов позволяет предсказывать политические сдвиги.",
+    "kill_criteria": "Снижение оборота до 10% от текущего уровня или отсутствие новых ставок в течение 30 дней.",
+    "stage": "разгон",
+    "window": "месяцы",
+    "applications": [
+     {
+      "channel": "рыночная ставка",
+      "idea": "Сделать ставку на смену руководства Ирана до 2027 года, используя данные с Polymarket.",
+      "first_step": "Проверить текущую цену и вероятность исхода на рынке Polymarket."
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Создать собственный рынок прогнозов на смену руководства Ирана, основываясь на текущих данных.",
+      "first_step": "Создать аналогичный продукт на платформе Polymarket с описанием и сроком окончания."
+     },
+     {
+      "channel": "рыночная ставка",
+      "idea": "Использовать данные о рынке для анализа политической стабильности Ирана в долгосрочной перспективе.",
+      "first_step": "Собрать данные по ставкам и выявить тренды в поведении участников."
+     }
+    ],
+    "cheap_bet": "Проверить текущую цену и вероятность исхода на рынке Polymarket.",
+    "title_ru": "Смена руководства Ирана в 2027 году",
+    "skeptics_vs_fans": null,
+    "by": "local"
+   }
+  },
+  {
+   "term": "coingecko:hedera-hashgraph",
+   "label": "Hedera (HBAR)",
+   "lane": "рынки",
+   "kind": "объект",
+   "now": 1,
+   "value": 6,
    "expected": 0.5,
-   "growth": 3.0,
+   "growth": 2.22,
    "novelty": 1.0,
-   "metric_label": "11 место в поисковых трендах CoinGecko · новое в списке",
+   "metric_label": "6 место в поисковых трендах CoinGecko · новое в списке",
    "by_source": {
     "coingecko": 1
    },
-   "score": 77.7,
+   "score": 59.8,
    "spark": [
     0,
     0,
@@ -1708,222 +2092,60 @@
     0,
     0,
     0,
-    11
+    6
    ],
    "parts": {
-    "growth": 1.0,
-    "rank": 0.71,
+    "growth": 0.74,
+    "rank": 0.36,
     "novelty": 1.0
    },
    "examples": [
     {
      "source": "coingecko",
-     "title": "Pi Network (PI)",
-     "url": "https://www.coingecko.com/en/coins/pi-network",
+     "title": "Hedera (HBAR)",
+     "url": "https://www.coingecko.com/en/coins/hedera-hashgraph",
      "snippet": "",
      "meta": {
-      "value": "11 место в поисковых трендах CoinGecko"
+      "value": "6 место в поисковых трендах CoinGecko"
      }
     }
    ],
    "aliases": [],
    "fit": 0.0,
    "fit_domain": "",
-   "earn": 3.0,
-   "learn": 6.0,
-   "stars_per_day": 0,
-   "llm_title": "Pi Network (PI)",
-   "llm_what": "криптовалюта с моделью добычи через приложение",
-   "llm_kind": "рыночная возможность",
-   "analysis": {
-    "what": "Интерес к криптовалюте Pi Network (PI) растёт, она заняла 11-е место в поисковых трендах на CoinGecko.",
-    "why_now": "Появилось на 11-м месте в поисковых трендах CoinGecko — это первый вхождение в список.",
-    "earn_why": "Pi Network — неактивная криптовалюта с низкой рыночной капитализацией, риски высоки.",
-    "learn_why": "Понимание криптовалютных трендов и механизмов роста — важно для анализа рынка.",
-    "kill_criteria": "Падение позиции до 50-го места в поисковых трендах или исчезновение из списка CoinGecko",
-    "stage": "зарождение",
-    "window": "недели",
-    "applications": [
-     {
-      "channel": "рыночная ставка",
-      "idea": "Сделать ставку на рост Pi Network в криптовалютном рынке",
-      "first_step": "Проверить текущую цену и объем торгов на CoinGecko"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Оценить потенциал Pi Network как альтернативы другим криптовалютам",
-      "first_step": "Сравнить с другими криптовалютами по объему и активности"
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Предложить Pi Network как инвестиционный вариант в соцсетях",
-      "first_step": "Найти актуальные обсуждения в Telegram-группах и Reddit"
-     }
-    ],
-    "cheap_bet": "Проверить текущую цену и объем торгов на CoinGecko",
-    "title_ru": "Pi Network (PI)",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "polymarket:4368235",
-   "label": "Will Roma finish last in UCL league phase?",
-   "lane": "рынки",
-   "kind": "объект",
-   "now": 1,
-   "value": 269037.55,
-   "expected": 18092.9,
-   "growth": 2.49,
-   "novelty": 1.0,
-   "metric_label": "269 тыс. долларов оборота за сутки · новое в списке",
-   "by_source": {
-    "polymarket": 1
-   },
-   "score": 77.1,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    269037.55
-   ],
-   "parts": {
-    "growth": 0.83,
-    "rank": 0.92,
-    "novelty": 1.0
-   },
-   "examples": [
-    {
-     "source": "polymarket",
-     "title": "Will Roma finish last in UCL league phase?",
-     "url": "https://polymarket.com/market/will-roma-finish-last-in-ucl-league-phase",
-     "snippet": "This market will resolve according to the team that finishes last in the league phase of the 2026-27 UEFA Champions League.\n\nIf at any point it becomes impossible for the listed club to finish last in the league phase, the associated market will resolve to \"No\".\n\nIf two or more clubs are level on po",
-     "meta": {
-      "value": "269 тыс. долларов оборота за сутки"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.9,
-   "fit_domain": "trading",
    "earn": 7.0,
-   "learn": 6.0,
+   "learn": 5.0,
    "stars_per_day": 0,
-   "llm_title": "Ставка на последнее место в фазе лиги Ромы",
-   "llm_what": "ставка на то, что Рома окажется последней в фазе лиги УЕФА",
+   "llm_title": "Hedera (HBAR)",
+   "llm_what": "криптовалюта на основе блокчейна с высоким ростом интереса",
    "llm_kind": "рыночная возможность",
    "analysis": {
-    "what": "Ставка на то, что Рома окажется последней в фазе лиги УЕФА в 2026–27 сезоне. Пользователи могут поставить деньги на то, что команда окажется на последнем месте в турнире.",
-    "why_now": "Новый рынок с оборотом 269 тыс. долларов в сутки появился в Polymarket — это первое в списке нововведений.",
-    "earn_why": "Можно быстро получить доход, если ставка становится популярной и ведёт к высокому обороту",
-    "learn_why": "Знание структуры рынков и логики ставок позволяет предсказывать поведение пользователей",
-    "kill_criteria": "Стало невозможным, чтобы Рома заняла последнее место в фазе лиги (например, из-за отсутствия матчей или нехватки очков)",
+    "what": "Интерес к криптовалюте Hedera (HBAR) растёт, она заняла 6 место в поисковых трендах на CoinGecko.",
+    "why_now": "Hedera заняла 6 место в поисковых трендах CoinGecko — это новый тренд в списке.",
+    "earn_why": "Можно быстро получить доход, если вовлечься в торговлю или ставки на рост",
+    "learn_why": "Для понимания рыночных движений важно знать динамику криптовалют",
+    "kill_criteria": "Падение позиции HBAR до 20-го места в поисковых трендах CoinGecko без объяснения",
     "stage": "зарождение",
     "window": "недели",
     "applications": [
      {
       "channel": "рыночная ставка",
-      "idea": "Создать ставку на то, что Рома окажется последней в фазе лиги УЕФА",
-      "first_step": "Открыть ставку в Polymarket и проверить, есть ли уже аналогичные предложения"
+      "idea": "Поставить ставку на рост цены HBAR в ближайшие недели",
+      "first_step": "Проверить исторические данные и объемы поисковых запросов на CoinGecko"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Провести анализ вероятности последнего места и выстроить стратегию ставок",
-      "first_step": "Собрать данные о текущих позициях Ромы и соперников в УЕФА"
+      "idea": "Создать позицию в инвестиционном портфеле с акцентом на HBAR",
+      "first_step": "Проанализировать рыночную капитализацию и топ-5 криптовалют на CoinGecko"
      },
      {
       "channel": "рыночная ставка",
-      "idea": "Использовать ставку как инструмент для привлечения внимания к футбольному событию",
-      "first_step": "Опубликовать ставку в соцсетях с пояснением, почему это важно"
+      "idea": "Организовать трансляцию или обсуждение о перспективах HBAR",
+      "first_step": "Собрать данные о поисковых запросах и упоминаниях в новостях"
      }
     ],
-    "cheap_bet": "Открыть ставку в Polymarket и проверить, есть ли уже аналогичные предложения",
-    "title_ru": "Ставка на последнее место в фазе лиги Ромы",
-    "skeptics_vs_fans": null,
-    "by": "local"
-   }
-  },
-  {
-   "term": "polymarket:8087888",
-   "label": "Cuban regime falls by January 31, 2027?",
-   "lane": "рынки",
-   "kind": "объект",
-   "now": 1,
-   "value": 341655.572722,
-   "expected": 35665.3,
-   "growth": 2.39,
-   "novelty": 0.75,
-   "metric_label": "342 тыс. долларов оборота за сутки · рост ×5,3",
-   "by_source": {
-    "polymarket": 1
-   },
-   "score": 70.7,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    141099.8,
-    341655.572722
-   ],
-   "parts": {
-    "growth": 0.8,
-    "rank": 0.96,
-    "novelty": 0.75
-   },
-   "examples": [
-    {
-     "source": "polymarket",
-     "title": "Cuban regime falls by January 31, 2027?",
-     "url": "https://polymarket.com/market/cuban-regime-falls-by-january-31-2027",
-     "snippet": "This market will resolve to “Yes” if the Communist Party of Cuba (PCC) ceases to exercise de facto governing control over Cuba by January 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA “Yes” resolution requires a clear and widely reported break from the PCC’s historical contr",
-     "meta": {
-      "value": "342 тыс. долларов оборота за сутки"
-     }
-    }
-   ],
-   "aliases": [],
-   "fit": 0.9,
-   "fit_domain": "trading",
-   "earn": 8.0,
-   "learn": 6.0,
-   "stars_per_day": 0,
-   "llm_title": "Падение кубинского режима в 2027 году",
-   "llm_what": "ставка на политический сценарий в Кубе в 2027 году",
-   "llm_kind": "рыночная возможность",
-   "analysis": {
-    "what": "Маркетплейс Polymarket предлагает биржу прогнозов на событие: падение кубинского режима к 31 января 2027 года. Если режим утратит фактическое управление страной, рынок закроется на «Да», иначе — на «Нет».",
-    "why_now": "Оборот достиг 342 тыс. долларов в сутки, рост в 5,3 раза — показатель активного интереса.",
-    "earn_why": "Можно быстро получить доход, если предсказать исход и использовать ставки на бирже.",
-    "learn_why": "Понимание механизмов политических рынков позволяет прогнозировать подобные события.",
-    "kill_criteria": "Падение оборота до 10% от текущего уровня или смена вероятности на «Нет» без объяснений.",
-    "stage": "разгон",
-    "window": "месяцы",
-    "applications": [
-     {
-      "channel": "рыночная ставка",
-      "idea": "Сделать ставку на исход события: падение режима в 2027 году",
-      "first_step": "Проверить текущий уровень вероятности на Polymarket и оценить риски."
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Создать альтернативную ставку на устойчивость режима",
-      "first_step": "Определить, какова вероятность «Нет» в текущих условиях."
-     },
-     {
-      "channel": "рыночная ставка",
-      "idea": "Использовать данные о обороте для анализа трендов в политических прогнозах",
-      "first_step": "Собирать данные по обороту и изменениям в вероятностях в течение недели."
-     }
-    ],
-    "cheap_bet": "Проверить текущий уровень вероятности на Polymarket и оценить риски.",
-    "title_ru": "Падение кубинского режима в 2027 году",
+    "cheap_bet": "Проверить исторические данные и объемы поисковых запросов на CoinGecko",
+    "title_ru": "Hedera (HBAR)",
     "skeptics_vs_fans": null,
     "by": "local"
    }
@@ -1934,25 +2156,25 @@
   {
    "term": "desktop app",
    "label": "desktop app",
-   "now": 527,
+   "now": 536,
    "by_source": {
-    "github": 526,
+    "github": 535,
     "hn": 1
    },
    "by_kind": {
     "research": 0,
-    "builder": 526,
+    "builder": 535,
     "talk": 1
    },
-   "expected": 133.23,
-   "growth": 1.973,
-   "acceleration": 0.757,
+   "expected": 135.31,
+   "growth": 1.975,
+   "acceleration": 0.758,
    "n_kinds": 1,
-   "builder_weight": 2393.84,
-   "stars_per_day": 19573.7,
+   "builder_weight": 2463.54,
+   "stars_per_day": 21007.2,
    "novelty": 0.0,
    "focus": 1.0,
-   "specificity": 0.74,
+   "specificity": 0.72,
    "weeks_seen": 14,
    "series": [
     46.32,
@@ -1963,7 +2185,7 @@
     27.7,
     75.57,
     536.38,
-    571.61
+    572.44
    ],
    "series_by_kind": {
     "research": [
@@ -1986,7 +2208,7 @@
      30,
      84,
      533,
-     526
+     535
     ],
     "talk": [
      1,
@@ -2011,33 +2233,113 @@
     "2026-W52",
     "now"
    ]
+  },
+  {
+   "term": "window desktop",
+   "label": "windows desktop",
+   "now": 104,
+   "by_source": {
+    "github": 104
+   },
+   "by_kind": {
+    "research": 0,
+    "builder": 104,
+    "talk": 0
+   },
+   "expected": 66.33,
+   "growth": 0.641,
+   "acceleration": -0.428,
+   "n_kinds": 1,
+   "builder_weight": 478.92,
+   "stars_per_day": 4011.2,
+   "novelty": 0.0,
+   "focus": 0.95,
+   "specificity": 0.14,
+   "weeks_seen": 14,
+   "series": [
+    11.83,
+    4.35,
+    13.2,
+    61.31,
+    88.85,
+    82.19,
+    146.65,
+    138.87,
+    111.28
+   ],
+   "series_by_kind": {
+    "research": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "builder": [
+     12,
+     4,
+     13,
+     34,
+     99,
+     89,
+     163,
+     138,
+     104
+    ],
+    "talk": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "series_weeks": [
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50",
+    "2026-W51",
+    "2026-W52",
+    "now"
+   ]
   }
  ],
  "rejected": [
   {
    "term": "cloud storage",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: сервис хранения данных в облаке для пользователей"
+   "reason": "технология, метод или инструмент, известно давно: сервис хранения файлов в облаке"
   },
   {
-   "term": "file manager",
+   "term": "neural nets",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: программное приложение для управления файлами на устройстве"
+   "reason": "технология, метод или инструмент, известно давно: нейронные сети — модели машинного обучения"
   },
   {
-   "term": "local files",
+   "term": "disk management",
    "lane": "технологии",
-   "reason": "технология, метод или инструмент, известно давно: локальные файлы на устройстве пользователя"
+   "reason": "технология, метод или инструмент, известно давно: программное обеспечение для управления дисками и разделами"
+  },
+  {
+   "term": "virtual machine",
+   "lane": "технологии",
+   "reason": "технология, метод или инструмент, известно давно: программная среда для запуска операционных систем на другом ПК"
   },
   {
    "term": "series",
    "lane": "культура и мемы",
    "reason": "мем, персонаж или интернет-явление, известно давно: серия телесериалов или фильмов по книгам или источникам"
-  },
-  {
-   "term": "john mcentee",
-   "lane": "культура и мемы",
-   "reason": "имя, компания или разовая новость, новое: политический советник, фигура в американской политике"
   },
   {
    "term": "marco rubio",

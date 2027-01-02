@@ -1118,12 +1118,14 @@
   "weeks": [
    "2026-W47",
    "2026-W50",
-   "2026-W51"
+   "2026-W51",
+   "2026-W53"
   ],
   "scores": [
    71,
    92,
-   96
+   96,
+   71
   ],
   "lane": "культура и мемы"
  },
@@ -5405,7 +5407,7 @@
   ],
   "scores": [
    80.1,
-   79.9
+   73.9
   ],
   "lane": "технологии"
  },
@@ -5841,7 +5843,7 @@
    "2026-W53"
   ],
   "scores": [
-   70.9
+   79.9
   ],
   "lane": "технологии"
  },
@@ -5962,6 +5964,150 @@
   ],
   "scores": [
    70.7
+  ],
+  "lane": "рынки"
+ },
+ "ultra long context": {
+  "label": "ultra long context",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   57.8
+  ],
+  "lane": "наука"
+ },
+ "keyless script": {
+  "label": "keyless script",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   75.2
+  ],
+  "lane": "технологии"
+ },
+ "heuristic learning": {
+  "label": "heuristic learning",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   68.9
+  ],
+  "lane": "технологии"
+ },
+ "trends:carteira de motorista": {
+  "label": "carteira de motorista",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:gaziantep futbol kulübü": {
+  "label": "gaziantep futbol kulübü",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   84.1
+  ],
+  "lane": "культура и мемы"
+ },
+ "trends:bim aktüel": {
+  "label": "bim aktüel",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   83.7
+  ],
+  "lane": "культура и мемы"
+ },
+ "steam:5402540": {
+  "label": "UNFIT",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "игры"
+ },
+ "modrinth:lavoazea": {
+  "label": "Better Cloaks",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   84.5
+  ],
+  "lane": "игры"
+ },
+ "polymarket:8114514": {
+  "label": "Iran leadership change by January 31, 2027?",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   85.0
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:7182826": {
+  "label": "Will the Iranian regime fall by March 31, 2027?",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   84.6
+  ],
+  "lane": "рынки"
+ },
+ "polymarket:7390030": {
+  "label": "Iran leadership change by December 31, 2027?",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   76.2
+  ],
+  "lane": "рынки"
+ },
+ "coingecko:hedera-hashgraph": {
+  "label": "Hedera (HBAR)",
+  "first_week": "2026-W53",
+  "first_seen": "2027-01-02",
+  "weeks": [
+   "2026-W53"
+  ],
+  "scores": [
+   59.8
   ],
   "lane": "рынки"
  }
